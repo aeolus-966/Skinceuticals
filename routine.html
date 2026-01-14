@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build My Routine | SkinCeuticels Skincare</title>
+   <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+</head>
+<body>
+
+        <!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+
+    <div class="page-hero-gradient">
+        <h1>Build Your Perfect Skincare Routine</h1>
+        <p>Discover a personalized skincare regimen tailored to your unique skin type and concerns. Our science-backed approach helps you achieve optimal results through the right products applied in the right order.</p>
+    </div>
+
+    <div class="page-container">
+        <!-- Introduction -->
+        <div class="content-section">
+            <h2>The Foundation of Healthy Skin</h2>
+            <p>A consistent, well-designed skincare routine is the foundation of healthy, radiant skin. At SkinCeuticals, we believe in a comprehensive approach based on our three fundamental principles: Prevent, Protect, and Correct. By following a structured routine with products targeted to your specific needs, you can achieve and maintain your best skin ever.</p>
+            <p>The key to success is consistency. Your skin needs time to respond to active ingredients, and most products require 4-12 weeks of regular use before you see significant results. Stick with your routine, and the results will follow.</p>
+            <p>Below, we'll guide you through building the perfect routine for your skin type and concerns, with morning and evening protocols designed for maximum efficacy.</p>
+        </div>
+
+        <!-- Why Order Matters -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/m1.jpg" alt="Skincare Routine Order">
+            </div>
+            <div>
+                <h2>Why Product Order Matters</h2>
+                <p>The order in which you apply skincare products significantly impacts their effectiveness. Products should be applied from thinnest to thickest consistency, allowing each layer to absorb before applying the next.</p>
+                <p><strong>Key Principles:</strong></p>
+                <ul>
+                    <li>Water-based products go before oil-based products</li>
+                    <li>Lighter textures absorb first, creating a pathway for subsequent products</li>
+                    <li>Active serums should be applied to clean, dry skin for maximum penetration</li>
+                    <li>Moisturizers and sunscreens seal in actives and provide protection</li>
+                    <li>Wait 1-2 minutes between products for proper absorption</li>
+                </ul>
+                <p>Following the correct order ensures each product can do its job effectively without interfering with others.</p>
+            </div>
+        </div>
+
+        <!-- Morning Routine - DARK BACKGROUND -->
+        <div class="section-dark" style="margin: 0 -40px; padding: 80px 40px;">
+            <div style="max-width: 1400px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 36px; margin-bottom: 20px;">Morning Routine: Protect & Prevent</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">Your morning routine focuses on protection from environmental damage and prevention of future skin concerns. Antioxidants and sunscreen are essential components of any morning regimen.</p>
+            
+            <div class="three-column-grid" style="margin-top: 40px;">
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; text-align: center; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 16px;">Step 1: Cleanse</h3>
+                    <p>Start with a gentle cleanser to remove overnight oil and prepare skin for treatment products. Choose a cleanser suited to your skin type—gel for oily skin, cream for dry skin, or foam for normal/combination skin.</p>
+                    <p style="margin-top: 12px;"><strong style="color: #fff;">Tip:</strong> Use lukewarm water to avoid stripping natural oils.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; text-align: center; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 16px;">Step 2: Antioxidant Serum</h3>
+                    <p>Apply an antioxidant serum like C E Ferulic to protect against free radical damage from UV rays and pollution. Apply 4-5 drops to face, neck, and chest.</p>
+                    <p style="margin-top: 12px;"><strong style="color: #fff;">Tip:</strong> Pat gently—don't rub. Allow 1-2 minutes to absorb.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; text-align: center; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 16px;">Step 3: Eye Cream</h3>
+                    <p>Apply a small amount of eye cream using your ring finger, gently patting around the orbital bone. The delicate eye area needs specialized care.</p>
+                    <p style="margin-top: 12px;"><strong style="color: #fff;">Tip:</strong> Never pull or tug the delicate skin around your eyes.</p>
+                </div>
+            </div>
+            
+            <div class="three-column-grid" style="margin-top: 20px;">
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; text-align: center; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 16px;">Step 4: Moisturizer</h3>
+                    <p>Apply a hydrating moisturizer suited to your skin type. Moisturizer helps seal in your serum and provides essential hydration throughout the day.</p>
+                    <p style="margin-top: 12px;"><strong style="color: #fff;">Tip:</strong> Choose a lighter formula for morning, heavier for night.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; text-align: center; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 16px;">Step 5: Sunscreen</h3>
+                    <p>Always finish your morning routine with broad-spectrum SPF 30+. Sunscreen is the most important anti-aging product you can use. Apply generously and evenly.</p>
+                    <p style="margin-top: 12px;"><strong style="color: #fff;">Tip:</strong> Use about ¼ teaspoon for face. Reapply every 2 hours outdoors.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; text-align: center; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 16px;">Optional: Lip Care</h3>
+                    <p>Don't forget your lips! Apply a lip balm with SPF protection to keep lips hydrated and protected from sun damage throughout the day.</p>
+                    <p style="margin-top: 12px;"><strong style="color: #fff;">Tip:</strong> Look for nourishing ingredients like vitamin E and shea butter.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <!-- Evening Routine -->
+        <div class="content-section">
+            <h2>Evening Routine: Correct & Repair</h2>
+            <p>Your evening routine focuses on repairing daily damage and correcting specific skin concerns. Nighttime is when your skin does most of its regeneration, making it the ideal time for treatment products like retinoids and acids.</p>
+            
+            <div class="three-column-grid" style="margin-top: 40px;">
+                <div style="background-color: #f8f8f8; padding: 30px; text-align: center;">
+                    <h3>Step 1: Double Cleanse</h3>
+                    <p>Start with an oil-based cleanser or micellar water to dissolve makeup, sunscreen, and excess oil. Follow with your regular cleanser to ensure skin is thoroughly clean.</p>
+                    <p><strong>Tip:</strong> Take your time—30-60 seconds of cleansing ensures thorough removal.</p>
+                </div>
+                <div style="background-color: #f8f8f8; padding: 30px; text-align: center;">
+                    <h3>Step 2: Toner (Optional)</h3>
+                    <p>If you use a toner, apply after cleansing to balance pH and prep skin for treatment products. Skip if your toner contains alcohol, which can be drying.</p>
+                    <p><strong>Tip:</strong> Look for hydrating toners with ingredients like hyaluronic acid.</p>
+                </div>
+                <div style="background-color: #f8f8f8; padding: 30px; text-align: center;">
+                    <h3>Step 3: Treatment Serum</h3>
+                    <p>Apply your corrective serum—retinol for anti-aging, acids for texture, or brightening serums for discoloration. This is your most potent step.</p>
+                    <p><strong>Tip:</strong> If new to retinol, start 2-3x weekly and build up gradually.</p>
+                </div>
+            </div>
+            
+            <div class="three-column-grid" style="margin-top: 20px;">
+                <div style="background-color: #f8f8f8; padding: 30px; text-align: center;">
+                    <h3>Step 4: Eye Cream</h3>
+                    <p>Apply your evening eye cream, which may be richer or contain active ingredients like retinol to target fine lines and wrinkles while you sleep.</p>
+                    <p><strong>Tip:</strong> Use a pea-sized amount—a little goes a long way.</p>
+                </div>
+                <div style="background-color: #f8f8f8; padding: 30px; text-align: center;">
+                    <h3>Step 5: Moisturizer/Night Cream</h3>
+                    <p>Seal in your treatments with a nourishing night cream or moisturizer. Evening formulas can be richer since you don't need to layer sunscreen or makeup over them.</p>
+                    <p><strong>Tip:</strong> Look for ingredients like ceramides to support barrier repair.</p>
+                </div>
+                <div style="background-color: #f8f8f8; padding: 30px; text-align: center;">
+                    <h3>Optional: Facial Oil</h3>
+                    <p>For extra hydration, finish with a few drops of facial oil. Oil creates a protective barrier that locks in moisture and supports overnight repair.</p>
+                    <p><strong>Tip:</strong> Press oil gently into skin rather than rubbing.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weekly Treatments -->
+        <div class="image-text-section reverse">
+            <div>
+                <img src="assets/m2.jpg" alt="Weekly Treatments">
+            </div>
+            <div>
+                <h2>Weekly Treatments</h2>
+                <p>In addition to your daily routine, incorporate these weekly treatments for enhanced results:</p>
+                <p><strong>Exfoliation (1-3x weekly):</strong> Chemical exfoliants like glycolic or lactic acid remove dead skin cells, improving texture and allowing other products to penetrate better. Don't over-exfoliate—listen to your skin.</p>
+                <p><strong>Face Masks (1-2x weekly):</strong> Choose masks based on your needs—clay for oil control, hydrating masks for moisture boost, or brightening masks for radiance. Masks provide concentrated benefits.</p>
+                <p><strong>Lip Treatment (2-3x weekly):</strong> Exfoliate lips gently and apply an intensive lip treatment overnight for soft, smooth lips.</p>
+                <p><strong>Eye Masks (1-2x weekly):</strong> Treat yourself to hydrating or brightening under-eye patches for a boost when you need it most.</p>
+            </div>
+        </div>
+
+        <!-- Routines by Skin Type -->
+        <div class="content-section">
+            <h2>Customized Routines by Skin Type</h2>
+            <p>Your ideal routine depends on your skin type. Here are tailored recommendations:</p>
+            
+            <h3>For Oily Skin</h3>
+            <p>Focus on oil control and pore minimization without stripping skin. Use gel cleansers, lightweight serums, and oil-free moisturizers. Salicylic acid helps control oil and prevent breakouts. Don't skip moisturizer—dehydrated skin can actually produce more oil.</p>
+            <ul>
+                <li>Cleanser: Gel or foam formula</li>
+                <li>Serum: Silymarin CF (antioxidant designed for oily skin)</li>
+                <li>Moisturizer: Oil-free, lightweight formula</li>
+                <li>Sunscreen: Mattifying or mineral formula</li>
+            </ul>
+
+            <h3>For Dry Skin</h3>
+            <p>Prioritize hydration and barrier repair. Use cream cleansers, hyaluronic acid serums, and rich moisturizers. Avoid harsh exfoliants and alcohol-based products that can exacerbate dryness.</p>
+            <ul>
+                <li>Cleanser: Cream or milk formula</li>
+                <li>Serum: Hyaluronic Acid Intensifier + C E Ferulic</li>
+                <li>Moisturizer: Rich, nourishing cream</li>
+                <li>Extras: Facial oils, sleeping masks</li>
+            </ul>
+
+            <h3>For Combination Skin</h3>
+            <p>Balance is key. You may need to use different products on different areas of your face. Focus on hydration without adding excess oil. Gel-cream moisturizers often work well.</p>
+            <ul>
+                <li>Cleanser: Balanced, gentle formula</li>
+                <li>Serum: Phloretin CF for oily areas, hydrating serum for dry areas</li>
+                <li>Moisturizer: Lightweight gel-cream</li>
+                <li>Extras: Clay masks for T-zone 1x weekly</li>
+            </ul>
+
+            <h3>For Sensitive Skin</h3>
+            <p>Simplicity and gentleness are essential. Use minimal ingredients, avoid fragrances, and introduce new products slowly. Patch test everything before full application.</p>
+            <ul>
+                <li>Cleanser: Ultra-gentle, fragrance-free formula</li>
+                <li>Serum: Phyto Corrective Gel for soothing</li>
+                <li>Moisturizer: Barrier-repairing, hypoallergenic formula</li>
+                <li>Sunscreen: Mineral/physical formula with zinc oxide</li>
+            </ul>
+
+            <h3>For Aging Skin</h3>
+            <p>Focus on prevention and correction with antioxidants, retinoids, and peptides. Hydration becomes increasingly important as skin produces less natural oil with age.</p>
+            <ul>
+                <li>AM: C E Ferulic for antioxidant protection</li>
+                <li>PM: Retinol for cell turnover and collagen stimulation</li>
+                <li>Moisturizer: Rich formulas with peptides and ceramides</li>
+                <li>Extras: Eye cream, neck cream, professional treatments</li>
+            </ul>
+        </div>
+
+        <!-- Routines by Concern -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/m3.webp" alt="Skincare Concerns">
+            </div>
+            <div>
+                <h2>Target Your Concerns</h2>
+                <p><strong>For Acne:</strong> Focus on salicylic acid, niacinamide, and retinol. Keep routine simple—too many products can irritate acne-prone skin. Be patient; improvements take 8-12 weeks.</p>
+                <p><strong>For Dark Spots:</strong> Layer vitamin C in the morning and brightening serums like Discoloration Defense at night. Sun protection is crucial—UV exposure worsens hyperpigmentation.</p>
+                <p><strong>For Fine Lines:</strong> Prioritize retinol, peptides, and hyaluronic acid. Consistent antioxidant use helps prevent new lines from forming.</p>
+                <p><strong>For Dullness:</strong> Exfoliate regularly with AHAs, use vitamin C for radiance, and ensure adequate hydration. Dull skin is often dehydrated skin.</p>
+                <p><strong>For Redness:</strong> Look for soothing ingredients like centella asiatica and niacinamide. Avoid known irritants and keep your routine minimal.</p>
+            </div>
+        </div>
+
+        <!-- Tips for Success -->
+        <div class="content-section">
+            <h2>Tips for Routine Success</h2>
+            <ul>
+                <li><strong>Be Consistent:</strong> The best routine is one you'll actually follow. Start simple and add products gradually.</li>
+                <li><strong>Introduce Products Slowly:</strong> When adding new actives, introduce one at a time and wait 2-4 weeks before adding another. This helps you identify what works and what doesn't.</li>
+                <li><strong>Listen to Your Skin:</strong> If your skin is irritated, scale back. You don't need to use every active every day.</li>
+                <li><strong>Be Patient:</strong> Real results take time. Give products at least 4-6 weeks before evaluating effectiveness.</li>
+                <li><strong>Don't Forget the Basics:</strong> Cleansing, moisturizing, and sun protection are the foundation. Serums and treatments are enhancements.</li>
+                <li><strong>Adjust Seasonally:</strong> Your skin's needs change with the seasons. Lighter products for summer, richer for winter.</li>
+                <li><strong>Stay Hydrated:</strong> Drink water and consider your overall lifestyle. Healthy skin starts from within.</li>
+            </ul>
+        </div>
+
+        <!-- Routine Builder CTA -->
+        <div class="content-section" style="background-color: #f8f8f8; padding: 60px; text-align: center;">
+            <h2>Get Your Personalized Routine</h2>
+            <p style="max-width: 700px; margin: 0 auto 30px;">Not sure where to start? Take our skincare quiz to receive customized product recommendations based on your skin type, concerns, and goals. Our skincare experts have designed the quiz to help you find your perfect regimen.</p>
+            <a href="concerns.html" class="btn-primary">TAKE THE QUIZ</a>
+            <p style="margin-top: 20px;">Or contact our skincare experts at 1-800-771-9499 for personalized advice.</p>
+        </div>
+
+        <!-- Shop by Step -->
+        <div class="content-section">
+            <h2>Shop by Routine Step</h2>
+            <p>Ready to build your routine? Browse our products organized by routine step:</p>
+            <div style="margin-top: 30px;">
+                <a href="skincare.html" class="btn-secondary" style="margin-right: 15px; margin-bottom: 15px; display: inline-block;">CLEANSERS</a>
+                <a href="skincare.html" class="btn-secondary" style="margin-right: 15px; margin-bottom: 15px; display: inline-block;">ANTIOXIDANTS</a>
+                <a href="skincare.html" class="btn-secondary" style="margin-right: 15px; margin-bottom: 15px; display: inline-block;">CORRECTIVE SERUMS</a>
+                <a href="skincare.html" class="btn-secondary" style="margin-right: 15px; margin-bottom: 15px; display: inline-block;">MOISTURIZERS</a>
+                <a href="skincare.html" class="btn-secondary" style="margin-right: 15px; margin-bottom: 15px; display: inline-block;">SUNSCREENS</a>
+                <a href="skincare.html" class="btn-secondary" style="margin-bottom: 15px; display: inline-block;">EYE CARE</a>
+            </div>
+        </div>
+    </div>
+     <!-- Footer -->
+    <footer class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="skincare.html">Shop Serums</a></li>
+                    <li><a href="routine.html">Shop Routines</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="about.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="services.html">Explore Professional Treatments</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                     <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

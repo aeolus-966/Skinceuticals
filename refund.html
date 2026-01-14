@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refund & Return Policy | SkinCeuticels Skincare</title>
+    <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+    <style>
+        .policy-hero {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            color: #ffffff;
+            padding: 80px 30px;
+            text-align: center;
+        }
+        
+        .policy-hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--brand-blue);
+        }
+        
+        .policy-hero p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+            color: #cccccc;
+        }
+        
+        .policy-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 30px;
+            background-color: #ffffff;
+        }
+        
+        .delivery-highlight {
+            background: linear-gradient(135deg, var(--brand-blue) 0%, #48b5d7 100%);
+            color: #000000;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 50px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(100, 196, 226, 0.3);
+        }
+        
+        .delivery-highlight h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .delivery-highlight p {
+            font-size: 20px;
+            font-weight: 500;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .policy-section {
+            margin-bottom: 50px;
+            padding-bottom: 40px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        .policy-section:last-child {
+            border-bottom: none;
+        }
+        
+        .policy-section h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 20px;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .policy-section h2:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            width: 5px;
+            height: 30px;
+            background: var(--brand-blue);
+        }
+        
+        .policy-section h3 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #333333;
+            margin: 30px 0 15px;
+        }
+        
+        .policy-section h4 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #444444;
+            margin: 25px 0 12px;
+        }
+        
+        .policy-section p {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #555555;
+            margin-bottom: 20px;
+        }
+        
+        .policy-section ul {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        
+        .policy-section li {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #555555;
+            margin-bottom: 12px;
+            position: relative;
+        }
+        
+        .policy-section li:before {
+            content: '✓';
+            color: var(--brand-blue);
+            font-weight: bold;
+            position: absolute;
+            left: -25px;
+            font-size: 18px;
+        }
+        
+        .info-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid var(--brand-blue);
+            padding: 25px 30px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+        
+        .info-box h4 {
+            color: var(--brand-blue);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        
+        .info-box p {
+            margin: 0;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+        
+        .warning-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 25px 30px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+        
+        .warning-box h4 {
+            color: #856404;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .success-box {
+            background-color: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 25px 30px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+        
+        .success-box h4 {
+            color: #155724;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .step {
+            background: #ffffff;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .step:hover {
+            border-color: var(--brand-blue);
+            box-shadow: 0 5px 20px rgba(100, 196, 226, 0.2);
+            transform: translateY(-5px);
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 60px;
+            height: 60px;
+            background: var(--brand-blue);
+            color: #000000;
+            font-size: 28px;
+            font-weight: 800;
+            line-height: 60px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+        
+        .step h4 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 12px;
+        }
+        
+        .step p {
+            font-size: 15px;
+            color: #666666;
+            margin: 0;
+            line-height: 1.7;
+        }
+        
+        .contact-cta {
+            background: #000000;
+            color: #ffffff;
+            padding: 60px 40px;
+            text-align: center;
+            border-radius: 12px;
+            margin: 50px 0;
+        }
+        
+        .contact-cta h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .contact-cta p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #cccccc;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .cta-btn {
+            display: inline-block;
+            background: var(--brand-blue);
+            color: #000000;
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 15px 40px;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-btn:hover {
+            background: #48b5d7;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(100, 196, 226, 0.4);
+        }
+        
+        .cta-btn-secondary {
+            background: transparent;
+            color: var(--brand-blue);
+            border: 2px solid var(--brand-blue);
+        }
+        
+        .cta-btn-secondary:hover {
+            background: var(--brand-blue);
+            color: #000000;
+        }
+        
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 30px 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #ffffff;
+        }
+        
+        table th {
+            background: #000000;
+            color: #ffffff;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        table td {
+            padding: 15px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 15px;
+            color: #555555;
+        }
+        
+        table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        table tr:hover {
+            background: #f8f9fa;
+        }
+        
+        @media (max-width: 768px) {
+            .policy-hero h1 {
+                font-size: 32px;
+            }
+            
+            .policy-hero p {
+                font-size: 16px;
+            }
+            
+            .delivery-highlight h2 {
+                font-size: 24px;
+            }
+            
+            .delivery-highlight p {
+                font-size: 16px;
+            }
+            
+            .policy-container {
+                padding: 40px 20px;
+            }
+            
+            .policy-section h2 {
+                font-size: 24px;
+            }
+            
+            .policy-section h3 {
+                font-size: 20px;
+            }
+            
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-cta {
+                padding: 40px 20px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .cta-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="policy-hero">
+        <h1>Refund & Return Policy</h1>
+        <p>Your complete guide to our hassle-free returns, refunds, and exchanges. We stand behind our products with a comprehensive satisfaction guarantee designed to give you complete peace of mind when shopping with SkinCeuticels Skincare.</p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="policy-container">
+        
+        <!-- 3-Day Delivery Highlight -->
+        <div class="delivery-highlight">
+            <h2> 3-5 Days Delivery Guarantee</h2>
+            <p>All orders are shipped and delivered within 3 business days from the order confirmation date. We partner with trusted carriers including FedEx, UPS, and USPS to ensure your skincare products arrive quickly, safely, and in perfect condition. Track your order in real-time from our warehouse to your doorstep!</p>
+        </div>
+
+        <!-- Return Policy Overview -->
+        <section class="policy-section">
+            <h2>Our Return Policy Overview</h2>
+            <p>At SkinCeuticels Skincare, we are committed to your complete satisfaction with every purchase. We understand that choosing the right skincare products for your unique skin type and concerns requires trust, and we want you to feel confident in your investment. Our return policy is designed to be fair, transparent, and customer-friendly, ensuring that you have adequate time to evaluate your products and determine if they're the right fit for your skincare routine.</p>
+            
+            <p>We offer a comprehensive 30-day return window from the date of delivery for most products purchased directly from our website or authorized retailers. This generous timeframe allows you to properly test the products, evaluate their effectiveness, and make an informed decision about whether they meet your expectations and skincare goals.</p>
+
+            <h3>Key Return Policy Highlights</h3>
+            <ul>
+                <li><strong>30-Day Return Window:</strong> You have 30 full days from the delivery date to initiate a return for any reason. This gives you ample time to incorporate the products into your routine and assess their performance.</li>
+                <li><strong>Full Refund on Unopened Products:</strong> Products that are returned in their original, unopened condition with all seals intact will receive a full refund of the purchase price, including applicable taxes.</li>
+                <li><strong>Opened Products Policy:</strong> We accept returns on opened products if you're not satisfied with the results, subject to our satisfaction guarantee conditions outlined below. The product must have at least 50% of its contents remaining.</li>
+                <li><strong>Original Packaging Required:</strong> All returns must include the original product packaging, including boxes, bottles, tubes, and any accompanying literature or samples that were included with your order.</li>
+                <li><strong>Proof of Purchase:</strong> You must provide your original order number, receipt, or packing slip to process your return. This helps us verify your purchase and expedite your refund.</li>
+                <li><strong>Return Authorization:</strong> All returns require a Return Merchandise Authorization (RMA) number, which can be obtained by contacting our customer service team via phone, email, or live chat.</li>
+            </ul>
+
+            <div class="info-box">
+                <h4>Important Note About Return Shipping</h4>
+                <p>Return shipping costs are the responsibility of the customer unless the return is due to our error (wrong product shipped, damaged item, or defective product). We recommend using a trackable shipping service and purchasing shipping insurance for returns, as we cannot be responsible for items lost or damaged during return transit. If you received a damaged or incorrect item, we will provide a prepaid return shipping label at no cost to you.</p>
+            </div>
+        </section>
+
+        <!-- Satisfaction Guarantee -->
+        <section class="policy-section">
+            <h2>Our 30-Day Satisfaction Guarantee</h2>
+            <p>We believe in the transformative power of our scientifically-formulated skincare products, and we want you to experience their benefits firsthand. Our 30-Day Satisfaction Guarantee is our promise to you: if you're not completely satisfied with your purchase for any reason, we'll make it right.</p>
+
+            <h3>What Does Our Satisfaction Guarantee Cover?</h3>
+            <p>Our satisfaction guarantee covers a wide range of scenarios to ensure you're protected and confident in your purchase:</p>
+
+            <h4>Product Performance</h4>
+            <p>If you've used the product as directed for at least 14 consecutive days and haven't seen any improvement in your skin concern, or if the product didn't perform as described on our website or product packaging, you're eligible for a full refund or exchange. We recommend consulting with our skincare specialists during this trial period to optimize your routine and ensure you're using the products correctly for maximum effectiveness.</p>
+
+            <h4>Skin Reactions and Sensitivities</h4>
+            <p>While our products undergo rigorous dermatological testing and are formulated with high-quality, clinically-tested ingredients, we understand that every person's skin is unique. If you experience an adverse reaction, irritation, or sensitivity that prevents you from continuing use of the product, we will accept a return and provide a full refund. We take skin health seriously and encourage you to discontinue use immediately if you experience any discomfort, redness, burning, itching, or other adverse reactions.</p>
+
+            <h4>Wrong Product or Shade Selection</h4>
+            <p>If you ordered the wrong product for your skin type, selected an incorrect shade, or received a product recommendation that didn't meet your expectations, we'll work with you to find the right solution. This may include an exchange for a more suitable product or a full refund if you prefer. Our skincare specialists are available for complimentary consultations to help you choose the most appropriate products for your specific skin concerns and goals.</p>
+
+            <div class="success-box">
+                <h4>✓ Satisfaction Guarantee Benefits</h4>
+                <p>When you invoke our satisfaction guarantee, you'll receive: (1) A full refund of the product purchase price, (2) Refund of original shipping costs if the issue was our error, (3) Free return shipping label for defective or incorrect items, (4) Priority processing of your refund within 3-5 business days of receiving your return, (5) Personalized product recommendations from our skincare specialists to help you find the perfect alternative.</p>
+            </div>
+        </section>
+
+        <!-- Return Process -->
+        <section class="policy-section">
+            <h2>How to Initiate a Return</h2>
+            <p>Returning your products is easy and straightforward. We've designed our return process to be as hassle-free as possible, with multiple convenient options for contacting us and clear step-by-step instructions to guide you through the process.</p>
+
+            <h3>Step-by-Step Return Process</h3>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Contact Us</h4>
+                    <p>Reach out to our customer service team via phone at 1-800-771-9499 (Monday-Friday, 9 AM - 8 PM EST, Saturday 10 AM - 6 PM EST), email at returns@skinceuticels.com, or through our live chat feature available on our website. Provide your order number and the reason for your return.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Receive RMA Number</h4>
+                    <p>Our team will verify your order details and provide you with a Return Merchandise Authorization (RMA) number within 24 hours. This unique number is essential for processing your return and must be clearly written on the outside of your return package. You'll also receive detailed return instructions via email.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Prepare Your Return</h4>
+                    <p>Securely package your items in their original packaging with all included accessories, samples, and documentation. Write your RMA number clearly on the outside of the package. Include a copy of your packing slip or receipt inside the package. For opened products, ensure caps are tightly sealed and pack carefully to prevent leakage.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Ship Your Return</h4>
+                    <p>Ship your package to the return address provided in your RMA email using a trackable shipping method. Keep your tracking number for your records. If you're eligible for a prepaid return label (damaged, defective, or incorrect items), it will be emailed to you with your RMA number. Returns typically take 5-10 business days to reach our facility depending on your location.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h4>Receive Your Refund</h4>
+                    <p>Once we receive and inspect your return (usually within 2 business days of arrival), we'll process your refund. Refunds are issued to your original payment method within 3-5 business days. You'll receive an email confirmation once your refund has been processed. Depending on your financial institution, it may take an additional 5-10 business days for the funds to appear in your account.</p>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <h4>⚠ Returns Without RMA Numbers</h4>
+                <p>Packages returned without a valid RMA number may experience significant delays in processing or may be refused and returned to sender. Always contact us first to obtain your RMA number before shipping any returns. This helps us track your return efficiently and ensures prompt processing of your refund. If you ship a return without an RMA number, please contact our customer service team immediately with your tracking number so we can attempt to locate your package in our system.</p>
+            </div>
+        </section>
+
+        <!-- Refund Processing -->
+        <section class="policy-section">
+            <h2>Refund Processing and Timelines</h2>
+            <p>We strive to process all refunds as quickly as possible while maintaining accuracy and attention to detail. Understanding the refund process and timeline will help you know what to expect after returning your products.</p>
+
+            <h3>Refund Processing Timeline</h3>
+            <p>Our standard refund processing timeline is designed to be efficient while allowing adequate time for package transit, inspection, and financial processing:</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <tr>
+                        <th>Stage</th>
+                        <th>Timeline</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>Return Transit</td>
+                        <td>5-10 Business Days</td>
+                        <td>Time for your package to reach our returns facility (varies by carrier and location)</td>
+                    </tr>
+                    <tr>
+                        <td>Package Receipt & Inspection</td>
+                        <td>1-2 Business Days</td>
+                        <td>Our team receives and inspects your return to verify condition and contents</td>
+                    </tr>
+                    <tr>
+                        <td>Refund Processing</td>
+                        <td>3-5 Business Days</td>
+                        <td>Refund is approved and initiated to your original payment method</td>
+                    </tr>
+                    <tr>
+                        <td>Bank Processing</td>
+                        <td>5-10 Business Days</td>
+                        <td>Your financial institution processes the credit to your account</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total Time</strong></td>
+                        <td><strong>14-27 Business Days</strong></td>
+                        <td><strong>Complete timeline from shipment to funds in your account</strong></td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3>What's Included in Your Refund</h3>
+            <p>Your refund will include the following components, depending on your specific return situation:</p>
+            <ul>
+                <li><strong>Product Purchase Price:</strong> Full cost of the returned items, including any promotional discounts applied at the time of purchase</li>
+                <li><strong>Applicable Taxes:</strong> All state and local sales taxes charged on the returned items</li>
+                <li><strong>Original Shipping Costs:</strong> Only refunded if the return is due to our error (wrong item, damaged, or defective product)</li>
+                <li><strong>Gift Wrap Fees:</strong> If the returned item was gift wrapped and the service fee was charged</li>
+            </ul>
+
+            <h3>What's Not Included in Your Refund</h3>
+            <p>The following costs are non-refundable and will be deducted from your refund total:</p>
+            <ul>
+                <li><strong>Original Shipping Charges:</strong> Standard and expedited shipping fees are non-refundable unless we made an error with your order</li>
+                <li><strong>Return Shipping Costs:</strong> You're responsible for return shipping unless the return is due to our error</li>
+                <li><strong>Restocking Fees:</strong> We do not charge restocking fees on standard returns; however, special order items may incur a 15% restocking fee</li>
+            </ul>
+
+            <div class="info-box">
+                <h4>💳 Refund Methods by Payment Type</h4>
+                <p><strong>Credit Card:</strong> Refunded to the original card used for purchase. <strong>PayPal:</strong> Credited to your PayPal account. <strong>Store Credit:</strong> Applied to your account for future purchases. <strong>Gift Card:</strong> Balance restored to the original gift card. <strong>Afterpay/Klarna:</strong> Refunded according to the payment plan provider's policies; installment obligations will be adjusted accordingly.</p>
+            </div>
+        </section>
+
+        <!-- Exchange Policy -->
+        <section class="policy-section">
+            <h2>Exchange Policy and Options</h2>
+            <p>We understand that sometimes you need a different size, shade, or formulation to achieve your desired results. Our exchange policy is designed to make swapping products quick and convenient, ensuring you end up with the perfect products for your skincare needs.</p>
+
+            <h3>When Can You Exchange a Product?</h3>
+            <p>You can request an exchange within 30 days of delivery for the following reasons:</p>
+            <ul>
+                <li><strong>Wrong Size or Quantity:</strong> Ordered a travel size but need the full size, or vice versa</li>
+                <li><strong>Different Formulation Needed:</strong> Need to switch between cream, serum, or gel formulations</li>
+                <li><strong>Shade or Tint Adjustment:</strong> For tinted products that don't match your skin tone</li>
+                <li><strong>Product Recommendation Change:</strong> After consultation with our skincare specialists, a different product is more suitable for your needs</li>
+                <li><strong>Skin Reaction:</strong> Need to exchange for a product formulated for sensitive skin or with different active ingredients</li>
+            </ul>
+
+            <h3>Exchange Process</h3>
+            <p>Exchanges follow a similar process to returns but with some key differences to expedite delivery of your replacement product:</p>
+            
+            <h4>Option 1: Advance Exchange</h4>
+            <p>If you'd like to receive your replacement product immediately without waiting for your return to arrive at our facility, we offer an advance exchange option. We'll ship your replacement product as soon as you initiate the exchange, and you'll have 14 days to return the original item. If we don't receive the original item within 14 days, you'll be charged for the replacement product at the full retail price.</p>
+
+            <h4>Option 2: Standard Exchange</h4>
+            <p>With a standard exchange, you'll ship your original product back to us using the provided RMA number and return instructions. Once we receive and inspect the returned item, we'll immediately ship your replacement product at no additional cost. This option typically takes 2-3 weeks from start to finish but ensures you're not charged for both products.</p>
+
+            <h3>Exchange Cost Structure</h3>
+            <ul>
+                <li><strong>Same Price Items:</strong> No additional charge; we'll ship the replacement product free of charge</li>
+                <li><strong>Lower Price Item:</strong> The difference will be refunded to your original payment method</li>
+                <li><strong>Higher Price Item:</strong> You'll be charged the price difference before your replacement ships</li>
+                <li><strong>Shipping Costs:</strong> Free shipping on replacement products for exchanges; you're responsible for return shipping of the original item unless the exchange is due to our error</li>
+            </ul>
+        </section>
+
+        <!-- Non-Returnable Items -->
+        <section class="policy-section">
+            <h2>Non-Returnable Items and Exceptions</h2>
+            <p>While we strive to accommodate all reasonable return requests, certain product categories and conditions are not eligible for return due to health, safety, hygiene, and regulatory reasons. Please review this list carefully before making your purchase to ensure you're aware of these important restrictions.</p>
+
+            <h3>Products That Cannot Be Returned</h3>
+            <ul>
+                <li><strong>Final Sale Items:</strong> Products marked as "Final Sale," "Clearance," or purchased during closeout events are not eligible for return or exchange. These items are clearly marked on the product page and at checkout.</li>
+                <li><strong>Gift Cards and E-Gift Cards:</strong> All gift cards are non-refundable and non-exchangeable once purchased, but they never expire.</li>
+                <li><strong>Subscription Products:</strong> Items purchased through our auto-replenishment subscription program have special return conditions; contact customer service for details.</li>
+                <li><strong>Digital Products:</strong> Downloadable content such as e-books, virtual consultations, and online courses cannot be returned once accessed.</li>
+                <li><strong>Customized or Personalized Products:</strong> Products that have been customized with your name, initials, or specific formulations cannot be returned unless defective.</li>
+                <li><strong>Opened Hygiene Products:</strong> Certain hygiene-sensitive items like face masks, sheet masks, eye patches, and applicator tools cannot be returned once opened for health and safety reasons.</li>
+                <li><strong>Professional Treatment Kits:</strong> At-home chemical peel kits, microdermabrasion systems, and other professional-grade treatment products cannot be returned once opened due to safety regulations.</li>
+            </ul>
+
+            <h3>Return Exceptions and Special Cases</h3>
+            <p>Even for generally non-returnable items, we will make exceptions in the following circumstances:</p>
+            <ul>
+                <li><strong>Defective Products:</strong> If any product arrives defective, damaged, or not functioning as intended, we will accept a return and provide a full refund or replacement, even if it falls under a non-returnable category.</li>
+                <li><strong>Incorrect Shipments:</strong> If we shipped the wrong item or the wrong quantity, we will arrange for return pickup at no cost to you and send the correct product via expedited shipping.</li>
+                <li><strong>Damaged in Transit:</strong> Products damaged during shipping will be replaced free of charge with expedited delivery, and you don't need to return the damaged item unless it's a high-value product.</li>
+                <li><strong>Expired Products:</strong> If you receive a product that is expired or within 3 months of its expiration date, we'll accept a return and provide a replacement with the longest possible shelf life.</li>
+            </ul>
+
+            <div class="warning-box">
+                <h4>⚠ Important Health and Safety Notice</h4>
+                <p>For your safety and the safety of others, we cannot resell returned products that have been opened, used, or otherwise tampered with. All opened product returns are properly disposed of in accordance with environmental regulations and health safety standards. This policy protects you from receiving previously used or contaminated products and helps us maintain the highest quality standards for all our customers.</p>
+            </div>
+        </section>
+
+        <!-- Damaged or Defective Products -->
+        <section class="policy-section">
+            <h2>Damaged or Defective Products</h2>
+            <p>Your satisfaction and safety are our top priorities. If you receive a product that is damaged, defective, or not functioning as described, we will make it right immediately with no questions asked and no cost to you.</p>
+
+            <h3>What Qualifies as Damaged or Defective?</h3>
+            <p>A product is considered damaged or defective if it exhibits any of the following issues:</p>
+            <ul>
+                <li><strong>Physical Damage:</strong> Broken containers, cracked bottles, dented tubes, or damaged pumps and dispensers</li>
+                <li><strong>Leaking or Spillage:</strong> Product has leaked during shipping, causing loss of contents or contamination</li>
+                <li><strong>Broken Seals:</strong> Safety seals are broken or missing upon arrival, indicating possible tampering</li>
+                <li><strong>Incorrect Contents:</strong> The product inside doesn't match the label or description</li>
+                <li><strong>Quality Issues:</strong> Unusual color, consistency, or smell that indicates the product has degraded or was improperly manufactured</li>
+                <li><strong>Malfunctioning Components:</strong> Pumps that don't dispense, droppers that don't work, or caps that won't open or close properly</li>
+                <li><strong>Missing Components:</strong> Products that should include applicators, spatulas, or other tools that are missing</li>
+                <li><strong>Manufacturing Defects:</strong> Products with obvious formulation errors, separation that doesn't resolve with shaking, or other quality control issues</li>
+            </ul>
+
+            <h3>Reporting Damaged or Defective Products</h3>
+            <p>If you receive a damaged or defective product, please take the following steps to expedite resolution:</p>
+
+            <h4>1. Document the Issue</h4>
+            <p>Take clear photos of the damaged or defective product, including: (a) The product itself showing the defect, (b) The product packaging and label, (c) The outer shipping box if damaged, (d) Close-up images of any specific damage or quality issues. These photos help our team assess the situation quickly and accurately.</p>
+
+            <h4>2. Contact Us Immediately</h4>
+            <p>Reach out to our customer service team within 7 days of delivery. The sooner you report the issue, the faster we can resolve it. Provide your order number, detailed description of the problem, and attach the photos you took. You can contact us via phone at 1-800-771-9499, email at quality@skinceuticels.com, or through our live chat support.</p>
+
+            <h4>3. Product Replacement or Refund</h4>
+            <p>Once we verify the damage or defect (usually within 24 hours), we'll offer you these options: (a) <strong>Immediate Replacement:</strong> We'll ship a replacement product via expedited 2-day shipping at no cost to you, (b) <strong>Full Refund:</strong> If you prefer not to receive a replacement, we'll issue a full refund including original shipping costs, (c) <strong>Store Credit with Bonus:</strong> Receive store credit for 110% of the product value as our apology for the inconvenience.</p>
+
+            <h3>No Return Required for Most Cases</h3>
+            <p>In most cases of damaged or defective products, we don't require you to return the item. We'll ask you to safely dispose of the product according to local regulations. For high-value items (over $100), we may provide a prepaid return label for our quality control team to analyze the defect and improve our processes.</p>
+
+            <div class="success-box">
+                <h4>✓ Our Quality Guarantee</h4>
+                <p>Every product undergoes rigorous quality control testing before leaving our facility. However, if a product slips through our quality checks or is damaged during transit, we take full responsibility. We'll not only replace the product but also investigate the root cause to prevent similar issues in the future. Your feedback helps us maintain the highest standards of quality and customer service.</p>
+            </div>
+        </section>
+
+        <!-- International Returns -->
+        <section class="policy-section">
+            <h2>International Returns and Shipping</h2>
+            <p>We ship to select international destinations and want our global customers to have the same excellent return experience as our domestic customers. However, international returns involve additional considerations regarding shipping costs, customs duties, and processing times.</p>
+
+            <h3>International Return Policy</h3>
+            <p>Our 30-day return policy applies to international orders with the following modifications:</p>
+            <ul>
+                <li><strong>Return Window:</strong> 30 days from delivery date, accounting for longer shipping times</li>
+                <li><strong>Return Shipping Costs:</strong> Customer is responsible for all return shipping costs from the delivery country back to our US facility, including any customs fees or duties</li>
+                <li><strong>Customs and Duties:</strong> We cannot refund customs duties, import taxes, or VAT charges paid at the time of original delivery. These fees are non-refundable as they are paid to your local government.</li>
+                <li><strong>Longer Processing Times:</strong> International returns may take 4-6 weeks to process due to customs clearance and international shipping transit times</li>
+                <li><strong>Currency Exchange:</strong> Refunds are processed in the original currency of purchase. Currency exchange rate fluctuations are beyond our control and may affect the final refund amount.</li>
+            </ul>
+
+            <h3>Returning from Specific Regions</h3>
+            
+            <h4>European Union</h4>
+            <p>Under EU consumer protection laws, you have the right to cancel your order within 14 days of receipt without giving any reason. This right applies in addition to our 30-day satisfaction guarantee, giving you maximum flexibility. However, you're responsible for return shipping costs unless the return is due to our error. VAT charges cannot be refunded but should be automatically adjusted by customs when you return the product.</p>
+
+            <h4>United Kingdom</h4>
+            <p>UK customers have similar consumer rights as EU customers. Post-Brexit regulations still protect your right to return items within 14 days of receipt. Import duties and VAT paid on entry to the UK cannot be refunded by us but may be reclaimed through HMRC. We recommend using a tracked shipping method with customs documentation clearly stating "Returned Goods" to avoid additional charges.</p>
+
+            <h4>Canada</h4>
+            <p>Canadian customers can return products within 30 days. Use Canada Post or a courier service that provides customs clearance assistance. Clearly mark your return package as "Returned Goods - No Commercial Value" to minimize the risk of import charges when crossing back into the United States. NAFTA/USMCA provisions may allow duty-free return of goods, but this varies by product type and value.</p>
+
+            <h4>Australia and New Zealand</h4>
+            <p>Returns from Australia and New Zealand have longer transit times (typically 2-3 weeks). We recommend using Australia Post Express Post International or a courier service with tracking. Declare the goods as returns with zero commercial value to avoid customs delays. Note that some skincare products may require special export permits from Australia due to their regulations on personal care products.</p>
+
+            <h3>International Return Address</h3>
+            <p>All international returns should be shipped to our designated returns facility:</p>
+            <div class="info-box">
+                <p><strong>SkinCeuticels Skincare - International Returns</strong><br>
+                Attn: Returns Department (RMA# XXXXX)<br>
+                1234 Skincare Boulevard, Suite 500<br>
+                Los Angeles, CA 90001<br>
+                United States of America<br>
+                Phone: +1-800-771-9499</p>
+            </div>
+
+            <h3>International Shipping Insurance</h3>
+            <p>We strongly recommend purchasing shipping insurance for international returns, as we cannot be held responsible for packages lost or damaged during return transit. Keep all tracking numbers, customs forms, and shipping receipts until your refund is processed. Insurance typically costs 2-5% of the product value but provides complete protection during transit.</p>
+        </section>
+
+        <!-- Auto-Replenishment Returns -->
+        <section class="policy-section">
+            <h2>Auto-Replenishment and Subscription Returns</h2>
+            <p>Our Auto-Replenishment Subscription Program offers convenience and savings on your favorite SkinCeuticels products with automatic deliveries at your chosen frequency. If you need to return a subscription shipment or cancel your subscription, we've made the process straightforward and flexible.</p>
+
+            <h3>Subscription Product Returns</h3>
+            <p>Products purchased through our subscription program can be returned within 30 days of delivery, following the same return policy as regular purchases. However, please note these subscription-specific details:</p>
+            <ul>
+                <li><strong>Subscription Discount:</strong> If you return a subscription product, the refund will reflect the discounted subscription price you paid, not the regular retail price</li>
+                <li><strong>Free Gifts:</strong> Subscription members often receive free gifts with certain orders. If you return the product that qualified you for a free gift, the value of that gift will be deducted from your refund unless you return the gift as well (unopened)</li>
+                <li><strong>Loyalty Points:</strong> Returns will result in the deduction of any loyalty points or rewards that were earned from the original purchase</li>
+                <li><strong>First Box Guarantee:</strong> Your first subscription box is fully protected by our satisfaction guarantee. If you're not satisfied with any product in your first box, you can return it for a full refund or exchange</li>
+            </ul>
+
+            <h3>Managing Your Subscription</h3>
+            <p>Before processing a return, consider these subscription management options that might better suit your needs:</p>
+            <ul>
+                <li><strong>Skip a Delivery:</strong> If you have product remaining from previous shipments, you can skip your next delivery without canceling your subscription or losing your subscriber benefits</li>
+                <li><strong>Change Frequency:</strong> Adjust your delivery schedule from every 30, 60, or 90 days to match your usage rate</li>
+                <li><strong>Swap Products:</strong> Exchange products in your subscription without canceling, allowing you to try different items while maintaining your subscriber discount</li>
+                <li><strong>Pause Subscription:</strong> Temporarily pause your subscription for up to 6 months and resume when you're ready</li>
+                <li><strong>Cancel Anytime:</strong> Cancel your subscription at any time with no cancellation fees or penalties. You can reactivate your subscription later and retain your original subscriber benefits</li>
+            </ul>
+
+            <h3>Subscription Cancellation and Final Shipment</h3>
+            <p>If you decide to cancel your subscription, your cancellation will be effective immediately, and you will not be charged for future shipments. However, if a shipment has already been processed and shipped before your cancellation request, you will receive that final order and be charged for it. You can return this final shipment following our standard return policy if desired. To avoid charges for unwanted shipments, we recommend canceling or pausing your subscription at least 5 business days before your next scheduled delivery date.</p>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="policy-section">
+            <h2>Contact Us for Returns and Support</h2>
+            <p>Our dedicated customer service team is here to assist you with all return, refund, and exchange inquiries. We pride ourselves on responsive, knowledgeable, and friendly service that prioritizes your satisfaction and makes every interaction with our brand a positive experience.</p>
+
+            <h3>Customer Service Contact Methods</h3>
+            
+            <h4>Phone Support</h4>
+            <p><strong>Phone:</strong> 1-800-771-9499<br>
+            <strong>Hours:</strong> Monday-Friday: 9:00 AM - 8:00 PM EST | Saturday: 10:00 AM - 6:00 PM EST | Sunday: Closed<br>
+            <strong>Average Wait Time:</strong> Under 2 minutes<br>
+            <strong>Best For:</strong> Urgent issues, complex returns, or when you prefer speaking directly with a representative</p>
+
+            <h4>Email Support</h4>
+            <p><strong>General Returns:</strong> returns@skinceuticels.com<br>
+            <strong>Damaged/Defective Products:</strong> quality@skinceuticels.com<br>
+            <strong>International Returns:</strong> international@skinceuticels.com<br>
+            <strong>Subscription Issues:</strong> subscriptions@skinceuticels.com<br>
+            <strong>Response Time:</strong> Within 24 hours (usually within 4-6 hours during business hours)<br>
+            <strong>Best For:</strong> Non-urgent inquiries, detailed questions, or when you want a written record of communication</p>
+
+            <h4>Live Chat Support</h4>
+            <p><strong>Access:</strong> Available on our website via the chat icon in the bottom right corner<br>
+            <strong>Hours:</strong> Monday-Saturday: 9:00 AM - 9:00 PM EST | Sunday: 10:00 AM - 6:00 PM EST<br>
+            <strong>Response Time:</strong> Instant connection with a representative<br>
+            <strong>Best For:</strong> Quick questions, RMA number requests, or real-time guidance through the return process</p>
+
+            <h4>Mail Correspondence</h4>
+            <p><strong>Address:</strong><br>
+            SkinCeuticels Skincare Customer Service<br>
+            Attn: Returns Department<br>
+            1234 Skincare Boulevard, Suite 500<br>
+            Los Angeles, CA 90001<br>
+            United States<br>
+            <strong>Best For:</strong> Formal complaints, legal inquiries, or situations requiring written documentation</p>
+
+            <h3>What to Include When Contacting Us</h3>
+            <p>To help us assist you more efficiently, please have the following information ready when you contact our team:</p>
+            <ul>
+                <li>Order number (found in your confirmation email or on your packing slip)</li>
+                <li>Product name(s) you wish to return</li>
+                <li>Reason for return</li>
+                <li>Photos of damaged or defective products (if applicable)</li>
+                <li>Preferred resolution (refund, exchange, or store credit)</li>
+                <li>Any questions or concerns about the return process</li>
+            </ul>
+        </section>
+
+        <!-- Additional Terms -->
+        <section class="policy-section">
+            <h2>Additional Terms and Conditions</h2>
+            <p>Please review these additional terms that apply to all returns, refunds, and exchanges at SkinCeuticels Skincare. These terms are designed to protect both you and our business while ensuring fair and consistent treatment of all customers.</p>
+
+            <h3>Right to Refuse Returns</h3>
+            <p>While we accept most legitimate returns, we reserve the right to refuse returns in the following circumstances:</p>
+            <ul>
+                <li>Products returned without a valid RMA number after multiple reminders</li>
+                <li>Items returned after the 30-day return window has expired</li>
+                <li>Products that show signs of excessive use (less than 50% remaining)</li>
+                <li>Items returned in unsanitary or unacceptable condition</li>
+                <li>Products that have been tampered with, altered, or damaged after delivery</li>
+                <li>Returns from customers with a history of return abuse or fraudulent activity</li>
+                <li>Items missing original packaging, labels, or essential components</li>
+            </ul>
+
+            <h3>Return Abuse Policy</h3>
+            <p>We trust our customers and want to maintain a fair and sustainable return policy for everyone. However, we monitor return patterns and reserve the right to limit or deny returns to customers who exhibit signs of return abuse, including: excessive return rates (returning more than 50% of purchases), keeping products for extended periods before returning, or showing patterns consistent with wearing/using products with intent to return. If we identify concerning patterns, we'll reach out to discuss the situation and work toward a resolution before taking any action.</p>
+
+            <h3>Promotional Items and Free Gifts</h3>
+            <p>Free gifts, samples, or promotional items included with your order are not eligible for return or refund as they have no purchase value. If you return the product that qualified you for a free gift, you must also return the free gift (unopened) or the retail value of that gift will be deducted from your refund. Promotional codes and discounts applied to your original purchase will be proportionally applied to any refund calculations.</p>
+
+            <h3>Policy Updates and Changes</h3>
+            <p>We may update this return and refund policy periodically to reflect changes in our practices, legal requirements, or business operations. Any changes will be posted on this page with an updated "Last Modified" date. Material changes that negatively affect customer rights will only apply to purchases made after the change date. We encourage you to review this policy before making a purchase to ensure you understand the current terms.</p>
+
+            <h3>Dispute Resolution</h3>
+            <p>If you're not satisfied with our handling of your return or refund, please contact our Customer Care Manager at customercare@skinceuticels.com. We're committed to finding a fair resolution to any dispute. If we cannot reach a mutually agreeable solution, disputes will be resolved through binding arbitration in accordance with the American Arbitration Association rules, rather than through litigation.</p>
+        </section>
+
+        <!-- Final CTA -->
+        <div class="contact-cta">
+            <h2>Need Help With Your Return?</h2>
+            <p>Our friendly customer service team is ready to assist you with any questions about returns, refunds, or exchanges. We're here to ensure you have a smooth, hassle-free experience.</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="cta-btn">Contact Customer Service</a>
+                <a href="index.html" class="cta-btn cta-btn-secondary">Continue Shopping</a>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h4> Quick Reference Summary</h4>
+            <p><strong>Delivery Time:</strong> 3 business days | <strong>Return Window:</strong> 30 days from delivery | <strong>RMA Required:</strong> Yes, contact us first | <strong>Opened Products:</strong> Accepted with 50%+ remaining | <strong>Return Shipping:</strong> Customer pays (unless our error) | <strong>Refund Timeline:</strong> 3-5 business days after inspection | <strong>International Returns:</strong> Accepted with customer paying shipping | <strong>Exchanges:</strong> Available for same or different products | <strong>Customer Service:</strong> 1-800-771-9499</p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="skincare.html">Shop Serums</a></li>
+                    <li><a href="routine.html">Shop Routines</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="about.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="services.html">Explore Professional Treatments</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

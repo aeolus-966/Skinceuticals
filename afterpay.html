@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afterpay | SkinCeuticals</title>
+   <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+</head>
+<body>
+        <!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+<div class="page-hero">
+        <h1>Shop Now, Pay Later with Afterpay</h1>
+        <p>Split your purchase into 4 interest-free payments. Enjoy your SkinCeuticals products now and pay over time with no hidden fees.</p>
+    </div>
+
+    <div class="page-container">
+        <div class="content-section">
+            <h2>How Afterpay Works</h2>
+            <p>Afterpay lets you enjoy your skincare products now while paying over time. When you checkout with Afterpay, your purchase is split into 4 equal, interest-free installments. You pay the first installment at the time of purchase, then the remaining 3 installments are automatically charged every 2 weeks.</p>
+            <p>There are no hidden fees, no interest, and no impact on your credit score for using Afterpay (a soft credit check may be performed to determine eligibility). It is a simple, transparent way to budget for the skincare products you want.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>4 Easy Steps</h2>
+            <div class="three-column-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div style="text-align: center; padding: 20px;">
+                    <div style="width: 60px; height: 60px; background-color: #64c4e2; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24px; font-weight: bold;">1</div>
+                    <h3>Shop</h3>
+                    <p style="font-size: 14px;">Add your favorite SkinCeuticals products to your cart</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="width: 60px; height: 60px; background-color: #64c4e2; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24px; font-weight: bold;">2</div>
+                    <h3>Checkout</h3>
+                    <p style="font-size: 14px;">Select Afterpay as your payment method at checkout</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="width: 60px; height: 60px; background-color: #64c4e2; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24px; font-weight: bold;">3</div>
+                    <h3>Approve</h3>
+                    <p style="font-size: 14px;">Log in or create your free Afterpay account</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="width: 60px; height: 60px; background-color: #64c4e2; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24px; font-weight: bold;">4</div>
+                    <h3>Enjoy</h3>
+                    <p style="font-size: 14px;">Receive your order and pay in 4 installments</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="background-color: #f8f8f8; padding: 40px; margin: 40px 0; text-align: center;">
+            <h2>Payment Example</h2>
+            <p style="font-size: 18px; margin-bottom: 20px;">For a $200 order:</p>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+                <div><p style="font-weight: 600;">Today</p><p style="font-size: 24px; color: #64c4e2;">$50</p></div>
+                <div><p style="font-weight: 600;">2 weeks</p><p style="font-size: 24px; color: #64c4e2;">$50</p></div>
+                <div><p style="font-weight: 600;">4 weeks</p><p style="font-size: 24px; color: #64c4e2;">$50</p></div>
+                <div><p style="font-weight: 600;">6 weeks</p><p style="font-size: 24px; color: #64c4e2;">$50</p></div>
+            </div>
+            <p style="margin-top: 20px; font-size: 14px; color: #666;">0% interest. No hidden fees.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <h3>What do I need to use Afterpay?</h3>
+            <p>To use Afterpay, you must be at least 18 years old, have a valid credit or debit card, and have a US billing address. New Afterpay users will need to create a free account at checkout.</p>
+            
+            <h3>Is there a minimum or maximum purchase amount?</h3>
+            <p>The minimum purchase amount for Afterpay is $35. Maximum limits vary and are determined by Afterpay based on various factors.</p>
+            
+            <h3>What happens if I miss a payment?</h3>
+            <p>If you miss a payment, Afterpay may charge a late fee. Continued missed payments could result in your Afterpay account being suspended. We recommend setting up automatic payments to avoid any issues.</p>
+            
+            <h3>Can I return items purchased with Afterpay?</h3>
+            <p>Yes, our standard return policy applies to Afterpay purchases. When you return an item, Afterpay will adjust your payment schedule accordingly. Refunds are processed through Afterpay and may take a few days to reflect.</p>
+            
+            <h3>Does using Afterpay affect my credit score?</h3>
+            <p>Afterpay performs a soft credit check that does not affect your credit score. However, if you fail to make payments, Afterpay may report this to credit bureaus.</p>
+            
+            <h3>Can I pay off my purchase early?</h3>
+            <p>Yes, you can make payments early at any time through your Afterpay account with no additional fees.</p>
+        </div>
+
+        <div class="content-section" style="background-color: #f8f8f8; padding: 60px; margin-top: 60px;">
+            <h2 style="text-align: center;">Ready to Shop?</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 30px;">Explore our collection and use Afterpay at checkout to pay in 4 interest-free installments.</p>
+            <div style="text-align: center;">
+                <a href="skincare.html" class="btn-primary">SHOP NOW</a>
+            </div>
+        </div>
+    </div>
+
+     <!-- Footer -->
+    <footer class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="skincare.html">Shop Serums</a></li>
+                    <li><a href="routine.html">Shop Routines</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="about.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="services.html">Explore Professional Treatments</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                     <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

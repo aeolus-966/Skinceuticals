@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn | SkinCeuticels Skincare</title>
+   <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+</head>
+<body>
+
+        <!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+
+    <div class="page-hero-gradient">
+        <h1>Skincare Education Center</h1>
+        <p>Discover expert skincare advice, in-depth ingredient guides, and educational content to help you achieve your healthiest, most radiant skin. Our dermatologist-approved resources will transform the way you think about skincare.</p>
+    </div>
+
+    <div class="page-container">
+        <!-- Introduction Section -->
+        <div class="content-section">
+            <h2>Welcome to Your Skincare Journey</h2>
+            <p>Understanding your skin is the first step to achieving lasting results. At SkinCeuticals, we believe that informed consumers make better choices, which is why we've created this comprehensive education center. Whether you're new to skincare or a seasoned enthusiast, you'll find valuable insights to help you optimize your routine.</p>
+            <p>Our educational content is developed in collaboration with board-certified dermatologists, skincare researchers, and industry experts. Every article, guide, and tip is backed by scientific research and clinical evidence, ensuring you receive accurate, trustworthy information.</p>
+            <p>Take your time exploring the topics below, and don't hesitate to reach out to our skincare experts if you have questions. We're here to support you on your journey to healthier skin.</p>
+        </div>
+
+        <!-- Understanding Your Skin -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/e1.png" alt="Understanding Your Skin">
+            </div>
+            <div>
+                <h2>Understanding Your Skin</h2>
+                <p>Your skin is the largest organ of your body, serving as a protective barrier against environmental aggressors, regulating body temperature, and playing a crucial role in your overall health. Understanding how your skin works is essential for developing an effective skincare routine.</p>
+                <p>The skin consists of three main layers: the epidermis (outer layer), the dermis (middle layer), and the hypodermis (deepest layer). Each layer has unique functions and requires different types of care.</p>
+                <p>The epidermis is responsible for your skin's appearance and serves as the primary barrier. It contains melanocytes that produce melanin, the pigment that gives skin its color and provides natural sun protection.</p>
+                <p>The dermis contains collagen and elastin fibers that give skin its strength and elasticity. As we age, these fibers break down, leading to wrinkles and sagging. This layer also contains blood vessels, nerve endings, and hair follicles.</p>
+            </div>
+        </div>
+
+        <!-- Skin Types - DARK BACKGROUND -->
+        <div class="section-dark" style="margin: 0 -40px; padding: 80px 40px;">
+            <div style="max-width: 1400px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 36px; margin-bottom: 20px;">Know Your Skin Type</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">Identifying your skin type is crucial for selecting the right products and building an effective routine. Your skin type is largely determined by genetics, but can be influenced by factors like climate, hormones, diet, and lifestyle.</p>
+            
+            <div class="three-column-grid">
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 22px; margin-bottom: 16px;">Normal Skin</h3>
+                    <p>Normal skin is well-balanced, neither too oily nor too dry. It has a smooth texture, small pores, and few imperfections. If you have normal skin, you're fortunate to have a balanced complexion that tolerates most products well.</p>
+                    <p style="margin-top: 16px;">Focus on maintenance with a gentle cleanser, hydrating moisturizer, and daily sunscreen. Antioxidant serums can help preserve your skin's healthy state and prevent future damage.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 22px; margin-bottom: 16px;">Oily Skin</h3>
+                    <p>Oily skin produces excess sebum, resulting in a shiny appearance, enlarged pores, and a tendency toward breakouts. While oily skin can be challenging, it also ages more slowly due to the natural lubrication.</p>
+                    <p style="margin-top: 16px;">Use lightweight, non-comedogenic products that won't clog pores. Look for ingredients like salicylic acid and niacinamide to control oil production and minimize pore appearance.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 22px; margin-bottom: 16px;">Dry Skin</h3>
+                    <p>Dry skin lacks adequate natural oils, leading to tightness, flakiness, and a dull complexion. It may feel uncomfortable and show fine lines more prominently. Environmental factors and aging can exacerbate dryness.</p>
+                    <p style="margin-top: 16px;">Focus on hydrating and barrier-repairing ingredients like hyaluronic acid, ceramides, and rich moisturizers. Avoid harsh cleansers that strip natural oils.</p>
+                </div>
+            </div>
+            
+            <div class="three-column-grid" style="margin-top: 30px;">
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 22px; margin-bottom: 16px;">Combination Skin</h3>
+                    <p>Combination skin features both oily and dry areas, typically with an oily T-zone (forehead, nose, chin) and dry cheeks. This skin type requires a balanced approach that addresses multiple concerns.</p>
+                    <p style="margin-top: 16px;">Consider using different products on different areas of your face, or look for balanced formulations that hydrate without adding excess oil.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 22px; margin-bottom: 16px;">Sensitive Skin</h3>
+                    <p>Sensitive skin reacts easily to products, environmental factors, and stress, often resulting in redness, itching, or irritation. It requires gentle care and careful product selection.</p>
+                    <p style="margin-top: 16px;">Choose fragrance-free, hypoallergenic products with minimal ingredients. Patch test new products before full application.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333;">
+                    <h3 style="color: var(--brand-blue); font-size: 22px; margin-bottom: 16px;">Aging Skin</h3>
+                    <p>As we age, skin produces less collagen and elastin, leading to wrinkles, sagging, and loss of firmness. Age spots and uneven texture may also develop due to accumulated sun damage.</p>
+                    <p style="margin-top: 16px;">Incorporate anti-aging ingredients like retinol, vitamin C, and peptides. Focus on hydration and sun protection to prevent further damage.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <!-- Ingredient Guide -->
+        <div class="image-text-section reverse">
+            <div>
+                <img src="assets/e2.jpg" alt="Skincare Ingredients">
+            </div>
+            <div>
+                <h2>The Power of Key Ingredients</h2>
+                <p>Understanding skincare ingredients empowers you to make informed choices about the products you use. Here's what you need to know about the most effective active ingredients in modern skincare.</p>
+                <p><strong>Vitamin C (L-Ascorbic Acid):</strong> A powerful antioxidant that brightens skin, stimulates collagen production, and protects against environmental damage. Most effective at concentrations of 10-20% and pH below 3.5.</p>
+                <p><strong>Retinol (Vitamin A):</strong> The gold standard for anti-aging, retinol accelerates cell turnover, reduces fine lines, and improves skin texture. Start with low concentrations and gradually increase to avoid irritation.</p>
+                <p><strong>Hyaluronic Acid:</strong> A humectant that can hold up to 1000 times its weight in water, providing intense hydration and plumping effect. Works best when applied to damp skin.</p>
+            </div>
+        </div>
+
+        <!-- More Ingredients -->
+        <div class="content-section">
+            <h2>Essential Skincare Ingredients Explained</h2>
+            
+            <h3>Antioxidants</h3>
+            <p>Antioxidants are your skin's first line of defense against environmental damage. They neutralize free radicals—unstable molecules generated by UV exposure, pollution, and other environmental stressors—before they can damage skin cells and accelerate aging.</p>
+            <p>Key antioxidants include:</p>
+            <ul>
+                <li><strong>Vitamin C:</strong> Brightens, protects, and stimulates collagen. Our C E Ferulic combines 15% pure vitamin C with vitamins E and ferulic acid for enhanced stability and efficacy.</li>
+                <li><strong>Vitamin E:</strong> A fat-soluble antioxidant that works synergistically with vitamin C to enhance photoprotection and hydration.</li>
+                <li><strong>Ferulic Acid:</strong> A plant-based antioxidant that stabilizes vitamin C and E, doubling their photoprotective effects.</li>
+                <li><strong>Resveratrol:</strong> Found in grapes and red wine, this polyphenol has powerful anti-aging and anti-inflammatory properties.</li>
+                <li><strong>Green Tea Extract:</strong> Rich in polyphenols called catechins, green tea provides anti-inflammatory and antioxidant benefits.</li>
+            </ul>
+
+            <h3>Retinoids</h3>
+            <p>Retinoids are vitamin A derivatives that have been extensively studied and proven to improve multiple signs of aging. They work by binding to specific receptors in skin cells, influencing gene expression and accelerating cellular processes.</p>
+            <p>Benefits of retinoids include:</p>
+            <ul>
+                <li>Increased cell turnover, revealing fresher, younger-looking skin</li>
+                <li>Stimulation of collagen and elastin production</li>
+                <li>Reduction in fine lines, wrinkles, and age spots</li>
+                <li>Improved skin texture and pore appearance</li>
+                <li>Treatment and prevention of acne breakouts</li>
+            </ul>
+            <p>When starting retinoids, begin with a low concentration (0.25-0.3%) and use only 2-3 times per week, gradually increasing frequency as your skin adjusts. Always use sunscreen when using retinoids, as they increase sun sensitivity.</p>
+
+            <h3>Hydroxy Acids</h3>
+            <p>Hydroxy acids are chemical exfoliants that help remove dead skin cells and improve skin texture. They come in two main types:</p>
+            <ul>
+                <li><strong>Alpha Hydroxy Acids (AHAs):</strong> Water-soluble acids like glycolic and lactic acid that work on the skin's surface. Ideal for sun damage, fine lines, and uneven texture.</li>
+                <li><strong>Beta Hydroxy Acid (BHA):</strong> Salicylic acid is oil-soluble, allowing it to penetrate pores and treat acne-prone skin. Excellent for congested, oily skin.</li>
+                <li><strong>Polyhydroxy Acids (PHAs):</strong> Gentle exfoliants like gluconolactone that are suitable for sensitive skin due to their larger molecular size.</li>
+            </ul>
+
+            <h3>Hydrating Ingredients</h3>
+            <p>Proper hydration is essential for healthy, youthful-looking skin. Different types of hydrating ingredients work in different ways:</p>
+            <ul>
+                <li><strong>Humectants:</strong> Attract water from the environment and deeper skin layers. Examples include hyaluronic acid, glycerin, and honey.</li>
+                <li><strong>Emollients:</strong> Fill in gaps between skin cells, smoothing and softening skin. Examples include squalane, fatty acids, and cholesterol.</li>
+                <li><strong>Occlusives:</strong> Create a protective barrier to prevent water loss. Examples include petrolatum, beeswax, and silicones.</li>
+            </ul>
+        </div>
+
+        <!-- Building Your Routine -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/e3.webp" alt="Building Your Routine">
+            </div>
+            <div>
+                <h2>Building Your Perfect Routine</h2>
+                <p>A well-designed skincare routine addresses your specific concerns while supporting overall skin health. The order in which you apply products matters—applying them in the right sequence maximizes their effectiveness.</p>
+                <p><strong>Morning Routine:</strong></p>
+                <p>1. Cleanser - Remove overnight sebum and prepare skin<br>
+                2. Antioxidant Serum - Protect against daily environmental damage<br>
+                3. Eye Cream - Target delicate under-eye area<br>
+                4. Moisturizer - Hydrate and seal in actives<br>
+                5. Sunscreen - Essential protection (minimum SPF 30)</p>
+                <p><strong>Evening Routine:</strong></p>
+                <p>1. Cleanser/Double Cleanse - Remove makeup and daily buildup<br>
+                2. Treatment Serum - Apply actives like retinol or acids<br>
+                3. Eye Cream - Nourish while you sleep<br>
+                4. Moisturizer/Night Cream - Support overnight repair</p>
+            </div>
+        </div>
+
+        <!-- Common Skincare Mistakes -->
+        <div class="content-section">
+            <h2>Common Skincare Mistakes to Avoid</h2>
+            <p>Even with the best products, certain habits can undermine your skincare efforts. Here are the most common mistakes and how to correct them:</p>
+            
+            <h3>1. Skipping Sunscreen</h3>
+            <p>UV exposure is responsible for up to 90% of visible skin aging. Sunscreen should be worn daily, regardless of weather or season. Even on cloudy days, up to 80% of UV rays penetrate the clouds. Apply a broad-spectrum SPF 30+ sunscreen as the last step of your morning routine, and reapply every two hours when outdoors.</p>
+
+            <h3>2. Over-Exfoliating</h3>
+            <p>While exfoliation is important for removing dead skin cells and improving texture, too much can damage your skin barrier, leading to irritation, sensitivity, and even breakouts. Most people should exfoliate no more than 2-3 times per week. If your skin feels tight, looks red, or burns when applying products, you may be over-exfoliating.</p>
+
+            <h3>3. Using Too Many Active Ingredients at Once</h3>
+            <p>Layering multiple strong actives (like retinol, vitamin C, and acids) in the same routine can irritate skin and reduce effectiveness. Introduce new actives one at a time, and consider alternating them—for example, use vitamin C in the morning and retinol at night.</p>
+
+            <h3>4. Not Being Patient</h3>
+            <p>Skincare is a marathon, not a sprint. Most products take 4-12 weeks to show noticeable results, as that's how long it takes for skin cells to turn over. Don't give up on a product too quickly, but also don't continue using something that causes persistent irritation.</p>
+
+            <h3>5. Neglecting the Neck and Hands</h3>
+            <p>The neck and hands show signs of aging just as much as the face, but are often neglected. Extend your skincare routine to these areas, especially sunscreen and anti-aging treatments.</p>
+
+            <h3>6. Using Products in the Wrong Order</h3>
+            <p>Applying products from thinnest to thickest consistency ensures optimal absorption. Water-based products should be applied before oil-based ones, and actives should be applied to clean skin before moisturizer.</p>
+        </div>
+
+        <!-- Sun Protection -->
+        <div class="image-text-section reverse">
+            <div>
+                <img src="assets/e4.jpg" alt="Sun Protection">
+            </div>
+            <div>
+                <h2>The Importance of Sun Protection</h2>
+                <p>Sun protection is the single most important thing you can do for your skin. UV radiation causes premature aging, hyperpigmentation, and increases the risk of skin cancer. Understanding how to protect yourself is crucial.</p>
+                <p><strong>UVA vs UVB:</strong> UVB rays cause sunburn and affect the skin's surface, while UVA rays penetrate deeper and cause long-term damage like wrinkles and age spots. Both contribute to skin cancer. Choose "broad spectrum" sunscreens that protect against both.</p>
+                <p><strong>SPF Explained:</strong> SPF measures protection against UVB rays. SPF 30 blocks about 97% of UVB rays, while SPF 50 blocks about 98%. No sunscreen blocks 100%. The key is applying enough (about a quarter-teaspoon for the face) and reapplying regularly.</p>
+                <p><strong>Chemical vs. Physical:</strong> Chemical sunscreens absorb UV rays and convert them to heat, while physical (mineral) sunscreens contain zinc oxide or titanium dioxide that sit on the skin's surface and reflect UV rays. Both are effective when properly applied.</p>
+            </div>
+        </div>
+
+        <!-- Skincare for Different Ages -->
+        <div class="content-section">
+            <h2>Skincare Through the Decades</h2>
+            <p>Your skin's needs change as you age. Adapting your routine to address age-specific concerns helps you maintain healthy, beautiful skin at every stage of life.</p>
+
+            <h3>In Your 20s: Prevention</h3>
+            <p>Your 20s are about establishing good habits and preventing future damage. Focus on sun protection, basic hydration, and antioxidants. This is the time to start a consistent routine that you'll build upon in later years. If you're prone to breakouts, address them now to prevent scarring. Consider starting a gentle retinol to encourage cell turnover and build collagen reserves.</p>
+
+            <h3>In Your 30s: Early Intervention</h3>
+            <p>In your 30s, collagen production begins to slow, and you may notice the first fine lines. This is the time to intensify your anti-aging efforts. Upgrade to stronger retinoids, add targeted serums for specific concerns, and ensure you're getting adequate hydration. Eye cream becomes more important as crow's feet may start to appear.</p>
+
+            <h3>In Your 40s: Targeted Treatment</h3>
+            <p>During your 40s, hormonal changes can affect skin, leading to increased dryness, loss of elasticity, and more visible wrinkles. Add richer moisturizers, incorporate peptides to support collagen, and consider professional treatments like chemical peels or microneedling. Focus on brightening products if dark spots have appeared.</p>
+
+            <h3>In Your 50s and Beyond: Nourishment and Repair</h3>
+            <p>Post-menopausal skin needs extra nourishment. Estrogen decline leads to thinner, drier skin with reduced elasticity. Use rich, nourishing products and focus on barrier repair. Gentle exfoliation helps improve texture without irritation. Professional treatments can address more significant concerns.</p>
+        </div>
+
+        <!-- Lifestyle Factors -->
+        <div class="content-section">
+            <h2>Lifestyle Factors That Affect Your Skin</h2>
+            <p>Skincare isn't just about products—your lifestyle choices play a significant role in your skin's health and appearance.</p>
+
+            <h3>Diet and Nutrition</h3>
+            <p>What you eat shows on your skin. A diet rich in antioxidants (fruits, vegetables), omega-3 fatty acids (fish, nuts), and adequate protein supports healthy skin. Limit sugar and processed foods, which can contribute to inflammation and accelerate aging. Stay hydrated by drinking plenty of water throughout the day.</p>
+
+            <h3>Sleep</h3>
+            <p>During sleep, your body repairs and regenerates skin cells. Chronic sleep deprivation can lead to dull skin, dark circles, and accelerated aging. Aim for 7-9 hours of quality sleep per night. Sleeping on a silk pillowcase can help prevent creasing and reduce friction on hair.</p>
+
+            <h3>Stress</h3>
+            <p>Chronic stress triggers cortisol release, which can break down collagen, increase oil production, and worsen conditions like acne and eczema. Practice stress management through exercise, meditation, or hobbies you enjoy.</p>
+
+            <h3>Exercise</h3>
+            <p>Regular exercise increases blood flow, delivering oxygen and nutrients to skin cells. It also helps reduce stress and promotes better sleep. Just remember to cleanse after sweating to prevent breakouts.</p>
+
+            <h3>Smoking and Alcohol</h3>
+            <p>Smoking dramatically accelerates skin aging by reducing blood flow and breaking down collagen. Excessive alcohol dehydrates skin and causes inflammation. Reducing or eliminating these habits will have visible benefits for your skin.</p>
+        </div>
+
+        <!-- Professional Treatments -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/cons1.jpg" alt="Professional Treatments">
+            </div>
+            <div>
+                <h2>Professional Treatments</h2>
+                <p>While at-home skincare is essential, professional treatments can enhance and accelerate results. Working with a dermatologist or licensed aesthetician allows you to address concerns that topical products alone can't solve.</p>
+                <p><strong>Chemical Peels:</strong> Professional-strength peels remove damaged outer layers of skin, revealing fresher, more even-toned skin beneath. They range from superficial to deep, depending on your concerns.</p>
+                <p><strong>Microneedling:</strong> Creates controlled micro-injuries that trigger collagen production. Excellent for scars, wrinkles, and overall skin texture improvement.</p>
+                <p><strong>Laser Treatments:</strong> Various laser technologies can address everything from pigmentation to wrinkles to broken blood vessels with precision.</p>
+                <p><strong>Injectable Treatments:</strong> Botox relaxes muscles to smooth expression lines, while fillers restore volume lost with age.</p>
+            </div>
+        </div>
+
+        <!-- Seasonal Skincare -->
+        <div class="content-section">
+            <h2>Seasonal Skincare Adjustments</h2>
+            <p>Your skin's needs change with the seasons. Adjusting your routine accordingly helps maintain optimal skin health year-round.</p>
+
+            <h3>Winter</h3>
+            <p>Cold temperatures, low humidity, and indoor heating can strip moisture from skin. Switch to richer moisturizers, use a humidifier indoors, and don't forget sunscreen—UV rays are still damaging in winter, especially when reflected off snow. Consider adding facial oils or occlusive balms to lock in hydration.</p>
+
+            <h3>Spring</h3>
+            <p>As temperatures rise and humidity increases, you may be able to transition to lighter moisturizers. Spring is a good time to address any damage accumulated over winter with brightening treatments. Start ramping up sun protection as you spend more time outdoors.</p>
+
+            <h3>Summer</h3>
+            <p>Heat and humidity can lead to increased oil production and breakouts. Use lightweight, non-comedogenic products and mattifying sunscreen. Increase sunscreen application, especially if swimming or sweating. Antioxidants are particularly important in summer to combat increased free radical exposure.</p>
+
+            <h3>Fall</h3>
+            <p>Transition months are ideal for addressing summer sun damage with retinoids and exfoliating acids. Begin preparing for drier months by gradually introducing richer moisturizers. Consider professional treatments like peels, which are best done when sun exposure is reduced.</p>
+        </div>
+
+        <!-- Skincare Myths -->
+        <div class="content-section">
+            <h2>Skincare Myths Debunked</h2>
+            <p>There's a lot of misinformation about skincare. Let's separate fact from fiction.</p>
+
+            <h3>Myth: Natural is Always Better</h3>
+            <p><strong>Reality:</strong> "Natural" doesn't equal safe or effective. Many effective skincare ingredients are synthetic versions of natural compounds, optimized for stability and efficacy. Poison ivy is natural, but you wouldn't put it on your face. What matters is whether ingredients have been tested and proven safe and effective.</p>
+
+            <h3>Myth: You Don't Need Sunscreen Indoors</h3>
+            <p><strong>Reality:</strong> UVA rays penetrate windows, so if you're near windows during the day, you're getting UV exposure. Additionally, blue light from screens may contribute to skin damage, though more research is needed. If in doubt, wear sunscreen.</p>
+
+            <h3>Myth: Oily Skin Doesn't Need Moisturizer</h3>
+            <p><strong>Reality:</strong> All skin types need hydration. When oily skin is dehydrated, it can actually produce more oil to compensate. Use a lightweight, oil-free moisturizer to maintain balance.</p>
+
+            <h3>Myth: Higher SPF is Dramatically Better</h3>
+            <p><strong>Reality:</strong> SPF 30 blocks about 97% of UVB rays, while SPF 50 blocks about 98%. The difference is minimal. What matters more is applying enough product and reapplying regularly.</p>
+
+            <h3>Myth: Expensive Products Work Better</h3>
+            <p><strong>Reality:</strong> Price doesn't determine effectiveness. Some affordable products contain the same active ingredients as luxury brands. What matters is formulation, concentration of actives, and whether the product addresses your specific concerns.</p>
+        </div>
+
+        <!-- Resources Section -->
+        <div class="content-section" style="background-color: #f8f8f8; padding: 60px; margin-top: 60px;">
+            <h2 style="text-align: center;">Continue Your Education</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">Ready to put your knowledge into action? Explore our resources to find the perfect products for your skin.</p>
+            <div style="text-align: center;">
+                <a href="routine.html" class="btn-primary">BUILD YOUR ROUTINE</a>
+                <a href="skincare.html" class="btn-secondary" style="margin-left: 20px;">SHOP PRODUCTS</a>
+            </div>
+        </div>
+
+        <!-- Expert Consultation -->
+        <div class="content-section">
+            <h2>Get Expert Advice</h2>
+            <p>Still have questions? Our team of skincare experts is here to help. Whether you need help identifying your skin type, selecting the right products, or building a customized routine, we're just a call or click away.</p>
+            <ul>
+                <li>Call us at 1-800-771-9499 (Monday-Friday, 9AM-6PM EST)</li>
+                <li>Email us at skincare@skinceuticals.com</li>
+                <li>Chat with us live through our website</li>
+                <li>Find a SkinCeuticals professional near you for in-person consultation</li>
+            </ul>
+            <p>You can also connect with us on social media for daily skincare tips, product recommendations, and inspiration.</p>
+        </div>
+    </div>
+     <!-- Footer -->
+    <footer class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="skincare.html">Shop Serums</a></li>
+                    <li><a href="routine.html">Shop Routines</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="about.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="services.html">Explore Professional Treatments</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                     <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

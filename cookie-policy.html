@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Policy | SkinCeuticels Skincare</title>
+   <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+</head>
+<body>
+
+        <!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+
+    <div class="page-hero-gradient">
+        <h1>Cookie Policy</h1>
+        <p>This Cookie Policy explains how SkinCeuticals uses cookies and similar tracking technologies when you visit our website. Understanding how we use these technologies helps you make informed choices about your privacy.</p>
+    </div>
+
+    <div class="page-container">
+        <div class="content-section">
+            <p><strong>Last Updated:</strong> January 1, 2024</p>
+        </div>
+
+        <div class="content-section">
+            <h2>What Are Cookies?</h2>
+            <p>Cookies are small text files that are placed on your computer, smartphone, or other device when you visit a website. They are widely used to make websites work more efficiently, provide a better user experience, and give website owners useful information about how their sites are used.</p>
+            <p>Cookies can be "first-party" (set by us) or "third-party" (set by other companies whose services we use). They can be "session cookies" (deleted when you close your browser) or "persistent cookies" (remain on your device for a set period or until you delete them).</p>
+            <p>In addition to cookies, we may use other similar technologies such as pixel tags, web beacons, clear GIFs, and local storage to collect information about your interactions with our website and emails.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>How We Use Cookies</h2>
+            <p>We use cookies and similar technologies for the following purposes:</p>
+            
+            <h3>Essential Cookies</h3>
+            <p>These cookies are necessary for the website to function properly. They enable core functionality such as security, network management, and account access. You cannot opt out of these cookies as the website cannot function properly without them.</p>
+            <ul>
+                <li>Maintaining your session as you navigate the site</li>
+                <li>Remembering items in your shopping cart</li>
+                <li>Processing secure transactions</li>
+                <li>Enabling account login and authentication</li>
+                <li>Load balancing to ensure the site remains available</li>
+            </ul>
+
+            <h3>Performance & Analytics Cookies</h3>
+            <p>These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. This helps us improve our website's performance and user experience.</p>
+            <ul>
+                <li>Counting page visits and traffic sources</li>
+                <li>Understanding which pages are most and least popular</li>
+                <li>Seeing how visitors move around the site</li>
+                <li>Identifying site errors and performance issues</li>
+                <li>Testing different versions of pages</li>
+            </ul>
+
+            <h3>Functionality Cookies</h3>
+            <p>These cookies allow the website to remember choices you make and provide enhanced, personalized features.</p>
+            <ul>
+                <li>Remembering your preferences (language, region, etc.)</li>
+                <li>Personalizing content based on your interests</li>
+                <li>Remembering your login details (if you choose)</li>
+                <li>Enabling social media sharing features</li>
+            </ul>
+
+            <h3>Targeting & Advertising Cookies</h3>
+            <p>These cookies are used to make advertising messages more relevant to you. They track your browsing habits to show you ads that align with your interests.</p>
+            <ul>
+                <li>Delivering personalized advertisements</li>
+                <li>Limiting how many times you see an ad</li>
+                <li>Measuring the effectiveness of advertising campaigns</li>
+                <li>Building a profile of your interests</li>
+                <li>Retargeting you with relevant products after you leave our site</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>Third-Party Cookies</h2>
+            <p>Some cookies on our website are set by third-party services that we use. These include:</p>
+            <ul>
+                <li><strong>Google Analytics:</strong> Helps us understand website traffic and usage patterns</li>
+                <li><strong>Google Ads:</strong> Enables targeted advertising and conversion tracking</li>
+                <li><strong>Facebook/Meta:</strong> Powers social media features and advertising</li>
+                <li><strong>Instagram:</strong> Enables social media integration</li>
+                <li><strong>Pinterest:</strong> Enables social media sharing and advertising</li>
+                <li><strong>YouTube:</strong> Enables video content and analytics</li>
+                <li><strong>Hotjar:</strong> Provides user behavior insights through heatmaps and recordings</li>
+                <li><strong>Klaviyo:</strong> Powers our email marketing and personalization</li>
+            </ul>
+            <p>These third parties may use their own cookies to collect information about your activities on our site and other websites. We do not control these third-party cookies, and you should refer to their respective privacy policies for more information.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Managing Your Cookie Preferences</h2>
+            <p>You have several options for managing cookies:</p>
+            
+            <h3>Cookie Consent Tool</h3>
+            <p>When you first visit our website, you'll see a cookie consent banner that allows you to accept or decline non-essential cookies. You can update your preferences at any time by clicking "Cookie Settings" in the footer of our website.</p>
+            
+            <h3>Browser Settings</h3>
+            <p>Most web browsers allow you to control cookies through their settings. You can typically:</p>
+            <ul>
+                <li>View and delete cookies</li>
+                <li>Block all cookies</li>
+                <li>Block third-party cookies</li>
+                <li>Allow all cookies</li>
+                <li>Be notified when a cookie is set</li>
+            </ul>
+            <p>Here are links to cookie management instructions for common browsers:</p>
+            <ul>
+                <li>Google Chrome: chrome://settings/cookies</li>
+                <li>Mozilla Firefox: about:preferences#privacy</li>
+                <li>Safari: Preferences > Privacy</li>
+                <li>Microsoft Edge: edge://settings/privacy</li>
+            </ul>
+            
+            <h3>Opt-Out Tools</h3>
+            <p>You can opt out of interest-based advertising through these industry tools:</p>
+            <ul>
+                <li>Network Advertising Initiative: optout.networkadvertising.org</li>
+                <li>Digital Advertising Alliance: optout.aboutads.info</li>
+                <li>Google Ads Settings: adssettings.google.com</li>
+                <li>Facebook Ad Preferences: facebook.com/ads/preferences</li>
+            </ul>
+            
+            <h3>Do Not Track</h3>
+            <p>Some browsers offer a "Do Not Track" setting. While we support this functionality, please note that not all third parties respond to Do Not Track signals.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Consequences of Disabling Cookies</h2>
+            <p>If you choose to disable or delete cookies, please be aware that:</p>
+            <ul>
+                <li>Some features of our website may not work properly</li>
+                <li>You may not be able to log into your account or access saved preferences</li>
+                <li>Your shopping cart may not save items between sessions</li>
+                <li>You may see more generic advertising instead of personalized content</li>
+                <li>We won't be able to remember your preferences or previous visits</li>
+            </ul>
+            <p>Essential cookies cannot be disabled as they are required for the basic operation of our website.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Updates to This Policy</h2>
+            <p>We may update this Cookie Policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons. We will post any changes on this page and update the "Last Updated" date. We encourage you to review this policy periodically.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Contact Us</h2>
+            <p>If you have any questions about our use of cookies or this Cookie Policy, please contact us:</p>
+            <ul>
+                <li><strong>Email:</strong> privacy@skinceuticals.com</li>
+                <li><strong>Phone:</strong> 1-800-771-9499</li>
+                <li><strong>Mail:</strong> SkinCeuticals Privacy Office, 575 5th Avenue, New York, NY 10017</li>
+            </ul>
+        </div>
+
+        <div class="content-section" style="background-color: #f8f8f8; padding: 60px; margin-top: 60px;">
+            <h2 style="text-align: center;">Related Privacy Documents</h2>
+            <div class="three-column-grid" style="max-width: 900px; margin: 40px auto 0;">
+                <div style="text-align: center;">
+                    <h3><a href="privacy.html">Privacy Policy</a></h3>
+                    <p>Our complete privacy practices</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3><a href="privacy-choices.html">Your Privacy Choices</a></h3>
+                    <p>Manage your preferences</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3><a href="choices.html">Ad Choices</a></h3>
+                    <p>About interest-based advertising</p>
+                </div>
+            </div>
+        </div>
+    </div>
+     <!-- Footer -->
+    <footer class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="skincare.html">Shop Serums</a></li>
+                    <li><a href="routine.html">Shop Routines</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="about.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="services.html">Explore Professional Treatments</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                     <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

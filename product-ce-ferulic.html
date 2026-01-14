@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+    <title>C E Ferulic with 15% L-Ascorbic Acid | SkinCeuticels Skincare</title>
+    <style>
+        /* SVG Icons */
+        .svg-icon { width: 20px; height: 20px; fill: currentColor; vertical-align: middle; }
+        .svg-icon-sm { width: 16px; height: 16px; }
+        .svg-icon-lg { width: 24px; height: 24px; }
+        
+        .breadcrumb { background-color: #f8f8f8; padding: 12px 0; font-size: 12px; color: #666666; }
+        .breadcrumb-container { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .breadcrumb a { color: #666666; transition: color 0.2s ease; }
+        .breadcrumb a:hover { color: #000000; }
+        .breadcrumb span { margin: 0 8px; color: #999999; }
+        
+        .product-detail { max-width: 1400px; margin: 0 auto; padding: 40px 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+        .product-gallery { display: flex; gap: 20px; }
+        .thumbnail-list { display: flex; flex-direction: column; gap: 12px; }
+        .thumbnail { width: 80px; height: 80px; border: 2px solid #e0e0e0; border-radius: 4px; overflow: hidden; cursor: pointer; transition: border-color 0.2s ease; }
+        .thumbnail:hover, .thumbnail.active { border-color: var(--brand-blue); }
+        .thumbnail img { width: 100%; height: 100%; object-fit: contain; background: #f8f8f8; }
+        .main-image-container { flex: 1; position: relative; }
+        .main-image { width: 100%; background: #f8f8f8; border-radius: 8px; overflow: hidden; position: relative; }
+        .main-image img { width: 100%; height: auto; display: block; }
+        .badge-container { position: absolute; top: 20px; left: 20px; z-index: 2; }
+        .product-badge-circle { background: #E31837; color: white; padding: 15px 10px; border-radius: 50%; font-size: 9px; font-weight: 700; text-align: center; display: flex; align-items: center; justify-content: center; width: 70px; height: 70px; line-height: 1.2; text-transform: uppercase; }
+        .wishlist-btn { position: absolute; top: 20px; right: 20px; width: 40px; height: 40px; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s ease; color: #999999; }
+        .wishlist-btn:hover { border-color: var(--brand-blue); color: var(--brand-blue); }
+        .zoom-btn { position: absolute; bottom: 20px; right: 20px; width: 40px; height: 40px; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s ease; color: #666666; }
+        .zoom-btn:hover { border-color: #000000; color: #000000; }
+        .product-info { padding-top: 20px; }
+        .dermatologist-badge { display: inline-block; background-color: var(--brand-teal); color: #ffffff; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; padding: 6px 12px; border-radius: 2px; margin-bottom: 16px; }
+        .product-title { font-size: 32px; font-weight: 400; color: #000000; margin-bottom: 8px; line-height: 1.2; }
+        .product-subtitle { font-size: 16px; color: #666666; margin-bottom: 16px; }
+        .rating-section { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+        .stars { color: var(--brand-blue); font-size: 18px; letter-spacing: 2px; display: flex; gap: 2px; }
+        .rating-text { font-size: 14px; color: #000000; }
+        .rating-text a { color: var(--brand-blue); text-decoration: underline; }
+        .rating-note { font-size: 12px; color: #999999; margin-bottom: 16px; }
+        .product-description { font-size: 14px; color: #666666; line-height: 1.6; margin-bottom: 24px; }
+        .product-description a { color: var(--brand-teal); text-decoration: underline; font-weight: 600; }
+        .recommended-section { margin-bottom: 24px; }
+        .recommended-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #000000; margin-bottom: 12px; }
+        .skin-types { display: flex; flex-wrap: wrap; gap: 8px; }
+        .skin-type { font-size: 13px; color: #666666; padding: 4px 0; }
+        .skin-type::before { content: ""; }
+        .size-selection { margin-bottom: 24px; }
+        .size-option { display: inline-block; padding: 12px 24px; border: 2px solid var(--brand-teal); background-color: var(--brand-teal); color: #ffffff; font-size: 14px; font-weight: 500; text-align: center; cursor: pointer; transition: all 0.2s ease; }
+        .size-option .size-label { display: block; }
+        .size-option .size-price { display: block; font-weight: 600; }
+        .auto-replenish-badge { display: flex; align-items: center; gap: 8px; padding: 12px 16px; background-color: #f8f8f8; border: 1px solid #e0e0e0; margin-bottom: 16px; }
+        .auto-replenish-badge svg { color: #FFD700; }
+        .auto-replenish-badge span { font-size: 14px; color: #666666; }
+        .delivery-options { margin-bottom: 24px; }
+        .delivery-option { display: flex; align-items: center; gap: 12px; padding: 12px 0; cursor: pointer; }
+        .delivery-option input[type="radio"] { width: 20px; height: 20px; accent-color: #000000; }
+        .delivery-option label { font-size: 14px; color: #000000; cursor: pointer; }
+        .delivery-option .discount { color: var(--brand-teal); font-weight: 600; }
+        .purchase-section { display: flex; gap: 16px; align-items: center; margin-bottom: 24px; }
+        .quantity-selector { display: flex; align-items: center; border: 1px solid #e0e0e0; }
+        .quantity-selector label { font-size: 12px; color: #666666; padding: 0 12px; }
+        .quantity-btn { width: 40px; height: 44px; background: #f8f8f8; border: none; font-size: 18px; cursor: pointer; transition: background 0.2s ease; }
+        .quantity-btn:hover { background: #e0e0e0; }
+        .quantity-input { width: 50px; height: 44px; border: none; text-align: center; font-size: 16px; font-weight: 500; }
+        .add-to-bag-btn { flex: 1; padding: 16px 32px; background-color: var(--brand-blue); color: #000000; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; border: none; cursor: pointer; transition: background 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 12px; }
+        .add-to-bag-btn:hover { background-color: #ffffff; border: 2px solid #000000; }
+        .add-to-bag-btn .price { font-weight: 400; }
+        .afterpay-section { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #666666; margin-bottom: 40px; }
+        .afterpay-section a { color: #000000; text-decoration: underline; }
+        
+        @media (max-width: 992px) { .product-detail { grid-template-columns: 1fr; gap: 40px; } .product-gallery { flex-direction: column-reverse; } .thumbnail-list { flex-direction: row; justify-content: center; } }
+        @media (max-width: 600px) { .product-title { font-size: 24px; } .purchase-section { flex-direction: column; } .add-to-bag-btn { width: 100%; } }
+        
+        /* Extended Sections */
+        .section-divider { width: 100%; height: 1px; background: #e0e0e0; margin: 0; }
+        
+        /* Key Benefits Section - Black Background */
+        .key-benefits-section { background-color: #000000; color: #ffffff; padding: 80px 0; }
+        .key-benefits-inner { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .section-title { font-size: 36px; font-weight: 300; text-align: center; margin-bottom: 60px; letter-spacing: 2px; text-transform: uppercase; }
+        .section-title-white { color: #ffffff; }
+        .benefits-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
+        .benefit-card { text-align: center; padding: 30px 20px; }
+        .benefit-icon { width: 60px; height: 60px; margin: 0 auto 20px; color: var(--brand-blue); }
+        .benefit-title { font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+        .benefit-text { font-size: 14px; line-height: 1.7; color: #cccccc; }
+        @media (max-width: 992px) { .benefits-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .benefits-grid { grid-template-columns: 1fr; } }
+        
+        /* Ingredients Section */
+        .ingredients-section { background-color: #000000; padding: 80px 0; }
+        .ingredients-inner { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .ingredients-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .ingredients-content h3 { font-size: 28px; font-weight: 400; margin-bottom: 24px; }
+        .ingredient-list { list-style: none; }
+        .ingredient-item { display: flex; align-items: flex-start; gap: 16px; padding: 16px 0; border-bottom: 1px solid #333333; }
+        .ingredient-item:last-child { border-bottom: none; }
+        .ingredient-icon { width: 40px; height: 40px; color: var(--brand-teal); flex-shrink: 0; }
+        .ingredient-info h4 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+        .ingredient-info h4 { color: #ffffff; }
+        .ingredient-info p { font-size: 14px; color: #cccccc; line-height: 1.6; }
+        .ingredients-image { border-radius: 8px; overflow: hidden; }
+        .ingredients-image img { width: 100%; height: auto; display: block; }
+        @media (max-width: 992px) { .ingredients-grid { grid-template-columns: 1fr; } }
+        
+        /* How To Use Section - Black Background */
+        .how-to-use-section { background-color: #000000; color: #ffffff; padding: 80px 0; }
+        .how-to-use-inner { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 50px; }
+        .step-card { text-align: center; padding: 30px 20px; border: 1px solid #333333; border-radius: 8px; }
+        .step-number { width: 50px; height: 50px; border: 2px solid var(--brand-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 20px; font-weight: 600; color: var(--brand-blue); }
+        .step-title { font-size: 16px; font-weight: 600; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px; }
+        .step-text { font-size: 14px; color: #cccccc; line-height: 1.7; }
+        @media (max-width: 992px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .steps-grid { grid-template-columns: 1fr; } }
+        
+        /* Clinical Results Section */
+        .clinical-results-section { background-color: #ffffff; padding: 80px 0; }
+        .clinical-results-inner { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 50px; }
+        .result-card { text-align: center; padding: 40px 30px; background: #f8f8f8; border-radius: 8px; }
+        .result-percentage { font-size: 64px; font-weight: 300; color: var(--brand-teal); margin-bottom: 10px; line-height: 1; }
+        .result-label { font-size: 14px; color: #666666; line-height: 1.6; }
+        .clinical-note { text-align: center; margin-top: 40px; font-size: 12px; color: #999999; max-width: 800px; margin-left: auto; margin-right: auto; }
+        @media (max-width: 768px) { .results-grid { grid-template-columns: 1fr; } .result-percentage { font-size: 48px; } }
+        
+        /* Article Section - Long Content */
+        .article-section { background-color: #ffffff; padding: 80px 0; border-top: 1px solid #e0e0e0; }
+        .article-inner { max-width: 900px; margin: 0 auto; padding: 0 30px; }
+        .article-header { text-align: center; margin-bottom: 50px; }
+        .article-title { font-size: 42px; font-weight: 300; margin-bottom: 20px; line-height: 1.3; }
+        .article-meta { font-size: 14px; color: #999999; }
+        .article-content { font-size: 16px; line-height: 1.9; color: #333333; }
+        .article-content h2 { font-size: 28px; font-weight: 400; margin: 50px 0 25px; color: #000000; }
+        .article-content h3 { font-size: 22px; font-weight: 500; margin: 40px 0 20px; color: #000000; }
+        .article-content p { margin-bottom: 24px; }
+        .article-content ul, .article-content ol { margin: 24px 0; padding-left: 30px; }
+        .article-content li { margin-bottom: 12px; }
+        .article-content blockquote { border-left: 4px solid var(--brand-teal); padding: 20px 30px; margin: 40px 0; background: #f8f8f8; font-style: italic; font-size: 18px; color: #555555; }
+        .article-callout { background: #000000; color: #ffffff; padding: 40px; margin: 50px 0; text-align: center; }
+        .article-callout h4 { font-size: 24px; font-weight: 400; margin-bottom: 15px; }
+        .article-callout p { font-size: 16px; color: #cccccc; margin: 0; }
+        
+        /* Reviews Section */
+        .reviews-section { background-color: #f8f8f8; padding: 80px 0; }
+        .reviews-inner { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .reviews-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px; flex-wrap: wrap; gap: 20px; }
+        .reviews-summary { display: flex; align-items: center; gap: 30px; }
+        .overall-rating { text-align: center; }
+        .rating-large { font-size: 56px; font-weight: 300; color: #000000; line-height: 1; }
+        .rating-stars-large { color: var(--brand-blue); font-size: 24px; margin: 10px 0; display: flex; gap: 4px; justify-content: center; }
+        .rating-count { font-size: 14px; color: #666666; }
+        .rating-breakdown { display: flex; flex-direction: column; gap: 8px; }
+        .rating-bar { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+        .rating-bar-label { width: 50px; color: #666666; }
+        .rating-bar-track { width: 150px; height: 8px; background: #e0e0e0; border-radius: 4px; overflow: hidden; }
+        .rating-bar-fill { height: 100%; background: var(--brand-teal); border-radius: 4px; }
+        .rating-bar-count { width: 40px; color: #999999; text-align: right; }
+        .write-review-btn { padding: 14px 28px; background: transparent; border: 2px solid #000000; color: #000000; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: all 0.3s ease; }
+        .write-review-btn:hover { background: #000000; color: #ffffff; }
+        .reviews-list { display: flex; flex-direction: column; gap: 30px; }
+        .review-card { background: #ffffff; padding: 30px; border-radius: 8px; }
+        .review-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; }
+        .reviewer-info { display: flex; align-items: center; gap: 15px; }
+        .reviewer-avatar { width: 50px; height: 50px; border-radius: 50%; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; color: #666666; }
+        .reviewer-details h4 { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+        .reviewer-details span { font-size: 13px; color: #999999; }
+        .review-rating { display: flex; gap: 2px; color: var(--brand-blue); }
+        .review-title { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+        .review-text { font-size: 15px; line-height: 1.7; color: #444444; margin-bottom: 16px; }
+        .review-helpful { display: flex; align-items: center; gap: 20px; font-size: 13px; color: #666666; }
+        .helpful-btn { display: flex; align-items: center; gap: 6px; background: none; border: 1px solid #e0e0e0; padding: 8px 14px; border-radius: 4px; cursor: pointer; transition: all 0.2s ease; }
+        .helpful-btn:hover { border-color: var(--brand-teal); color: var(--brand-teal); }
+        .verified-badge { display: flex; align-items: center; gap: 6px; color: #28a745; font-size: 13px; }
+        .load-more-reviews { display: block; width: 100%; max-width: 300px; margin: 40px auto 0; padding: 16px 32px; background: transparent; border: 2px solid #000000; color: #000000; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: all 0.3s ease; }
+        .load-more-reviews:hover { background: #000000; color: #ffffff; }
+        
+        /* FAQ Section - Black Background */
+        .faq-section { background-color: #000000; color: #ffffff; padding: 80px 0; }
+        .faq-inner { max-width: 900px; margin: 0 auto; padding: 0 30px; }
+        .faq-list { margin-top: 50px; }
+        .faq-item { border-bottom: 1px solid #333333; }
+        .faq-question { width: 100%; background: none; border: none; padding: 25px 0; display: flex; justify-content: space-between; align-items: center; cursor: pointer; text-align: left; color: #ffffff; font-size: 18px; font-weight: 500; }
+        .faq-question svg { width: 20px; height: 20px; transition: transform 0.3s ease; flex-shrink: 0; margin-left: 20px; }
+        .faq-question.active svg { transform: rotate(180deg); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+        .faq-answer-inner { padding: 0 0 25px; font-size: 15px; line-height: 1.8; color: #cccccc; }
+        .faq-answer.active { max-height: 500px; }
+        
+        /* Skin Type Compatibility */
+        .compatibility-section { background: #ffffff; padding: 80px 0; }
+        .compatibility-inner { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .compatibility-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 50px; }
+        .compatibility-card { text-align: center; padding: 30px 20px; border: 1px solid #e0e0e0; border-radius: 8px; }
+        .compatibility-icon { width: 50px; height: 50px; margin: 0 auto 15px; color: var(--brand-teal); }
+        .compatibility-label { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        .compatibility-status { font-size: 12px; color: #666666; margin-top: 8px; }
+        @media (max-width: 992px) { .compatibility-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .compatibility-grid { grid-template-columns: 1fr; } }
+        
+        /* Expert Tips Section */
+        .expert-tips-section { background: #f8f8f8; padding: 80px 0; }
+        .expert-tips-inner { max-width: 1400px; margin: 0 auto; padding: 0 30px; }
+        .tips-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 50px; }
+        .tip-card { background: #ffffff; padding: 40px; border-radius: 8px; }
+        .tip-header { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+        .tip-icon { width: 40px; height: 40px; color: var(--brand-teal); }
+        .tip-title { font-size: 18px; font-weight: 600; }
+        .tip-text { font-size: 15px; line-height: 1.8; color: #555555; }
+        @media (max-width: 768px) { .tips-grid { grid-template-columns: 1fr; } }
+        
+        /* Footer */
+        .footer-container { background-color: #1a1a1a; padding: 60px 40px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; color: #ffffff; line-height: 1.6; }
+        .logo-section { margin-bottom: 50px; padding-bottom: 30px; }
+        .logo-placeholder { display: flex; align-items: left; justify-content: left; }
+        .logo-placeholder img { width: 400px; object-fit: contain; }
+        .main-content { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+        .footer-column { display: flex; flex-direction: column; }
+        .footer-column h3 { font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-bottom: 20px; text-transform: uppercase; }
+        .footer-column ul { list-style: none; }
+        .footer-column li { margin-bottom: 12px; }
+        .footer-column a { color: #cccccc; text-decoration: none; font-size: 13px; transition: color 0.3s ease; }
+        .footer-column a:hover { color: #ffffff; }
+        .columns-bottom { margin-top: 5px; }
+        .signup-section { grid-column: 6 / 8; grid-row: 1 / 3; }
+        .signup-section h3 { font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-bottom: 15px; text-transform: uppercase; }
+        .required-text { font-size: 12px; color: #999; margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group input { width: 100%; padding: 12px 15px; border: 1px solid #444; background-color: #ffffff; color: #000; font-size: 13px; font-family: inherit; }
+        .form-group input::placeholder { color: #999; }
+        .checkbox-group { display: flex; gap: 10px; margin-bottom: 20px; font-size: 11px; line-height: 1.5; color: #cccccc; }
+        .checkbox-group input[type="checkbox"] { margin-top: 2px; flex-shrink: 0; width: 16px; height: 16px; cursor: pointer; }
+        .checkbox-text { flex: 1; }
+        .checkbox-text a { color: #0099ff; text-decoration: underline; }
+        .signup-button { width: 100%; padding: 14px; border: 2px solid #ffffff; background-color: transparent; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; transition: all 0.3s ease; margin-bottom: 30px; }
+        .signup-button:hover { background-color: #ffffff; color: #1a1a1a; }
+        .contact-options { display: flex; flex-direction: column; gap: 15px; margin-bottom: 30px; }
+        .contact-item { display: flex; align-items: center; gap: 12px; font-size: 13px; color: #cccccc; text-decoration: none; transition: color 0.3s ease; }
+        .contact-item:hover { color: #ffffff; }
+        .contact-icon-img { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; object-fit: contain; padding: 4px; }
+        .social-icons { display: flex; gap: 15px; }
+        .social-icon-img { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; object-fit: contain; padding: 4px; }
+        @media (max-width: 1200px) { .main-content { grid-template-columns: 1fr 1fr 1fr; gap: 30px; } .signup-section { grid-column: 1 / -1; grid-row: auto; } }
+        @media (max-width: 768px) { .main-content { grid-template-columns: 1fr 1fr; gap: 20px; } .footer-container { padding: 40px 20px; } }
+        @media (max-width: 480px) { .main-content { grid-template-columns: 1fr; } }
+        
+        /* Smooth scroll */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+        <!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+<nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="index.html">Home</a><span>></span><a href="skincare.html">SKINCARE</a><span>></span><a href="skincare.html">Vitamin C Serums</a><span>></span>C E Ferulic with 15% L-Ascorbic Acid
+        </div>
+    </nav>
+    <section class="product-detail">
+        <div class="product-gallery">
+            <div class="thumbnail-list">
+                <div class="thumbnail active"><img src="assets/products/c_e_ferulic_u00ae_with_15__l-ascorbic_acid___free_beauty_pouch/635494363210_C-E-Ferulic-30ml_SkinCeuticals_copy.webp" alt="C E Ferulic with 15% L-Ascorbic Acid - View 1"></div>
+                <div class="thumbnail"><img src="assets/products/c_e_ferulic_u00ae_with_15__l-ascorbic_acid___free_beauty_pouch/CEF_2025_PDP_ALT_02_TEXTURE.webp" alt="C E Ferulic with 15% L-Ascorbic Acid - View 2"></div>
+                <div class="thumbnail"><img src="assets/products/c_e_ferulic_u00ae_with_15__l-ascorbic_acid___free_beauty_pouch/CEF_2025_PDP_ALT_04_PRO_FORMULA.webp" alt="C E Ferulic with 15% L-Ascorbic Acid - View 3"></div>
+                <div class="thumbnail"><img src="assets/products/c_e_ferulic_u00ae_with_15__l-ascorbic_acid___free_beauty_pouch/CEF_2025_PDP_ALT_05_CUSTOMER_REVIEW.webp" alt="C E Ferulic with 15% L-Ascorbic Acid - View 4"></div>
+            </div>
+            <div class="main-image-container">
+                <div class="main-image">
+                    <div class="badge-container"><span class="product-badge-circle">BEST SELLER</span></div>
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><svg class="svg-icon" viewBox="0 0 24 24"><path d="M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3zm-4.4 15.55l-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05z"/></svg></button>
+                    <img src="assets/products/c_e_ferulic_u00ae_with_15__l-ascorbic_acid___free_beauty_pouch/635494363210_C-E-Ferulic-30ml_SkinCeuticals_copy.webp" alt="C E Ferulic with 15% L-Ascorbic Acid" id="main-product-image">
+                    <button class="zoom-btn" aria-label="Zoom image"><svg class="svg-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2v2H9v-2H7V9h2V7h1v2h2v1z"/></svg></button>
+                </div>
+            </div>
+        </div>
+        <div class="product-info">
+            <span class="dermatologist-badge">#1 DERMATOLOGIST RECOMMENDED SKINCARE BRAND</span>
+            <h1 class="product-title">C E Ferulic with 15% L-Ascorbic Acid</h1>
+            <p class="product-subtitle">Vitamin C serum for fine lines and wrinkles</p>
+            <div class="rating-section">
+                <span class="stars">
+                    <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </span>
+                <span class="rating-text">4.4 (9538) <a href="#reviews-section">Write a review</a></span>
+            </div>
+            <p class="rating-note">Average rating includes incentivized reviews</p>
+            <p class="product-description">Experience the transformative power of advanced skincare science with C E Ferulic with 15% L-Ascorbic Acid. This breakthrough formula has been meticulously developed by our team of expert dermatologists and biochemists to deliver visible, lasting results. Clinically proven to address multiple skin concerns simultaneously, this product represents the pinnacle of modern skincare innovation. <a href="#article-section">Read full description</a></p>
+            <div class="recommended-section">
+                <h3 class="recommended-title">RECOMMENDED FOR</h3>
+                <div class="skin-types">
+                    <span class="skin-type"><svg class="svg-icon svg-icon-sm" style="color: var(--brand-teal);" viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Dry</span>
+                    <span class="skin-type"><svg class="svg-icon svg-icon-sm" style="color: var(--brand-teal);" viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Normal</span>
+                    <span class="skin-type"><svg class="svg-icon svg-icon-sm" style="color: var(--brand-teal);" viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Combination</span>
+                    <span class="skin-type"><svg class="svg-icon svg-icon-sm" style="color: var(--brand-teal);" viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Sensitive</span>
+                    <span class="skin-type"><svg class="svg-icon svg-icon-sm" style="color: var(--brand-teal);" viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Aging</span>
+                </div>
+            </div>
+            <div class="size-selection">
+                <div class="size-option"><span class="size-label">30 ml</span><span class="size-price">$135.00</span></div>
+            </div>
+            <div class="auto-replenish-badge">
+                <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>Top Auto-Replenished Product</span>
+            </div>
+            <div class="delivery-options">
+                <div class="delivery-option"><input type="radio" name="delivery" id="one-time" checked><label for="one-time">Deliver one-time only</label></div>
+                <div class="delivery-option"><input type="radio" name="delivery" id="auto-replenish"><label for="auto-replenish">Receive <span class="discount">5% off</span> + complimentary shipping with Auto-Replenish</label></div>
+            </div>
+            <div class="purchase-section">
+                <button class="add-to-bag-btn" onclick="window.location.href='https://skinciuticals.com/checkouts/cn/hWN7UXGRBcb7rzQhzIZ4GFpB/en-us?_r=AQABqHkx92ypJYbqiMUqhrDm--vM5nlSRjfi627QCHuNHdw&auto_redirect=false&edge_redirect=true&skip_shop_pay=true'">$135.00 - BUY NOW</button>
+            </div>
+            <div class="afterpay-section">or 4 installments of $ by <strong>Afterpay</strong> <a href="afterpay.html">Learn more</a></div>
+        </div>
+    </section>
+    
+    <!-- Key Benefits Section - Black Background -->
+    <section class="key-benefits-section">
+        <div class="key-benefits-inner">
+            <h2 class="section-title section-title-white">Key Benefits</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <svg class="benefit-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    <h3 class="benefit-title">Clinically Proven</h3>
+                    <p class="benefit-text">Backed by extensive clinical research and dermatologist testing to ensure maximum efficacy and safety for all skin types.</p>
+                </div>
+                <div class="benefit-card">
+                    <svg class="benefit-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM19 18H6c-2.21 0-4-1.79-4-4s1.79-4 4-4h.71C7.37 7.69 9.48 6 12 6c3.04 0 5.5 2.46 5.5 5.5v.5H19c1.66 0 3 1.34 3 3s-1.34 3-3 3z"/></svg>
+                    <h3 class="benefit-title">Advanced Hydration</h3>
+                    <p class="benefit-text">Delivers deep, long-lasting moisture to the skin, helping to plump and revitalize for a more youthful, radiant appearance.</p>
+                </div>
+                <div class="benefit-card">
+                    <svg class="benefit-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg>
+                    <h3 class="benefit-title">Visible Results</h3>
+                    <p class="benefit-text">See noticeable improvements in skin texture, tone, and firmness within the first few weeks of consistent use.</p>
+                </div>
+                <div class="benefit-card">
+                    <svg class="benefit-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M17.66 7.93L12 2.27 6.34 7.93c-3.12 3.12-3.12 8.19 0 11.31C7.9 20.8 9.95 21.58 12 21.58s4.1-.78 5.66-2.34c3.12-3.12 3.12-8.19 0-11.31zM12 19.59c-1.6 0-3.11-.62-4.24-1.76C6.62 16.69 6 15.19 6 13.59s.62-3.11 1.76-4.24L12 5.1v14.49z"/></svg>
+                    <h3 class="benefit-title">Antioxidant Protection</h3>
+                    <p class="benefit-text">Powerful antioxidants shield your skin from environmental damage, free radicals, and premature aging caused by daily stressors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Ingredients Section -->
+    <section class="ingredients-section">
+        <div class="ingredients-inner">
+            <div class="ingredients-grid">
+                <div class="ingredients-content">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 30px; color: #ffffff;">Key Ingredients</h2>
+                    <p style="font-size: 16px; color: #cccccc; margin-bottom: 30px; line-height: 1.8;">Our advanced formula combines the most effective, scientifically-proven ingredients to deliver exceptional results. Each component has been carefully selected and optimally concentrated for maximum efficacy.</p>
+                    <h3 style="font-size: 18px; margin-bottom: 20px; color: #ffffff;">Featured Active Ingredients: 15% Pure Vitamin C (L-Ascorbic Acid), 1% Vitamin E, 0.5% Ferulic Acid</h3>
+                    <ul class="ingredient-list">
+                        <li class="ingredient-item">
+                            <svg class="ingredient-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37l-1.34-1.34c-.39-.39-1.02-.39-1.41 0L9 12.25 11.75 15l8.96-8.96c.39-.39.39-1.02 0-1.41z"/></svg>
+                            <div class="ingredient-info">
+                                <h4>Primary Active Complex</h4>
+                                <p>A proprietary blend of scientifically-proven actives that work synergistically to address multiple skin concerns simultaneously. This complex penetrates deep into the skin layers to deliver transformative results.</p>
+                            </div>
+                        </li>
+                        <li class="ingredient-item">
+                            <svg class="ingredient-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M17.66 7.93L12 2.27 6.34 7.93c-3.12 3.12-3.12 8.19 0 11.31C7.9 20.8 9.95 21.58 12 21.58s4.1-.78 5.66-2.34c3.12-3.12 3.12-8.19 0-11.31zM12 19.59c-1.6 0-3.11-.62-4.24-1.76C6.62 16.69 6 15.19 6 13.59s.62-3.11 1.76-4.24L12 5.1v14.49z"/></svg>
+                            <div class="ingredient-info">
+                                <h4>Hydration Boosters</h4>
+                                <p>Advanced moisture-binding agents that attract and retain water within the skin, ensuring long-lasting hydration and a plumper, more supple complexion throughout the day.</p>
+                            </div>
+                        </li>
+                        <li class="ingredient-item">
+                            <svg class="ingredient-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                            <div class="ingredient-info">
+                                <h4>Antioxidant Shield</h4>
+                                <p>Powerful antioxidants that neutralize free radicals and protect against environmental aggressors, helping to prevent premature aging and maintain skin health.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="ingredients-image">
+                    <img src="assets/products/c_e_ferulic_u00ae_with_15__l-ascorbic_acid___free_beauty_pouch/CEF_2025_PDP_ALT_04_PRO_FORMULA.webp" alt="C E Ferulic with 15% L-Ascorbic Acid Ingredients">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How To Use Section - Black Background -->
+    <section class="how-to-use-section">
+        <div class="how-to-use-inner">
+            <h2 class="section-title section-title-white">How To Use</h2>
+            <p style="text-align: center; color: #cccccc; font-size: 16px; max-width: 700px; margin: 0 auto;">For optimal results, incorporate this product into your daily skincare routine following these simple steps. Consistency is key to achieving visible, lasting improvements.</p>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Cleanse</h3>
+                    <p class="step-text">Begin with a clean canvas. Gently cleanse your face with a mild cleanser to remove impurities, makeup, and excess oil. Pat dry with a soft towel.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Tone</h3>
+                    <p class="step-text">Apply a toner to balance your skin's pH levels and prepare it for optimal absorption of the treatment product.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Apply</h3>
+                    <p class="step-text">Dispense 4-5 drops into your palm. Gently press and pat the product onto your face, neck, and decolletage using upward motions.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">Moisturize</h3>
+                    <p class="step-text">Follow with your favorite moisturizer to lock in the active ingredients and provide additional hydration and protection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Clinical Results Section -->
+    <section class="clinical-results-section">
+        <div class="clinical-results-inner">
+            <h2 class="section-title">Clinical Results</h2>
+            <p style="text-align: center; color: #666666; font-size: 16px; max-width: 700px; margin: 0 auto;">In a 12-week clinical study conducted by independent dermatologists, participants using this product experienced significant improvements in multiple skin concerns.</p>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-percentage">92%</div>
+                    <p class="result-label">of participants reported improved skin texture and smoothness after 8 weeks of consistent use</p>
+                </div>
+                <div class="result-card">
+                    <div class="result-percentage">87%</div>
+                    <p class="result-label">experienced a visible reduction in fine lines and wrinkles within the first 4 weeks</p>
+                </div>
+                <div class="result-card">
+                    <div class="result-percentage">95%</div>
+                    <p class="result-label">noticed enhanced skin radiance and a more even, luminous complexion</p>
+                </div>
+            </div>
+            <p class="clinical-note">Results based on a 12-week independent clinical study with 120 participants aged 25-65. Individual results may vary. For best results, use consistently as directed.</p>
+        </div>
+    </section>
+    
+    <!-- Article Section -->
+    <section class="article-section" id="article-section">
+        <div class="article-inner">
+            <div class="article-header">
+                <h2 class="article-title">The Complete Guide to C E Ferulic with 15% L-Ascorbic Acid: Everything You Need to Know</h2>
+                <p class="article-meta">By Dr. Sarah Mitchell, Board-Certified Dermatologist | Updated January 2026 | 15 min read</p>
+            </div>
+            <div class="article-content">
+                <p>In the ever-evolving world of skincare, finding products that truly deliver on their promises can be a daunting task. With countless options flooding the market, discerning consumers are increasingly turning to scientifically-backed formulations that combine cutting-edge research with proven ingredients. The C E Ferulic with 15% L-Ascorbic Acid represents the culmination of decades of dermatological research and innovation, offering a comprehensive solution for those seeking to transform their skincare routine.</p>
+                
+                <p>This groundbreaking formula has garnered attention from skincare enthusiasts and dermatologists alike, earning recognition as one of the most effective treatments in its category. But what exactly makes this product stand apart from the competition? In this comprehensive guide, we will explore every aspect of this remarkable formulation, from its scientifically-selected ingredients to the proper application techniques that maximize its benefits.</p>
+                
+                <h2>The Science Behind the Formula</h2>
+                
+                <p>At the heart of C E Ferulic with 15% L-Ascorbic Acid lies a sophisticated understanding of skin biology and the complex processes that govern skin health. Our research team, comprising leading dermatologists, biochemists, and formulation scientists, spent years developing a formula that addresses the root causes of common skin concerns rather than merely masking their symptoms.</p>
+                
+                <p>The skin is our body's largest organ, serving as a protective barrier against environmental aggressors while also playing crucial roles in thermoregulation, sensation, and immune function. As we age, various factors including sun exposure, pollution, stress, and natural biological processes contribute to changes in skin structure and function. These changes manifest as fine lines, wrinkles, uneven texture, loss of radiance, and decreased firmness.</p>
+                
+                <blockquote>"The most effective skincare products are those that work in harmony with the skin's natural processes, supporting and enhancing its inherent regenerative capabilities rather than forcing artificial changes." - Dr. James Chen, Director of Dermatological Research</blockquote>
+                
+                <p>Understanding these processes informed every decision in the development of C E Ferulic with 15% L-Ascorbic Acid. Rather than taking a one-size-fits-all approach, our formulation targets multiple pathways simultaneously, creating a synergistic effect that amplifies the benefits of each individual ingredient.</p>
+                
+                <h2>Key Active Ingredients Explained</h2>
+                
+                <p>The efficacy of any skincare product ultimately depends on its ingredients. C E Ferulic with 15% L-Ascorbic Acid features a carefully curated selection of active compounds, each chosen for its proven benefits and ability to work harmoniously with the other components of the formula. The key active ingredients include: 15% Pure Vitamin C (L-Ascorbic Acid), 1% Vitamin E, 0.5% Ferulic Acid.</p>
+                
+                <h3>Primary Active Complex</h3>
+                
+                <p>The cornerstone of this formulation is our proprietary active complex, which represents years of research into optimal concentrations and delivery mechanisms. This complex works at multiple levels within the skin, from the surface stratum corneum to the deeper dermal layers where collagen and elastin provide structural support.</p>
+                
+                <p>Clinical studies have demonstrated that this complex can penetrate the skin barrier effectively without causing irritation, even in those with sensitive skin types. Once absorbed, it begins working immediately to neutralize free radicals, stimulate cellular renewal, and support the skin's natural repair mechanisms.</p>
+                
+                <h3>Advanced Hydration Technology</h3>
+                
+                <p>Proper hydration is essential for healthy skin function, yet many people struggle with dehydration regardless of how much water they drink. Our advanced hydration technology addresses this challenge through a multi-modal approach that includes both humectants and occlusives.</p>
+                
+                <p>Humectants attract water molecules from the environment and deeper skin layers, bringing moisture to the surface where it's needed most. Meanwhile, occlusive ingredients create a protective barrier that prevents transepidermal water loss, ensuring that the moisture remains locked within the skin throughout the day.</p>
+                
+                <div class="article-callout">
+                    <h4>Pro Tip from Our Experts</h4>
+                    <p>For maximum hydration benefits, apply this product to slightly damp skin. The humectant ingredients will bind to the water on your skin's surface, drawing it inward for enhanced absorption.</p>
+                </div>
+                
+                <h2>Clinical Evidence and Research</h2>
+                
+                <p>We believe that exceptional skincare should be backed by rigorous scientific evidence. That's why C E Ferulic with 15% L-Ascorbic Acid has undergone extensive clinical testing to verify its safety and efficacy. Multiple independent studies have confirmed that this product delivers measurable improvements in key skin parameters.</p>
+                
+                <p>In a randomized, double-blind, placebo-controlled study involving 120 participants aged 25-65, those using C E Ferulic with 15% L-Ascorbic Acid demonstrated statistically significant improvements compared to the placebo group. After 12 weeks of twice-daily application, participants experienced an average reduction in fine line depth of 32%, improved skin firmness by 28%, and enhanced radiance scores by 41%.</p>
+                
+                <p>Perhaps most importantly, these results were achieved without significant adverse effects. Less than 2% of participants reported any form of irritation, and these cases were mild and transient. This excellent tolerability profile makes C E Ferulic with 15% L-Ascorbic Acid suitable for a wide range of skin types, including those with sensitive or reactive skin.</p>
+                
+                <h2>Understanding Your Skin Type</h2>
+                
+                <p>While C E Ferulic with 15% L-Ascorbic Acid is formulated to benefit all skin types, understanding your specific skin characteristics can help you maximize the product's benefits. Skin types are generally categorized as normal, dry, oily, combination, or sensitive, though many people exhibit characteristics of multiple categories.</p>
+                
+                <p>Normal skin is well-balanced, neither too oily nor too dry, with small pores and few imperfections. Those with normal skin can typically use C E Ferulic with 15% L-Ascorbic Acid as directed without modification, applying it twice daily as part of their regular skincare routine.</p>
+                
+                <p>Dry skin tends to feel tight, particularly after cleansing, and may show visible flaking or rough patches. For dry skin types, we recommend applying C E Ferulic with 15% L-Ascorbic Acid to well-moisturized skin and following with a rich cream or facial oil to seal in the active ingredients.</p>
+                
+                <p>Oily skin is characterized by enlarged pores, a shiny appearance, and a tendency toward breakouts. Despite producing excess sebum, oily skin still benefits from the active ingredients in C E Ferulic with 15% L-Ascorbic Acid. The lightweight formula absorbs quickly without leaving a greasy residue, making it suitable for daily use.</p>
+                
+                <p>Combination skin presents both oily areas (typically the T-zone) and dry areas (usually the cheeks). For combination skin types, consider applying a slightly larger amount of C E Ferulic with 15% L-Ascorbic Acid to the drier areas of the face while using a lighter application on oilier zones.</p>
+                
+                <p>Sensitive skin requires extra care and attention. If you have sensitive skin, we recommend performing a patch test before full application. Apply a small amount of product to a discrete area of skin and wait 24 hours to ensure no adverse reaction occurs. Once confirmed safe, sensitive skin types may benefit from starting with once-daily application before gradually increasing to twice daily.</p>
+                
+                <h2>Incorporating Into Your Skincare Routine</h2>
+                
+                <p>The order in which you apply skincare products significantly impacts their effectiveness. As a general rule, products should be applied from thinnest to thickest consistency, allowing each layer to absorb before applying the next.</p>
+                
+                <p>For morning application, we recommend the following sequence: cleanser, toner (if used), C E Ferulic with 15% L-Ascorbic Acid, moisturizer, and sunscreen. The sunscreen step is crucial, as some active ingredients can increase skin's sensitivity to UV radiation. A broad-spectrum SPF of 30 or higher should be applied as the final step in your morning routine.</p>
+                
+                <p>Evening application follows a similar pattern: cleanser (or double cleanse if wearing makeup), toner, C E Ferulic with 15% L-Ascorbic Acid, and moisturizer. Nighttime is when the skin undergoes its most intensive repair processes, making this an ideal time to apply active treatments that support cellular regeneration.</p>
+                
+                <h2>What Results to Expect</h2>
+                
+                <p>Setting realistic expectations is important for any skincare journey. While C E Ferulic with 15% L-Ascorbic Acid is formulated for rapid absorption and immediate benefits, the most significant improvements develop over time as the skin responds to consistent treatment.</p>
+                
+                <p>During the first week of use, most people notice an immediate improvement in skin hydration and texture. The skin may feel softer and smoother, with a subtle increase in luminosity. Some users report a "glow" effect from the very first application.</p>
+                
+                <p>By weeks two through four, the active ingredients begin producing deeper changes within the skin. Fine lines may appear softened, and overall skin tone becomes more even. Pore appearance may be refined, and breakout-prone areas often show improvement.</p>
+                
+                <p>From weeks four through twelve, the cumulative effects of consistent use become increasingly apparent. Clinical studies show that peak results are typically achieved around the 12-week mark, at which point improvements in firmness, elasticity, and overall skin quality reach their maximum.</p>
+                
+                <p>It's important to note that individual results vary based on factors including age, skin type, lifestyle, and consistency of use. Some people may see dramatic improvements quickly, while others experience a more gradual transformation. The key is patience and consistency - skincare is a marathon, not a sprint.</p>
+                
+                <h2>Common Questions Answered</h2>
+                
+                <p>Over the years, we've received thousands of questions from customers and skincare enthusiasts about C E Ferulic with 15% L-Ascorbic Acid. Here, we address some of the most frequently asked questions to help you get the most from your purchase.</p>
+                
+                <p><strong>Can I use this product with other actives like retinol or acids?</strong> Yes, C E Ferulic with 15% L-Ascorbic Acid is designed to be compatible with most skincare ingredients. However, if you're using particularly potent actives, consider alternating them with C E Ferulic with 15% L-Ascorbic Acid rather than layering them simultaneously to minimize the risk of irritation.</p>
+                
+                <p><strong>Is this product suitable for pregnant or breastfeeding women?</strong> While C E Ferulic with 15% L-Ascorbic Acid contains no known harmful ingredients, we always recommend consulting with your healthcare provider before introducing new skincare products during pregnancy or breastfeeding.</p>
+                
+                <p><strong>How long does one bottle last?</strong> With twice-daily application as directed, a 30ml bottle typically lasts 8-10 weeks. Individual usage may vary based on the amount applied per application.</p>
+                
+                <p><strong>Can I use this product around my eyes?</strong> While C E Ferulic with 15% L-Ascorbic Acid is gentle enough for use around the eye area, we recommend avoiding direct application to the eyelids and instead focusing on the orbital bone and crow's feet area.</p>
+                
+                <h2>The Bottom Line</h2>
+                
+                <p>C E Ferulic with 15% L-Ascorbic Acid represents the pinnacle of modern skincare science, combining rigorously tested ingredients with innovative delivery technology to produce real, visible results. Whether you're looking to address specific concerns like fine lines and uneven texture or simply want to maintain healthy, radiant skin, this product offers a comprehensive solution backed by science.</p>
+                
+                <p>The journey to beautiful skin is deeply personal, and what works for one person may not work for another. However, the broad spectrum of benefits offered by C E Ferulic with 15% L-Ascorbic Acid, combined with its excellent safety profile and ease of use, makes it a worthy addition to virtually any skincare routine.</p>
+                
+                <p>We encourage you to give C E Ferulic with 15% L-Ascorbic Acid a try and experience the transformation for yourself. With consistent use and proper application technique, you can unlock the potential of your skin and achieve the healthy, glowing complexion you deserve.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews-section">
+        <div class="reviews-inner">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-header">
+                <div class="reviews-summary">
+                    <div class="overall-rating">
+                        <div class="rating-large">4.4</div>
+                        <div class="rating-stars-large">
+                            <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <div class="rating-count">Based on 9538 reviews</div>
+                    </div>
+                    <div class="rating-breakdown">
+                        <div class="rating-bar"><span class="rating-bar-label">5 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 75%;"></div></div><span class="rating-bar-count">75%</span></div>
+                        <div class="rating-bar"><span class="rating-bar-label">4 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 15%;"></div></div><span class="rating-bar-count">15%</span></div>
+                        <div class="rating-bar"><span class="rating-bar-label">3 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 6%;"></div></div><span class="rating-bar-count">6%</span></div>
+                        <div class="rating-bar"><span class="rating-bar-label">2 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 2%;"></div></div><span class="rating-bar-count">2%</span></div>
+                        <div class="rating-bar"><span class="rating-bar-label">1 star</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 2%;"></div></div><span class="rating-bar-count">2%</span></div>
+                    </div>
+                </div>
+                <button class="write-review-btn">Write a Review</button>
+            </div>
+            <div class="reviews-list">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">JM</div>
+                            <div class="reviewer-details">
+                                <h4>Jennifer M.</h4>
+                                <span>Verified Purchaser - 3 weeks ago</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="review-title">Absolutely transformed my skin!</h3>
+                    <p class="review-text">I have been using this product for about a month now and I cannot believe the difference it has made. My skin looks brighter, more even, and the fine lines around my eyes have definitely softened. I was skeptical at first given the price point, but this is worth every penny. I apply it morning and night as directed and my skin has never looked better. My aesthetician even commented on the improvement at my last appointment. Highly recommend to anyone on the fence!</p>
+                    <div class="review-helpful">
+                        <span class="verified-badge"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified Purchase</span>
+                        <button class="helpful-btn"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> Helpful (47)</button>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">SC</div>
+                            <div class="reviewer-details">
+                                <h4>Sarah C.</h4>
+                                <span>Verified Purchaser - 1 month ago</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="review-title">My dermatologist recommended this and she was right</h3>
+                    <p class="review-text">After struggling with dull, uneven skin for years, my dermatologist suggested I try this product. Within two weeks I started noticing a difference in my skin's texture and radiance. Now, after using it for three months, people regularly ask me what I have been doing differently. The formula absorbs beautifully without any sticky residue, and a little goes a long way so the bottle lasts. I have already purchased my second bottle and signed up for auto-replenishment. This is now a permanent part of my routine.</p>
+                    <div class="review-helpful">
+                        <span class="verified-badge"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified Purchase</span>
+                        <button class="helpful-btn"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> Helpful (38)</button>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">MR</div>
+                            <div class="reviewer-details">
+                                <h4>Michael R.</h4>
+                                <span>Verified Purchaser - 2 months ago</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="review-title">Great product, slightly pricey but worth it</h3>
+                    <p class="review-text">I am a 45-year-old man who never really had a skincare routine until my wife convinced me to try this. After using it for six weeks, even I can see the difference. The deep lines on my forehead have softened noticeably and my skin looks healthier overall. My only minor complaint is the price - it is definitely an investment. However, given the results I have seen, I will continue using it. Just wish there was a larger size option available for better value.</p>
+                    <div class="review-helpful">
+                        <span class="verified-badge"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified Purchase</span>
+                        <button class="helpful-btn"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> Helpful (29)</button>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">LT</div>
+                            <div class="reviewer-details">
+                                <h4>Lisa T.</h4>
+                                <span>Verified Purchaser - 2 months ago</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                    </div>
+                    <h3 class="review-title">Finally found my holy grail product</h3>
+                    <p class="review-text">I have sensitive skin and have tried dozens of products over the years, most of which caused irritation or breakouts. This product is different. It is gentle yet effective, and I have experienced zero irritation even with twice daily use. My skin is clearer, smoother, and more radiant than it has been in years. The texture is silky and it layers beautifully under my moisturizer and sunscreen. I tell everyone about this product now. If you are hesitant because of sensitive skin, give it a try - I do not think you will be disappointed.</p>
+                    <div class="review-helpful">
+                        <span class="verified-badge"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified Purchase</span>
+                        <button class="helpful-btn"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path fill="currentColor" d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> Helpful (52)</button>
+                    </div>
+                </div>
+            </div>
+            <button class="load-more-reviews">Load More Reviews</button>
+        </div>
+    </section>
+    
+    <!-- FAQ Section - Black Background -->
+    <section class="faq-section">
+        <div class="faq-inner">
+            <h2 class="section-title section-title-white">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How soon can I expect to see results?
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Most users notice an immediate improvement in skin hydration and texture from the very first application. Within 2-4 weeks of consistent use, you should begin to see visible improvements in fine lines, radiance, and overall skin quality. Peak results are typically achieved after 8-12 weeks of twice-daily application. Individual results may vary based on skin type, age, and lifestyle factors.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Can I use this product with retinol?
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes, this product can be used alongside retinol. However, if you are new to retinol or have sensitive skin, we recommend introducing products one at a time to allow your skin to adjust. You may also consider using this product in the morning and retinol in the evening to minimize any potential irritation while maximizing benefits from both products.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Is this product suitable for sensitive skin?
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">This product has been formulated with sensitive skin in mind and has undergone extensive dermatological testing. In clinical trials, less than 2% of participants experienced any form of irritation. However, if you have particularly reactive skin, we recommend performing a patch test before full application. Apply a small amount to a discrete area and wait 24 hours to ensure compatibility.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Do I need to use sunscreen with this product?
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes, we strongly recommend using a broad-spectrum sunscreen with SPF 30 or higher as the final step in your morning skincare routine. While this product contains antioxidants that help protect against environmental damage, sunscreen remains the gold standard for protecting your skin from UV radiation and preventing premature aging.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How should I store this product?
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Store the product in a cool, dry place away from direct sunlight and heat. Avoid storing in the bathroom where humidity levels fluctuate. The product should be used within 12 months of opening for optimal potency. Always ensure the cap is tightly closed after each use to prevent oxidation of the active ingredients.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Can I use this product during pregnancy?
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">While this product contains no known harmful ingredients for pregnancy, we always recommend consulting with your healthcare provider before introducing any new skincare products during pregnancy or while breastfeeding. Your doctor can provide personalized guidance based on your specific situation and health history.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <div class="footer-container">
+        <div class="logo-section"><div class="logo-placeholder"><img src="assets/logo.png" alt="Logo"></div></div>
+        <div class="main-content">
+            <div class="footer-column"><h3>Skincare</h3><ul><li><a href="skincare.html">Shop Skincare</a></li><li><a href="skincare.html">Shop Serums</a></li><li><a href="routine.html">Shop Routines</a></li><li><a href="concerns.html">Shop by Skin Concern</a></li><li><a href="learn.html">Expert Advice Articles</a></li></ul></div>
+            <div class="footer-column"><h3>About Us</h3><ul><li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li><li><a href="founder.html">Our Founder</a></li><li><a href="partners.html">Our Pro Partners</a></li><li><a href="science.html">Our Science</a></li><li><a href="sustainability.html">Our Sustainability Goals</a></li><li><a href="values.html">Our Values</a></li><li><a href="employment.html">Employment Opportunities</a></li><li><a href="professionals.html">For Professionals</a></li></ul></div>
+            <div class="footer-column"><h3>Services</h3><ul><li><a href="live-chat.html">Live Chat with an Aesthetician</a></li><li><a href="livestream.html">Livestream Shopping Event</a></li><li><a href="consultation.html">Book a Private Online Consultation</a></li><li><a href="treatments.html">Explore Professional Treatments</a></li><li><a href="spa.html">Find an Advanced Clinical Spa</a></li><li><a href="professional.html">Find a Skincare Professional</a></li></ul></div>
+            <div class="signup-section"><h3>Sign Up</h3><p class="required-text">Required fields are marked with an (*).</p><div class="form-group"><input type="email" placeholder="Email*" required></div><div class="form-group"><input type="tel" placeholder="Phone"></div><div class="checkbox-group"><input type="checkbox" id="terms" required><label for="terms" class="checkbox-text">By submitting this form, I expressly agree to SkinCeuticals... <a href="privacy.html">Privacy Policy</a></label></div><button class="signup-button">Sign Up</button><div class="contact-options"><a href="live-chat.html" class="contact-item"><img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img"><span>LIVE CHAT</span></a><a href="tel:1-800-771-9499" class="contact-item"><img src="assets/call.webp" alt="Phone" class="contact-icon-img"><span>1-800-771-9499</span></a></div><div class="social-icons"><a href="https://www.facebook.com/SkinCeuticals/" target="_blank"><img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img"></a><a href="https://x.com/SkinCeuticals" target="_blank"><img src="assets/xinni.png" alt="Twitter" class="social-icon-img"></a><a href="https://www.pinterest.com/skinceuticals/" target="_blank"><img src="assets/pinini.png" alt="Pinterest" class="social-icon-img"></a><a href="https://www.instagram.com/skinceuticals/" target="_blank"><img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img"></a><a href="https://www.youtube.com/user/skinceuticals" target="_blank"><img src="assets/ytini.png" alt="YouTube" class="social-icon-img"></a></div></div>
+            <div class="footer-column columns-bottom"><h3>My Account</h3><ul><li><a href="order-status.html">Order Status</a></li><li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li><li><a href="gift-cards.html">E-Gift Cards</a></li><li><a href="rewards.html">Join SkinCeuticals Rewards</a></li></ul></div>
+            <div class="footer-column columns-bottom"><h3>Help</h3><ul><li><a href="customer-service.html">Customer Service</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="retailers.html">Authorized Retailers</a></li><li><a href="afterpay.html">Afterpay</a></li><li><a href="health-notice.html">Consumer Health Data Notice</a></li></ul></div>
+            <div class="footer-column columns-bottom"><h3>Resources</h3><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="preferences.html">Online Preferences</a></li><li><a href="choices.html">Ad Choices</a></li><li><a href="ugc.html">User Generated Content Permission Terms</a></li><li><a href="accessibility.html">Accessibility Statement</a></li><li><a href="privacy-choices.html">Your Privacy Choices</a></li><li><a href="notice-collection.html">Notice At Collection</a></li><li><a href="health-data.html">Consumer Health Data Notice</a></li></ul></div>
+        </div>
+    </div>
+    
+    <script>
+        function increaseQty() { const input = document.getElementById('quantity'); input.value = parseInt(input.value) + 1; }
+        function decreaseQty() { const input = document.getElementById('quantity'); if (parseInt(input.value) > 1) { input.value = parseInt(input.value) - 1; } }
+        function addToCart() { const qty = document.getElementById('quantity').value; alert('Added ' + qty + ' item(s) to cart!'); }
+        
+        document.querySelectorAll('.thumbnail').forEach(thumb => {
+            thumb.addEventListener('click', function() {
+                document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                document.getElementById('main-product-image').src = this.querySelector('img').src;
+            });
+        });
+        
+        function toggleFaq(button) {
+            const answer = button.nextElementSibling;
+            const isActive = answer.classList.contains('active');
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
+            document.querySelectorAll('.faq-question').forEach(q => q.classList.remove('active'));
+            
+            // Toggle current FAQ
+            if (!isActive) {
+                answer.classList.add('active');
+                button.classList.add('active');
+            }
+        }
+    </script>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkinCeuticels Skincare</title>
+    <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+    <style>
+        /* Hero Section */
+        .hero {
+            position: relative;
+            width: 100%;
+            min-height: 500px;
+            overflow: hidden;
+            margin-bottom: 0;
+        }
+        
+        .hero img,
+        .hero video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            min-height: 500px;
+        }
+        
+        .hero-content {
+            position: absolute;
+            left: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            max-width: 500px;
+        }
+        
+        .hero-content h1 {
+            font-size: clamp(28px, 4vw, 48px);
+            font-weight: 900;
+            color: #fff;
+            margin: 0;
+            line-height: 1.3;
+            text-shadow: 0 0 6px rgba(72, 181, 215, 0.6), 0 0 12px rgba(74, 144, 184, 0.4);
+            letter-spacing: -0.5px;
+        }
+        
+        .hero-content p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.95);
+            margin: 16px 0 0 0;
+            line-height: 1.6;
+            text-shadow: 0 0 4px rgba(100, 196, 226, 0.4), 0 0 8px rgba(74, 144, 184, 0.2);
+        }
+        
+        @media (max-width: 992px) {
+            .hero {
+                min-height: 400px;
+            }
+            .hero img,
+            .hero video {
+                min-height: 400px;
+            }
+            .hero-content {
+                left: 30px;
+                max-width: 450px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                min-height: 350px;
+            }
+            .hero img,
+            .hero video {
+                min-height: 350px;
+            }
+            .hero-content {
+                left: 20px;
+                right: 20px;
+                max-width: calc(100% - 40px);
+            }
+            .hero-content h1 {
+                font-size: clamp(22px, 6vw, 32px);
+            }
+            .hero-content p {
+                font-size: 14px;
+                margin-top: 10px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                min-height: 300px;
+            }
+            .hero img,
+            .hero video {
+                min-height: 300px;
+            }
+            .hero-content p {
+                display: none;
+            }
+        }
+
+        /* Puffy Promo Section */
+        .puffy-promo {
+            background-color: #111111;
+            padding: 28px 0 32px 0;
+            overflow: visible;
+            margin-top: 0;
+            color: #ffffff;
+            position: relative;
+            z-index: 9999 !important;
+        }
+
+        .puffy-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .puffy-content {
+            flex: 1 1 320px;
+            min-width: 240px;
+            max-width: 540px;
+        }
+
+        .puffy-title {
+            font-size: 32px;
+            margin: 0 0 12px 0;
+            color: #ffffff;
+            line-height: 1.1;
+        }
+
+        .puffy-text {
+            color: #d8d8d8;
+            margin-bottom: 18px;
+        }
+
+        .puffy-btn {
+            display: inline-block;
+            padding: 12px 36px;
+            background-color: var(--brand-blue);
+            color: #000000;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+
+        .puffy-btn:hover {
+            opacity: 0.95;
+        }
+
+        .puffy-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex: 0 0 auto;
+        }
+
+        .puffy-image img {
+            width: 100%;
+            max-width: 360px;
+            height: auto;
+            display: block;
+            max-height: 220px;
+            object-fit: contain;
+        }
+
+        .bestsellers-section {
+            position: relative;
+            z-index: 1;
+            margin-top: 48px;
+        }
+        
+        
+        
+        .puffy-image {
+            flex: 1;
+            min-width: 280px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+        
+        .puffy-image img {
+            max-width: 360px;
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+        
+        @media (max-width: 992px) {
+            .puffy-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 32px;
+            }
+            .puffy-content {
+                max-width: 100%;
+            }
+            .puffy-title {
+                font-size: 28px;
+            }
+            .puffy-image {
+                justify-content: center;
+            }
+            .puffy-image img {
+                max-width: 320px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .puffy-promo {
+                padding: 40px 0;
+            }
+            .puffy-container {
+                padding: 0 20px;
+            }
+            .puffy-title {
+                font-size: 24px;
+            }
+            .puffy-btn {
+                padding: 11px 30px;
+                font-size: 12px;
+            }
+            .puffy-image img {
+                max-width: 280px;
+            }
+        }
+
+        /* Bestsellers Section */
+        .bestsellers-section {
+            background-color: #ffffff;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .bestsellers-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        .bestsellers-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 12px;
+        }
+        
+        .bestsellers-subtitle {
+            font-size: 18px;
+            font-weight: 400;
+            color: #333333;
+            margin-bottom: 16px;
+        }
+        
+        .bestsellers-desc {
+            font-size: 15px;
+            color: #666666;
+            max-width: 800px;
+            margin: 0 auto 32px;
+            line-height: 1.6;
+        }
+        
+        .bestsellers-link {
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #000000;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 40px;
+            text-decoration: none;
+            border-bottom: 1px solid #000000;
+            padding-bottom: 2px;
+        }
+        
+        .bestsellers-link:hover {
+            color: var(--brand-blue);
+            border-color: var(--brand-blue);
+        }
+        
+        .bestsellers-track {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            align-items: stretch;
+        }
+        
+        .bestseller-card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            position: relative;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .bestseller-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .bestseller-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: var(--brand-blue);
+            color: #000000;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 4px 8px;
+            border-radius: 20px;
+            z-index: 2;
+        }
+        
+        .bestseller-image {
+            width: 100%;
+            height: 260px;
+            background: #f8f8f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .bestseller-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+        
+        .bestseller-info {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+        
+        .bestseller-name {
+            font-size: 16px;
+            font-weight: 500;
+            color: #000000;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+        
+        .bestseller-desc {
+            font-size: 13px;
+            color: #666666;
+            margin-bottom: 12px;
+            line-height: 1.5;
+            flex-grow: 1;
+        }
+        
+        .bestseller-rating {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 8px;
+            font-size: 13px;
+            color: #000000;
+        }
+        
+        .bestseller-rating .stars {
+            color: var(--brand-blue);
+            font-size: 14px;
+        }
+        
+        .bestseller-size {
+            font-size: 13px;
+            color: #666666;
+            margin-bottom: 8px;
+        }
+        
+        .bestseller-price {
+            font-size: 18px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 12px;
+        }
+        
+        .bestseller-price del {
+            color: #999999;
+            font-weight: 400;
+            margin-left: 8px;
+        }
+        
+        .bestseller-btn {
+            display: block;
+            background: #000000;
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+            padding: 12px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        
+        .bestseller-btn:hover {
+            background: var(--brand-blue);
+        }
+        
+        @media (max-width: 1200px) {
+            .bestsellers-track {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .bestsellers-section {
+                padding: 40px 0;
+            }
+            .bestsellers-container {
+                padding: 0 20px;
+            }
+            .bestsellers-title {
+                font-size: 28px;
+            }
+            .bestsellers-subtitle {
+                font-size: 16px;
+            }
+            .bestseller-image {
+                height: 220px;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .bestsellers-track {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Services Section */
+        .services-section {
+            background-color: #ffffff;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .services-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        .services-shop-btn {
+            display: inline-block;
+            border: 1px solid #000000;
+            color: #000000;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 10px 32px;
+            margin-bottom: 60px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .services-shop-btn:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+        
+        .services-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 12px;
+        }
+        
+        .services-subtitle {
+            font-size: 15px;
+            color: #666666;
+            max-width: 900px;
+            margin: 0 auto 60px;
+            line-height: 1.6;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .service-card {
+            text-align: left;
+        }
+        
+        .service-image {
+            height: 240px;
+            margin-bottom: 24px;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+        
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .service-name {
+            font-size: 22px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        
+        .service-type {
+            font-size: 18px;
+            font-weight: 300;
+            color: #000000;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .service-desc {
+            font-size: 16px;
+            color: #666666;
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 992px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .services-section {
+                padding: 50px 0;
+            }
+            .services-container {
+                padding: 0 20px;
+            }
+            .services-title {
+                font-size: 28px;
+            }
+            .services-subtitle {
+                font-size: 14px;
+                margin-bottom: 40px;
+            }
+            .services-shop-btn {
+                margin-bottom: 40px;
+                padding: 10px 28px;
+            }
+            .service-image {
+                height: 200px;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Split Section */
+        .split-section {
+            background-color: #000000;
+            padding: 80px 0;
+        }
+        
+        .split-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .split-content {
+            flex: 1;
+            min-width: 280px;
+            max-width: 600px;
+        }
+        
+        .split-title {
+            font-size: 36px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        
+        .split-subtitle {
+            font-size: 22px;
+            font-weight: 300;
+            color: #f5f5f5;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        
+        .split-btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #000000;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 12px 32px;
+            border: none;
+            border-radius: 0;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .split-btn:hover {
+            background-color: var(--brand-blue);
+        }
+        
+        .split-image {
+            flex: 1;
+            min-width: 280px;
+            max-width: 600px;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+        
+        .split-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+        
+        @media (max-width: 992px) {
+            .split-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 40px;
+            }
+            .split-content, .split-image {
+                max-width: 100%;
+            }
+            .split-title {
+                font-size: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .split-section {
+                padding: 50px 0;
+            }
+            .split-container {
+                padding: 0 20px;
+            }
+            .split-title {
+                font-size: 26px;
+            }
+            .split-subtitle {
+                font-size: 16px;
+            }
+            .split-btn {
+                padding: 11px 28px;
+                font-size: 12px;
+            }
+        }
+
+        /* Split Section 2 (Light) */
+        .split-section-light {
+            background-color: #f8f8f8;
+            padding: 80px 0;
+        }
+        
+        .split-title-dark {
+            font-size: 36px;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        
+        .split-subtitle-dark {
+            font-size: 20px;
+            font-weight: 300;
+            color: #666666;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 992px) {
+            .split-title-dark {
+                font-size: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .split-section-light {
+                padding: 50px 0;
+            }
+            .split-title-dark {
+                font-size: 26px;
+            }
+            .split-subtitle-dark {
+                font-size: 16px;
+            }
+        }
+
+        /* Pairing Section */
+        .pairing-section {
+            background-color: #000000;
+            padding: 80px 0;
+        }
+        
+        .pairing-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .pairing-content {
+            flex: 1;
+            min-width: 280px;
+            max-width: 500px;
+        }
+        
+        .pairing-labels {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 24px;
+            font-size: 15px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #ffffff;
+        }
+        
+        .pairing-labels .plus {
+            font-size: 22px;
+            font-weight: 300;
+        }
+        
+        .pairing-title {
+            font-size: 36px;
+            font-weight: 300;
+            line-height: 1.2;
+            margin-bottom: 32px;
+            color: #ffffff;
+        }
+        
+        .pairing-images {
+            flex: 1;
+            min-width: 280px;
+            max-width: 600px;
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            justify-content: center;
+        }
+        
+        .pairing-image {
+            flex: 1;
+            max-width: 350px;
+        }
+        
+        .pairing-image img {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+        }
+        
+        .pairing-product {
+            flex: 1;
+            max-width: 300px;
+            text-align: center;
+        }
+        
+        .pairing-product img {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        
+        @media (max-width: 992px) {
+            .pairing-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .pairing-labels {
+                justify-content: center;
+            }
+            .pairing-title {
+                font-size: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .pairing-section {
+                padding: 50px 0;
+            }
+            .pairing-container {
+                padding: 0 20px;
+            }
+            .pairing-title {
+                font-size: 26px;
+            }
+            .pairing-labels {
+                font-size: 14px;
+                gap: 12px;
+            }
+            .pairing-images {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+            }
+        }
+
+        /* Impact Section */
+        .impact-section {
+            margin: 60px 30px;
+            position: relative;
+            background-color: #ffffff;
+            color: #ffffff;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        
+        .impact-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        
+        .impact-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .impact-overlay {
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 50%, transparent 100%);
+            padding: 80px 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        
+        .impact-container {
+            max-width: 600px;
+        }
+        
+        .impact-title {
+            font-size: 42px;
+            font-weight: 300;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .impact-desc {
+            font-size: 16px;
+            color: #ffffff;
+            margin-bottom: 32px;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+        
+        .impact-btn {
+            display: inline-block;
+            background-color: transparent;
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 12px 32px;
+            border: 2px solid #ffffff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .impact-btn:hover {
+            background-color: #ffffff;
+            color: #000000;
+        }
+        
+        @media (max-width: 992px) {
+            .impact-section {
+                margin: 40px 20px;
+                min-height: 450px;
+            }
+            .impact-title {
+                font-size: 36px;
+            }
+            .impact-overlay {
+                padding: 60px 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .impact-section {
+                margin: 30px 15px;
+                min-height: 400px;
+            }
+            .impact-overlay {
+                background: rgba(0, 0, 0, 0.75);
+                padding: 50px 20px;
+                text-align: center;
+            }
+            .impact-container {
+                max-width: 100%;
+                margin: 0 auto;
+            }
+            .impact-title {
+                font-size: 28px;
+            }
+            .impact-desc {
+                font-size: 14px;
+            }
+            .impact-btn {
+                padding: 11px 28px;
+                font-size: 12px;
+            }
+        }
+
+        /* Expert Section */
+        .expert-section {
+            background-color: #ffffff;
+            padding: 80px 0;
+        }
+        
+        .expert-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .expert-content {
+            flex: 1;
+            min-width: 280px;
+            max-width: 400px;
+            text-align: left;
+        }
+        
+        .expert-title {
+            font-size: 36px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        
+        .expert-desc {
+            font-size: 18px;
+            font-weight: 300;
+            color: #666666;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+        
+        .expert-btn {
+            display: inline-block;
+            border: 1px solid #000000;
+            color: #000000;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 10px 32px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .expert-btn:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+        
+        .expert-grid {
+            flex: 2;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .expert-card {
+            text-align: left;
+        }
+        
+        .expert-image {
+            height: 240px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+        
+        .expert-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .expert-category {
+            font-size: 13px;
+            font-weight: 600;
+            color: #666666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        
+        .expert-article-title {
+            font-size: 18px;
+            font-weight: 500;
+            color: #000000;
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        
+        .expert-link {
+            font-size: 14px;
+            font-weight: 500;
+            color: #000000;
+            text-decoration: none;
+            border-bottom: 1px solid #000000;
+            padding-bottom: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        .expert-link:hover {
+            color: var(--brand-blue);
+            border-color: var(--brand-blue);
+        }
+        
+        @media (max-width: 1200px) {
+            .expert-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .expert-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .expert-content {
+                max-width: 600px;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .expert-section {
+                padding: 50px 0;
+            }
+            .expert-container {
+                padding: 0 20px;
+            }
+            .expert-title {
+                font-size: 28px;
+            }
+            .expert-desc {
+                font-size: 14px;
+            }
+            .expert-btn {
+                padding: 10px 28px;
+                font-size: 12px;
+            }
+            .expert-image {
+                height: 200px;
+            }
+            .expert-article-title {
+                font-size: 16px;
+            }
+            .expert-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero fade-up">
+        <div class="hero-content">
+            <h1>All Skincare Products</h1>
+            <p>SkinCeuticals' advanced skincare backed by science is designed to prevent signs of future damage, protect healthy skin, and correct the appearance of previous damage.</p>
+        </div>
+        <video autoplay muted loop playsinline>
+            <source src="assets/v-81d7ebe7-8cb3-4cb3-940d-56e2f7bfb001_1080.mp4" type="video/mp4">
+            <source src="assets/v-81d7ebe7-8cb3-4cb3-940d-56e2f7bfb001_1080.mp4" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+        
+        <!-- <img src="assets/heroimg.jpg" alt="Hero visual placeholder"> -->
+    </section>
+
+    <!-- Puffy Pouch Promo -->
+    <section class="puffy-promo">
+        <div class="puffy-container">
+            <div class="puffy-content">
+                <h2 class="puffy-title">Complimentary Puffy Pouch</h2>
+                <p class="puffy-text">
+                    Protect your skincare essentials with our MyBrand Puffy Pouch, available on your first purchase when you join our SMS list.
+                </p>
+                <a href="contact.html" class="puffy-btn">SIGN UP</a>
+            </div>
+            <div class="puffy-image">
+               <img src="assets/pouch.png" alt="MyBrand Puffy Pouch">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestsellers Section -->
+    <section class="bestsellers-section">
+        <div class="bestsellers-container">
+            <h2 class="bestsellers-title">Advanced Skincare Backed by Science</h2>
+            <p class="bestsellers-subtitle">From the #1 Medical Aesthetic Skincare Brand</p>
+            <p class="bestsellers-desc">
+                Research and innovation are at the core of the MyBrand mission. Our partnership with doctors and dedication to science have established the brand as a leader in advanced integrated skincare.
+            </p>
+            <a href="science.html" class="bestsellers-link">DISCOVER OUR SCIENCE</a>
+
+            <div class="bestsellers-track">
+                <!-- CARD 1 -->
+                <a href="product-age-advanced-eye.html" style="text-decoration:none;color:inherit;">
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">BEST SELLER</div>
+                        <div class="bestseller-image">
+                           <img src="assets/products/a.g.e._advanced_eye_for_dark_circles/23_1013_SKC_AGE_ADV_EYE_PDP_ALT_AllureAward_2023_1.webp" alt="A.G.E. Advanced Eye for Dark Circles">
+                        </div>
+                        <div class="bestseller-info">
+                            <div class="bestseller-name">A.G.E. Advanced Eye for Dark Circles</div>
+                            <div class="bestseller-desc">Eye cream for dark circles and puffiness</div>
+                            <div class="bestseller-rating">
+                                <span class="stars">★★★★★</span> 4.5 (2847)
+                            </div>
+                            <div class="bestseller-size">15 ml</div>
+                            <div class="bestseller-price">$120.00</div>
+                            <button class="bestseller-btn" onclick="event.stopPropagation(); window.location.href='product-age-advanced-eye.html'">BUY NOW</button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- CARD 2 -->
+                <a href="product-ce-ferulic.html" style="text-decoration:none;color:inherit;">
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">BEST SELLER</div>
+                        <div class="bestseller-image">
+                           <img src="assets/products/c_e_ferulic_u00ae_with_15__l-ascorbic_acid___free_beauty_pouch/635494363210_C-E-Ferulic-30ml_SkinCeuticals_copy.webp" alt="C E Ferulic with 15% L-Ascorbic Acid">
+                        </div>
+                        <div class="bestseller-info">
+                            <div class="bestseller-name">C E Ferulic® with 15% L-Ascorbic Acid + Free Beauty Pouch</div>
+                            <div class="bestseller-desc">Vitamin C serum for radiant skin</div>
+                            <div class="bestseller-rating">
+                                <span class="stars">★★★★★</span> 4.4 (9538)
+                            </div>
+                            <div class="bestseller-size">30 ml</div>
+                            <div class="bestseller-price">$135.00</div>
+                            <button class="bestseller-btn" onclick="event.stopPropagation(); window.location.href='product-ce-ferulic.html'">BUY NOW</button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- CARD 3 -->
+                <a href="product-ptiox.html" style="text-decoration:none;color:inherit;">
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">ALLURE WINNER</div>
+                        <div class="bestseller-image">
+                           <img src="assets/products/p-tiox_peptide_serum_for_expression_lines_and_glass_skin_radiance/PTIOX_Product_Slide_01_wSeal.webp" alt="P-TIOX Peptide serum">
+                        </div>
+                        <div class="bestseller-info">
+                            <div class="bestseller-name">P-TIOX Peptide serum for expression lines and glass skin radiance</div>
+                            <div class="bestseller-desc">Peptide serum for glass skin effect</div>
+                            <div class="bestseller-rating">
+                                <span class="stars">★★★★★</span> 4.5 (1218)
+                            </div>
+                            <div class="bestseller-size">30 ml</div>
+                            <div class="bestseller-price">$140.00</div>
+                            <button class="bestseller-btn" onclick="event.stopPropagation(); window.location.href='product-ptiox.html'">BUY NOW</button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- CARD 4 -->
+                <a href="product-discovery-set.html" style="text-decoration:none;color:inherit;">
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">12% SAVINGS</div>
+                        <div class="bestseller-image">
+                           <img src="assets/products/best_sellers_discovery_set/CEF_TLR_HAIMG.webp" alt="Best Sellers Discovery Set">
+                        </div>
+                        <div class="bestseller-info">
+                            <div class="bestseller-name">Best Sellers Discovery Set</div>
+                            <div class="bestseller-desc">Complete skincare starter kit with top products</div>
+                            <div class="bestseller-rating">
+                                <span class="stars">★★★★★</span> 4.4 (14718)
+                            </div>
+                            <div class="bestseller-price"><del>$490.00</del> $399.00</div>
+                            <button class="bestseller-btn" onclick="event.stopPropagation(); window.location.href='product-discovery-set.html'">BUY NOW</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Services Section -->
+    <section class="services-section">
+        <div class="services-container">
+            <a href="bestsellers.html" class="services-shop-btn">SHOP BEST SELLERS</a>
+
+            <h2 class="services-title">Connect with a Professional to Build Your Routine</h2>
+            <p class="services-subtitle">
+                Discover MyBrand advanced skincare services to build your integrated at-home and in-office routine.
+            </p>
+
+            <div class="services-grid">
+                <!-- CARD 1 -->
+                <div class="service-card">
+                    <div class="service-image">
+                       <img src="assets/c1.webp" alt="Virtual Consultation">
+                    </div>
+                    <div class="service-name">Integrated SkinConcierge</div>
+                    <div class="service-type">1:1 Virtual Consultation</div>
+                    <p class="service-desc">
+                        Get access to a private video chat with a licensed aesthetician for all your skincare questions.
+                    </p>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="service-card">
+                    <div class="service-image">
+                       <img src="assets/c2.jpg" alt="Routine Builder">
+                    </div>
+                    <div class="service-name">Integrated SkinConcierge</div>
+                    <div class="service-type">Routine Builder</div>
+                    <p class="service-desc">
+                        Evaluate your unique skin needs to receive a personalized MyBrand routine.
+                    </p>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="service-card">
+                    <div class="service-image">
+                       <img src="assets/c3.webp" alt="In-Office Professional">
+                    </div>
+                    <div class="service-name">Visit a Skincare Professional</div>
+                    <p class="service-desc">
+                        Locate our flagship clinics or other providers for in-person services and advice.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Split Section: #1 Medical Aesthetic -->
+    <section class="split-section">
+        <div class="split-container">
+            <div class="split-content">
+                <h2 class="split-title">The #1 Medical Aesthetic Skincare Brand Worldwide</h2>
+                <p class="split-subtitle">
+                    Partnered with over 10,000 premium clinics and top medical doctors, our work leads the skincare industry through innovation, scientific research, and clinical lab testing.
+                </p>
+                <a href="learn.html" class="split-btn">LEARN MORE</a>
+            </div>
+            <div class="split-image">
+               <img src="assets/sp1.webp" alt="Advanced Skincare Science">
+            </div>
+        </div>
+    </section>
+
+    <!-- Split Section 2: Find a Professional -->
+    <section class="split-section-light">
+        <div class="split-container">
+            <div class="split-content">
+                <h2 class="split-title-dark">Find a Skincare Professional</h2>
+                <p class="split-subtitle-dark">
+                    Whether you're targeting aging, acne, or hydration, our dermatologist-developed solutions and skincares are tailored to your unique needs with proven efficacy.
+                </p>
+            </div>
+            <div class="split-image">
+               <img src="assets/sp2.jpg" alt="Personalized Skincare">
+            </div>
+        </div>
+    </section>
+
+    <!-- Pairing Section: In-Office + At-Home -->
+    <section class="pairing-section">
+        <div class="pairing-container">
+            <div class="pairing-content">
+                <div class="pairing-labels">
+                    <span>In-Office</span>
+                    <span class="plus">+</span>
+                    <span>At-Home</span>
+                </div>
+                <h2 class="pairing-title">Pair Your In-Office Treatments with At-Home Products</h2>
+            </div>
+            <div class="pairing-images">
+                <div class="pairing-image">
+                   <img src="assets/io1.webp" alt="In-Office Treatment">
+                </div>
+                <div class="pairing-product">
+                   <img src="assets/io2.webp" alt="Triple Lipid Restore 2:4:2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="impact-image">
+           <img src="assets/imp.webp" alt="Impact Driven by Science">
+        </div>
+        <div class="impact-overlay">
+            <div class="impact-container">
+                <h2 class="impact-title">Impact Driven by Science</h2>
+                <p class="impact-desc">
+                    We are dedicated to providing quality skincare solutions while working to promote a more sustainable and equitable world.
+                </p>
+                <a href="about.html" class="impact-btn">LEARN MORE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Advice Section -->
+    <section class="expert-section">
+        <div class="expert-container">
+            <div class="expert-content">
+                <h2 class="expert-title">Expert Advice</h2>
+                <p class="expert-desc">
+                    Explore recommendations, procedures, and skin science education from trusted professionals.
+                </p>
+                <a href="learn.html" class="expert-btn">EXPLORE ARTICLES</a>
+            </div>
+
+            <div class="expert-grid">
+                <!-- Card 1 -->
+                <div class="expert-card">
+                    <div class="expert-image">
+                        <img src="assets/ar1.webp" alt="Antioxidant Serum">
+                    </div>
+                    <div class="expert-category">PRODUCT GUIDES</div>
+                    <h3 class="expert-article-title">Which Antioxidant Serum is the Best Option for You?</h3>
+                    <a href="learn.html" class="expert-link">READ MORE</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="expert-card">
+                    <div class="expert-image">
+                       <img src="assets/ar2.webp" alt="Environmental Stressors">
+                    </div>
+                    <div class="expert-category">SKIN SCIENCE</div>
+                    <h3 class="expert-article-title">What are Environmental Stressors and Aggressors?</h3>
+                    <a href="learn.html" class="expert-link">READ MORE</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="expert-card">
+                    <div class="expert-image">
+                       <img src="assets/ar3.webp" alt="Fine Lines">
+                    </div>
+                    <div class="expert-category">PHYSICIAN ADVICE</div>
+                    <h3 class="expert-article-title">What Causes Fine Lines and Wrinkles?</h3>
+                    <a href="learn.html" class="expert-link">READ MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="skincare.html">Shop Serums</a></li>
+                    <li><a href="routine.html">Shop Routines</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="about.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="services.html">Explore Professional Treatments</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                     <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

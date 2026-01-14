@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | SkinCeuticels Skincare</title>
+   <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+</head>
+<body>
+
+        <!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+
+    <div class="page-hero-gradient">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find comprehensive answers to common questions about orders, shipping, products, returns, skincare routines, and more. Can't find what you're looking for? Our customer service team is always ready to help.</p>
+    </div>
+
+    <div class="page-container">
+        <!-- Orders & Shipping - DARK BACKGROUND -->
+        <div class="section-dark" style="margin: 0 -40px; padding: 80px 40px;">
+            <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="font-size: 36px; text-align: center; margin-bottom: 40px;">Orders & Shipping</h2>
+            
+            <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333; margin-bottom: 20px;">
+            <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 12px;">How do I place an order?</h3>
+            <p>Placing an order on our website is simple and secure. Browse our product catalog, add items to your cart, and proceed to checkout. You'll need to create an account or check out as a guest, enter your shipping information, and select your preferred payment method. Once your order is confirmed, you'll receive an email confirmation with your order details and tracking information once your order ships.</p>
+            </div>
+            
+            <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333; margin-bottom: 20px;">
+            <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 12px;">How do I track my order?</h3>
+            <p>Once your order ships, you'll receive a shipping confirmation email containing your tracking number and a link to track your package. You can also track your order by logging into your account and viewing your order history. Simply click on the order you want to track and you'll see the current status and tracking information. Most orders ship within 1-2 business days and include tracking updates at every step of the delivery process.</p>
+            </div>
+            
+            <div style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: 30px; border-radius: 12px; border: 1px solid #333; margin-bottom: 20px;">
+            <h3 style="color: var(--brand-blue); font-size: 20px; margin-bottom: 12px;">What are your shipping options and costs?</h3>
+            <p>We offer several shipping options to meet your needs:</p>
+            <ul style="margin-top: 12px;">
+                <li style="color: #ccc;"><strong style="color: #fff;">Standard Shipping (5-7 business days):</strong> $5.95, FREE on orders over $75</li>
+                <li style="color: #ccc;"><strong style="color: #fff;">Expedited Shipping (2-3 business days):</strong> $12.95</li>
+                <li style="color: #ccc;"><strong style="color: #fff;">Express Shipping (1-2 business days):</strong> $19.95</li>
+                <li style="color: #ccc;"><strong style="color: #fff;">Saturday Delivery:</strong> $24.95 (order by Thursday 12PM EST)</li>
+            </ul>
+            <p style="margin-top: 16px;">Shipping times are calculated from when the order ships, not when it's placed. Orders placed before 12PM EST typically ship the same business day.</p>
+            </div>
+            </div>
+        </div>
+        
+        <div class="page-container" style="padding-top: 60px;">
+            
+            <h3>Do you ship internationally?</h3>
+            <p>Yes, we ship to select international destinations including Canada, United Kingdom, Australia, and many European countries. International shipping costs and delivery times vary by location and are calculated at checkout. Please note that international orders may be subject to customs fees, import duties, and taxes, which are the responsibility of the recipient. We're not responsible for delays caused by customs processing.</p>
+            
+            <h3>Can I change my shipping address after placing an order?</h3>
+            <p>Address changes can be made within 1 hour of placing your order. After that, orders enter our fulfillment system and cannot be modified. If you need to change your address, please contact our customer service team immediately at 1-800-771-9499. If your order has already shipped, we may be able to work with the carrier to redirect the package, though additional fees may apply.</p>
+            
+            <h3>Can I change or cancel my order?</h3>
+            <p>Orders can be modified or cancelled within 1 hour of placement by contacting our customer service team at 1-800-771-9499 or via live chat. After this window, orders are processed and cannot be changed. If you need to make changes to a shipped order, you'll need to wait for delivery and then initiate a return.</p>
+            
+            <h3>What happens if my package is lost or stolen?</h3>
+            <p>If your tracking shows your package was delivered but you haven't received it, please check with neighbors, building management, or other household members. Also check any safe areas where packages might be left. If you still can't locate your package after 48 hours, contact our customer service team. We work with carriers to investigate lost packages and can arrange for a replacement or refund depending on the circumstances.</p>
+            
+            <h3>Why is my order delayed?</h3>
+            <p>Occasional delays can occur due to high order volume (especially during holidays and promotions), carrier delays, weather conditions, or address verification issues. If your order is significantly delayed beyond the expected delivery window, please contact our customer service team for assistance. We'll work with our carriers to locate your package and provide updates.</p>
+        </div>
+
+        <!-- Returns & Exchanges -->
+        <div class="content-section">
+            <h2>Returns & Exchanges</h2>
+            
+            <h3>What is your return policy?</h3>
+            <p>We accept returns within 30 days of purchase for a full refund. Products must be unused, unopened, and in their original packaging with all seals intact. Opened or used products can only be returned if they caused an adverse reaction or are defective. Return shipping costs are the customer's responsibility unless the return is due to our error or a defective product. Sale items and gift sets may have different return policies, which will be noted at the time of purchase.</p>
+            
+            <h3>How do I initiate a return?</h3>
+            <p>To start a return, log into your account and go to your Order History. Select the order containing the item(s) you wish to return and click "Return Items." Follow the prompts to select the items, provide a reason for the return, and generate a return authorization number and prepaid shipping label (if applicable). Pack your items securely and drop off the package at the designated carrier location. Returns without a valid return authorization number may be refused.</p>
+            
+            <h3>When will I receive my refund?</h3>
+            <p>Refunds are processed within 5-7 business days after we receive and inspect your return. The credit will appear on your original payment method within an additional 5-10 business days, depending on your financial institution. You'll receive an email confirmation when your refund has been processed. Please note that it may take one full billing cycle for the credit to appear on your statement.</p>
+            
+            <h3>Can I exchange a product?</h3>
+            <p>We don't offer direct exchanges at this time. To get a different product, please return the original item for a refund and place a new order for the item you want. This ensures you get your new product as quickly as possible without waiting for your return to be processed.</p>
+            
+            <h3>What if I received a damaged or defective product?</h3>
+            <p>We're sorry if you received a damaged or defective item! Please contact our customer service team within 7 days of delivery with photos of the damage and your order number. We'll arrange for a replacement or refund at no additional cost to you. Do not discard the damaged product until we've had a chance to review the issue.</p>
+            
+            <h3>Can I return a gift?</h3>
+            <p>Yes, gifts can be returned within 30 days of the original purchase date. The refund will be issued to the original purchaser's payment method, or we can provide a merchandise credit to the gift recipient. Please contact customer service with the order number (if known) or the gift giver's name for assistance.</p>
+        </div>
+
+        <!-- Products & Usage -->
+        <div class="content-section">
+            <h2>Products & Usage</h2>
+            
+            <h3>How do I choose the right products for my skin?</h3>
+            <p>Choosing the right products starts with understanding your skin type (normal, dry, oily, combination, or sensitive) and your primary concerns (aging, acne, pigmentation, etc.). Use our Skincare Routine Builder for personalized recommendations based on your unique needs. You can also consult with a SkinCeuticals professional at an authorized partner location or contact our customer service team for guidance. Remember, the best routine is one you'll use consistently!</p>
+            
+            <h3>In what order should I apply my products?</h3>
+            <p>The general rule is to apply products from thinnest to thickest consistency. Here's the recommended order:</p>
+            <ul>
+                <li><strong>Morning:</strong> Cleanser → Antioxidant Serum → Eye Cream → Moisturizer → Sunscreen</li>
+                <li><strong>Evening:</strong> Cleanser (double cleanse if wearing makeup/sunscreen) → Treatment Serum (retinol, acids) → Eye Cream → Moisturizer/Night Cream</li>
+            </ul>
+            <p>Wait 1-2 minutes between products to allow proper absorption, especially for active serums.</p>
+            
+            <h3>How long does it take to see results?</h3>
+            <p>Results vary by product and individual. Generally:</p>
+            <ul>
+                <li><strong>Hydrating products:</strong> Immediate to a few days</li>
+                <li><strong>Antioxidants:</strong> 2-4 weeks for visible brightening</li>
+                <li><strong>Retinol:</strong> 4-6 weeks for texture improvement, 12+ weeks for wrinkle reduction</li>
+                <li><strong>Acne treatments:</strong> 4-8 weeks for significant improvement</li>
+                <li><strong>Dark spot treatments:</strong> 8-12 weeks for visible fading</li>
+            </ul>
+            <p>Consistency is key! Use products as directed for the recommended time before evaluating results.</p>
+            
+            <h3>Are SkinCeuticals products safe for sensitive skin?</h3>
+            <p>Many of our products are suitable for sensitive skin, and we offer formulations specifically designed for reactive skin types. However, everyone's sensitivity is different. We recommend patch testing new products on a small area of skin before full application. Start with gentle formulations and introduce new actives one at a time. If you have specific skin conditions like eczema, rosacea, or severe allergies, consult with a dermatologist before starting any new skincare regimen.</p>
+            
+            <h3>Can I use SkinCeuticals products during pregnancy or while nursing?</h3>
+            <p>While many of our products are safe for use during pregnancy, some ingredients—particularly retinoids—should be avoided. We recommend consulting with your healthcare provider before starting any new skincare regimen during pregnancy or while nursing. They can review your specific products and provide personalized guidance based on your health needs.</p>
+            
+            <h3>Can I use multiple serums?</h3>
+            <p>Yes, you can layer multiple serums to address different concerns. The key is to apply them in the right order (thinnest to thickest) and not to overload your skin with too many active ingredients at once. A typical approach is an antioxidant serum in the morning and a treatment serum (like retinol) at night. If you want to use multiple serums in one routine, wait 1-2 minutes between each to ensure proper absorption.</p>
+            
+            <h3>What's the shelf life of SkinCeuticals products?</h3>
+            <p>Unopened SkinCeuticals products typically have a shelf life of 2-3 years from manufacture. Once opened, most products remain effective for 6-12 months, depending on the formulation. Antioxidant serums (especially vitamin C) are best used within 3-6 months of opening for optimal potency. Store products in a cool, dry place away from direct sunlight. If you notice changes in color, texture, or smell, discontinue use.</p>
+            
+            <h3>Why did my vitamin C serum change color?</h3>
+            <p>Vitamin C (L-ascorbic acid) serums can oxidize over time, causing them to turn from clear/pale yellow to orange or brown. Light oxidation doesn't mean the product is ineffective, but heavily oxidized serum (dark brown) should be replaced. To minimize oxidation, store your serum in a cool, dark place and ensure the cap is tightly sealed after each use. Our serums are formulated with ferulic acid and vitamin E to enhance stability.</p>
+            
+            <h3>Do your products contain parabens, sulfates, or fragrances?</h3>
+            <p>Product formulations vary. Many of our products are fragrance-free and formulated without parabens. Check individual product pages for complete ingredient lists. We prioritize efficacy and safety in our formulations, using only ingredients that serve a purpose and meet our rigorous quality standards.</p>
+        </div>
+
+        <!-- Account & Rewards -->
+        <div class="content-section">
+            <h2>Account & Rewards</h2>
+            
+            <h3>How do I create an account?</h3>
+            <p>Creating an account is quick and easy. Click "My Account" in the header and select "Create Account." Enter your email address, create a secure password, and provide your name. You can also add your shipping address and payment information to speed up future checkouts. Account holders enjoy benefits like order tracking, easy reorders, and exclusive access to promotions.</p>
+            
+            <h3>What are the benefits of creating an account?</h3>
+            <p>Account holders enjoy numerous benefits:</p>
+            <ul>
+                <li>Easy order tracking and history</li>
+                <li>Saved addresses and payment methods for faster checkout</li>
+                <li>Wishlist and product favorites</li>
+                <li>Personalized product recommendations</li>
+                <li>Exclusive access to sales and promotions</li>
+                <li>Early access to new product launches</li>
+                <li>Easy management of Auto-Replenishment subscriptions</li>
+            </ul>
+            
+            <h3>What is the SkinCeuticals Rewards program?</h3>
+            <p>Our loyalty program rewards you for shopping with us. Earn 1 point for every dollar spent on eligible purchases. Points can be redeemed for discounts on future orders. Members also receive exclusive offers, birthday rewards, early access to new products, and invitations to special events. Joining is free and automatic when you create an account.</p>
+            
+            <h3>How do I redeem my rewards points?</h3>
+            <p>Points can be redeemed at checkout. Once you've accumulated enough points (minimum 100 points), you'll see the option to apply them to your order during the payment step. Points are redeemed in increments—100 points = $5 off, 200 points = $10 off, and so on. Points expire 12 months after they're earned, so be sure to use them!</p>
+            
+            <h3>How do I reset my password?</h3>
+            <p>Click "My Account" and select "Forgot Password" or "Reset Password." Enter the email address associated with your account, and we'll send you a link to create a new password. The reset link expires after 24 hours for security purposes. If you don't receive the email, check your spam folder or contact customer service.</p>
+            
+            <h3>How do I update my account information?</h3>
+            <p>Log into your account and navigate to "Account Settings" or "My Profile." From there, you can update your email address, password, shipping addresses, payment methods, and communication preferences. Changes save automatically. If you have trouble making changes, contact customer service for assistance.</p>
+        </div>
+
+        <!-- Auto-Replenishment -->
+        <div class="content-section">
+            <h2>Auto-Replenishment</h2>
+            
+            <h3>What is Auto-Replenishment?</h3>
+            <p>Auto-Replenishment is our subscription service that automatically ships your favorite products at intervals you choose—every 30, 60, or 90 days. You'll save 10% on every auto-replenishment order and never run out of your essential skincare products. It's the most convenient way to maintain your skincare routine without having to remember to reorder.</p>
+            
+            <h3>How do I sign up for Auto-Replenishment?</h3>
+            <p>When viewing a product, select "Subscribe & Save" instead of "One-Time Purchase" and choose your preferred delivery frequency. Add the item to your cart and complete checkout as usual. Your first order ships immediately, and subsequent orders ship automatically according to your selected schedule. You can also add products to your subscription from your account settings.</p>
+            
+            <h3>Can I modify my Auto-Replenishment schedule?</h3>
+            <p>Absolutely! Log into your account and go to "Manage Subscriptions" or "Auto-Replenishment." From there, you can:</p>
+            <ul>
+                <li>Change delivery frequency (30, 60, or 90 days)</li>
+                <li>Skip an upcoming shipment</li>
+                <li>Reschedule your next delivery date</li>
+                <li>Add or remove products</li>
+                <li>Update your shipping address or payment method</li>
+                <li>Cancel your subscription at any time</li>
+            </ul>
+            <p>Changes must be made at least 5 days before your next scheduled shipment.</p>
+            
+            <h3>Is there a commitment or cancellation fee?</h3>
+            <p>No! Auto-Replenishment has no commitments, contracts, or cancellation fees. You can modify, skip, or cancel your subscription at any time with no penalties. We want you to love the convenience, not feel locked in.</p>
+            
+            <h3>What if I have too much product?</h3>
+            <p>If you find yourself accumulating too much product, you can easily skip a shipment, extend the interval between deliveries, or pause your subscription temporarily. Log into your account and make adjustments at any time. We recommend monitoring your product usage and adjusting your frequency accordingly.</p>
+            
+            <h3>Will I be notified before each shipment?</h3>
+            <p>Yes, you'll receive an email reminder 5-7 days before each scheduled shipment. This gives you time to make any changes—modify products, skip the shipment, or update your payment or shipping information. If you don't make any changes, your order will ship automatically.</p>
+        </div>
+
+        <!-- Payment & Promotions -->
+        <div class="content-section">
+            <h2>Payment & Promotions</h2>
+            
+            <h3>What payment methods do you accept?</h3>
+            <p>We accept a variety of payment methods for your convenience:</p>
+            <ul>
+                <li>Credit Cards: Visa, Mastercard, American Express, Discover</li>
+                <li>Debit Cards with Visa or Mastercard logo</li>
+                <li>PayPal</li>
+                <li>Apple Pay</li>
+                <li>Google Pay</li>
+                <li>Shop Pay</li>
+                <li>Gift Cards (can be combined with other payment methods)</li>
+            </ul>
+            
+            <h3>Is my payment information secure?</h3>
+            <p>Absolutely. We use industry-standard SSL encryption to protect all transactions. Your payment information is processed through secure, PCI-compliant payment processors. We never store your complete credit card number on our servers. You can shop with confidence knowing your data is protected.</p>
+            
+            <h3>How do I use a promo code?</h3>
+            <p>Enter your promo code in the "Discount Code" or "Promo Code" field during checkout, then click "Apply." The discount will be reflected in your order total. Please note that promo codes cannot be combined with other offers unless specifically stated, and some exclusions may apply (such as sale items or gift sets). Promo codes are case-sensitive.</p>
+            
+            <h3>Why isn't my promo code working?</h3>
+            <p>If your promo code isn't working, it may be due to:</p>
+            <ul>
+                <li>The code has expired</li>
+                <li>The code doesn't apply to items in your cart (exclusions may apply)</li>
+                <li>Minimum purchase requirement hasn't been met</li>
+                <li>The code has already been used (single-use codes)</li>
+                <li>Typo in the code (codes are case-sensitive)</li>
+            </ul>
+            <p>If you believe your code should work and you're still having trouble, contact customer service for assistance.</p>
+            
+            <h3>Can I use multiple promo codes on one order?</h3>
+            <p>Generally, only one promo code can be applied per order. However, some promotional offers may be stackable—this will be clearly stated in the promotion's terms and conditions. Gift cards can be combined with promo codes.</p>
+            
+            <h3>Do you offer gift cards?</h3>
+            <p>Yes! SkinCeuticals gift cards are available in various denominations and make the perfect gift for skincare enthusiasts. Gift cards are delivered by email and can be redeemed online. They never expire and can be combined with other payment methods or promotional offers.</p>
+        </div>
+
+        <!-- Professional & Retail Partners -->
+        <div class="content-section">
+            <h2>Professional & Retail Partners</h2>
+            
+            <h3>Where can I buy SkinCeuticals products in person?</h3>
+            <p>SkinCeuticals products are available at authorized professional partners including dermatology practices, medical spas, and select retail locations. Use our Store Locator to find authorized retailers near you. We recommend purchasing only from authorized partners to ensure you're getting genuine products with proper storage and handling.</p>
+            
+            <h3>How do I know if a retailer is authorized?</h3>
+            <p>Authorized retailers are listed in our Store Locator. We cannot guarantee the authenticity, quality, or efficacy of products purchased from unauthorized sources, including some online marketplaces. If a deal seems too good to be true, it probably is. Counterfeit products can be ineffective at best and harmful at worst.</p>
+            
+            <h3>I'm a skincare professional. How do I become a partner?</h3>
+            <p>We welcome partnerships with qualified skincare professionals including dermatologists, plastic surgeons, aestheticians, and medical spa owners. Visit our Professional page or contact our Professional Services team at professional@skinceuticals.com to learn about partnership opportunities, professional pricing, training, and support.</p>
+            
+            <h3>Do you offer professional treatments using SkinCeuticals products?</h3>
+            <p>Yes! Many of our professional partners offer in-office treatments featuring SkinCeuticals products, including chemical peels, facials, and combination therapies. These treatments are designed to complement your at-home routine and deliver enhanced results. Use our Store Locator to find partners offering professional treatments in your area.</p>
+        </div>
+
+        <!-- Website & Technical -->
+        <div class="content-section">
+            <h2>Website & Technical</h2>
+            
+            <h3>I'm having trouble with the website. What should I do?</h3>
+            <p>If you're experiencing technical issues, try these troubleshooting steps:</p>
+            <ul>
+                <li>Clear your browser cache and cookies</li>
+                <li>Try a different browser or device</li>
+                <li>Disable browser extensions that might interfere with the site</li>
+                <li>Check your internet connection</li>
+                <li>Make sure JavaScript is enabled</li>
+            </ul>
+            <p>If problems persist, contact our customer service team with details about the issue, including any error messages and the device/browser you're using.</p>
+            
+            <h3>Is your website secure?</h3>
+            <p>Yes, our website uses SSL encryption to protect your personal and payment information. You can verify this by looking for the padlock icon in your browser's address bar and the "https://" prefix in the URL. We regularly update our security measures to protect against threats and maintain your trust.</p>
+            
+            <h3>Do you have a mobile app?</h3>
+            <p>Currently, we don't have a dedicated mobile app, but our website is fully optimized for mobile devices. You can browse, shop, and manage your account from any smartphone or tablet browser with the full functionality of our desktop site.</p>
+        </div>
+
+        <!-- Still Need Help? -->
+        <div class="content-section" style="background-color: #f8f8f8; padding: 60px; margin-top: 60px;">
+            <h2 style="text-align: center;">Still Have Questions?</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 30px;">If you didn't find the answer you're looking for, our customer service team is here to help. We're available Monday through Friday, 9AM to 6PM EST.</p>
+            
+            <div class="three-column-grid" style="max-width: 900px; margin: 0 auto;">
+                <div style="text-align: center;">
+                    <h3>Call Us</h3>
+                    <p>1-800-771-9499<br>Mon-Fri, 9AM-6PM EST</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3>Email Us</h3>
+                    <p>customerservice@skinceuticals.com<br>Response within 24-48 hours</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3>Live Chat</h3>
+                    <p>Available on our website<br>During business hours</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="contact.html" class="btn-primary">CONTACT US</a>
+            </div>
+        </div>
+    </div>
+     <!-- Footer -->
+    <footer class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="skincare.html">Shop Serums</a></li>
+                    <li><a href="routine.html">Shop Routines</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="about.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="services.html">Explore Professional Treatments</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                     <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone">
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Founder - Dr. Sheldon Pinnell | SkinCeuticals</title>
+   <link rel="icon" type="image/x-icon" href="assets/skinceuticalfavicon.ico">
+       <link rel="stylesheet" href="assets/shared-styles.css">
+<style>
+
+html {
+  transform: scale(0.9);        
+  transform-origin: top left;    
+  width: 111.11%;               
+}
+
+
+body {
+  overflow-x: hidden;
+}
+</style>
+</head>
+<body>
+
+        <!-- Top Banner -->
+<div class="top-banner" id="topBanner">
+    USE CODE: <b>SC501</b> For Your First Order And Get 10% Discount
+    <span id="closeBanner" class="close-banner">&times;</span>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const banner = document.getElementById("topBanner");
+    const closeBtn = document.getElementById("closeBanner");
+
+   
+    if (sessionStorage.getItem("bannerClosed") === "true") {
+        banner.style.display = "none";
+    }
+
+   
+    closeBtn.addEventListener("click", function() {
+        banner.style.display = "none";
+        sessionStorage.setItem("bannerClosed", "true");
+    });
+});
+</script>
+
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="SkinCeuticels Skincare Logo">
+            </a>
+
+            <div class="top-links">
+                <a href="#">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    US (EN)
+                </a>
+                <a href="professionals.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Find a Professional
+                </a>
+                <a href="contact.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                    Customer Service
+                </a>
+                <a href="account.html">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    My Account
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    My Cart
+                    <span class="cart-count" id="cart-count-header">0</span>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="routine.html"><b>BUILD MY ROUTINE</b></a>
+                <a href="skincare.html"><b>SKINCARE</b></a>
+                <a href="bestsellers.html"><b>BEST SELLERS</b></a>
+                <a href="concerns.html"><b>SKIN CONCERNS</b></a>
+                <a href="learn.html"><b>LEARN</b></a>
+                <a href="services.html"><b>SERVICES</b></a>
+                <a href="about.html"><b>ABOUT US</b></a>
+                <a href="holiday.html" class="holiday-link">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                    <b>HOLIDAY GIFT GUIDE</b>
+                </a>
+            </nav>
+
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="routine.html">BUILD MY ROUTINE</a>
+            <a href="skincare.html">SKINCARE</a>
+            <a href="bestsellers.html">BEST SELLERS</a>
+            <a href="concerns.html">SKIN CONCERNS</a>
+            <a href="learn.html">LEARN</a>
+            <a href="services.html">SERVICES</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="holiday.html" class="holiday-link">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                HOLIDAY GIFT GUIDE
+            </a>
+        </div>
+        <div class="mobile-top-links">
+            <a href="#">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                US (EN)
+            </a>
+            <a href="professionals.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Find a Professional
+            </a>
+            <a href="contact.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+                Customer Service
+            </a>
+            <a href="account.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                My Account
+            </a>
+            <a href="cart.html">
+                <svg class="header-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                My Cart
+            </a>
+        </div>
+        <div class="mobile-search">
+            <input type="text" class="search-input" placeholder="Search...">
+        </div>
+    </nav>
+
+
+    <div class="page-hero-gradient">
+        <h1>Dr. Sheldon Pinnell</h1>
+        <p>The visionary dermatologist and researcher whose groundbreaking discoveries in antioxidant science revolutionized skincare and laid the foundation for SkinCeuticals. His legacy of scientific excellence continues to guide our mission today.</p>
+    </div>
+
+    <div class="page-container">
+        <!-- Introduction Section -->
+        <div class="content-section">
+            <h2>The Father of Modern Antioxidant Skincare</h2>
+            <p>Dr. Sheldon R. Pinnell was a world-renowned dermatologist, researcher, and educator whose pioneering work transformed our understanding of how antioxidants can protect and heal the skin. His dedication to scientific excellence and his passion for improving skin health created a lasting legacy that continues to benefit millions of people around the world.</p>
+            <p>As the J. Lamar Callaway Professor of Dermatology at Duke University Medical Center, Dr. Pinnell spent decades conducting groundbreaking research on skin biology, collagen metabolism, and antioxidant science. His work earned him international recognition and numerous awards, but his greatest achievement was translating his discoveries into practical skincare solutions that people could use every day.</p>
+            <p>Dr. Pinnell's research established the scientific foundation for modern antioxidant skincare. Before his work, the skincare industry had limited understanding of how to effectively deliver antioxidants to the skin. His discoveries about vitamin C formulation parameters created an entirely new category of skincare products and set new standards for the industry.</p>
+            <p>Beyond his scientific achievements, Dr. Pinnell was known for his integrity, his commitment to evidence-based medicine, and his genuine desire to help people achieve healthier skin. These values continue to guide SkinCeuticals today, ensuring that every product we develop lives up to the standards he established.</p>
+        </div>
+
+        <!-- Early Life and Education -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/heroabus.webp" alt="Dr. Pinnell Research">
+            </div>
+            <div>
+                <h2>Early Life and Education</h2>
+                <p>Sheldon Pinnell's journey to becoming one of the most influential dermatologists of his generation began with a deep curiosity about science and medicine. From an early age, he demonstrated exceptional intellectual ability and a drive to understand how the world works at a fundamental level.</p>
+                <p>He pursued his medical education at prestigious institutions, developing a strong foundation in biochemistry and dermatology. His training exposed him to the latest developments in skin science and sparked his interest in the relationship between skin health and environmental factors.</p>
+                <p>During his residency and early career, Dr. Pinnell became increasingly interested in the biochemistry of skin aging. He observed that many of the changes associated with aged skin—wrinkles, discoloration, loss of elasticity—were not solely the result of chronological aging but were significantly influenced by environmental damage, particularly from ultraviolet radiation.</p>
+                <p>This observation would prove to be the starting point for his life's work: understanding how to protect skin from environmental damage and reverse the signs of photoaging through topical treatments.</p>
+            </div>
+        </div>
+
+        <!-- Duke University Career -->
+        <div class="content-section">
+            <h2>A Distinguished Career at Duke University</h2>
+            <p>Dr. Pinnell joined the faculty of Duke University Medical Center in 1973, where he would spend the next several decades building one of the world's premier dermatology research programs. As the J. Lamar Callaway Professor of Dermatology, he led groundbreaking research initiatives and trained generations of dermatologists and researchers.</p>
+            <p>At Duke, Dr. Pinnell established a multidisciplinary research team that brought together experts in biochemistry, cell biology, and clinical dermatology. This collaborative approach allowed his laboratory to tackle complex questions about skin health from multiple angles, leading to insights that would not have been possible through traditional single-discipline research.</p>
+            <p>His laboratory at Duke became internationally renowned for its work on collagen metabolism, wound healing, and antioxidant science. Researchers from around the world sought to collaborate with Dr. Pinnell, and his publications in leading scientific journals helped establish new paradigms in dermatological research.</p>
+            <p>Beyond his research activities, Dr. Pinnell was a dedicated educator who inspired countless students and trainees. Many of his former students have gone on to become leaders in dermatology and skincare science, continuing the tradition of excellence he established at Duke.</p>
+            <p>Dr. Pinnell's tenure at Duke spanned more than four decades, during which he published over 200 peer-reviewed papers and received numerous honors for his contributions to dermatology. His work brought international recognition to Duke's dermatology program and established it as a center of excellence in skin science.</p>
+        </div>
+
+        <!-- The Vitamin C Discovery -->
+        <div class="image-text-section reverse">
+            <div>
+                <img src="assets/abs2.webp" alt="Vitamin C Discovery">
+            </div>
+            <div>
+                <h2>The Revolutionary Vitamin C Discovery</h2>
+                <p>Dr. Pinnell's most significant contribution to skincare was his discovery of the parameters required for effective topical vitamin C delivery. This breakthrough, achieved in the early 1990s, fundamentally changed how the skincare industry approaches antioxidant formulation.</p>
+                <p>Before Dr. Pinnell's research, it was known that vitamin C (ascorbic acid) was a powerful antioxidant that could potentially benefit the skin. However, attempts to create effective topical vitamin C products had been largely unsuccessful because the vitamin is inherently unstable and does not easily penetrate the skin barrier.</p>
+                <p>Through meticulous research, Dr. Pinnell discovered that for vitamin C to effectively penetrate the skin and provide antioxidant benefits, specific formulation parameters must be met. His work established that ascorbic acid must be formulated at a pH below 3.5 and at a concentration between 10-20% for optimal delivery and efficacy.</p>
+                <p>This discovery was patented by Duke University and became known as the "Duke Antioxidant Patent." It represented the first time that scientific evidence had been provided for effective topical antioxidant delivery, and it opened the door to a new generation of clinically proven skincare products.</p>
+            </div>
+        </div>
+
+        <!-- C E Ferulic Development -->
+        <div class="content-section">
+            <h2>The Development of C E Ferulic</h2>
+            <p>Building on his vitamin C research, Dr. Pinnell continued to explore ways to enhance antioxidant efficacy. His subsequent work focused on combining vitamin C with other antioxidants to create synergistic formulations that would provide even greater protection against environmental damage.</p>
+            <p>This research led to the development of C E Ferulic, a groundbreaking serum that combines 15% pure vitamin C (L-ascorbic acid) with 1% vitamin E and 0.5% ferulic acid. Clinical studies showed that this combination was significantly more effective than vitamin C alone, providing eight times the skin's natural protection against free radical damage from UV exposure.</p>
+            <p>The discovery that ferulic acid could stabilize vitamins C and E while enhancing their antioxidant activity was a major breakthrough. Ferulic acid, a plant-based antioxidant found in the cell walls of plants, proved to be the perfect complement to the vitamin C and E combination, creating a synergistic effect that exceeded what any single ingredient could achieve.</p>
+            <p>C E Ferulic quickly became the gold standard in antioxidant skincare and remains one of the most celebrated products in the industry. Its development exemplifies Dr. Pinnell's approach to skincare: rigorous science leading to practical solutions that deliver real results.</p>
+            <p>The success of C E Ferulic also demonstrated the commercial viability of evidence-based skincare, proving that consumers were willing to invest in products backed by genuine scientific research. This helped establish a new category of premium, scientifically validated skincare products.</p>
+        </div>
+
+        <!-- Research Contributions -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/abs3.jpg" alt="Research Contributions">
+            </div>
+            <div>
+                <h2>Broader Research Contributions</h2>
+                <p>While Dr. Pinnell is best known for his antioxidant research, his contributions to dermatology extended across many areas of skin science. His early work on collagen metabolism helped establish fundamental understanding of how skin maintains its structure and how this process is affected by aging and environmental factors.</p>
+                <p>He conducted significant research on wound healing, exploring how the skin repairs itself after injury and how this process can be optimized. This work had implications not only for skincare but also for surgical procedures and treatment of skin conditions.</p>
+                <p>Dr. Pinnell also studied the effects of ultraviolet radiation on skin, helping to establish the link between sun exposure and skin aging that is now widely accepted. His research on photoaging provided the scientific rationale for sun protection as a cornerstone of skin health.</p>
+                <p>His investigations into infrared radiation and its effects on skin were ahead of their time, anticipating current concerns about the full spectrum of environmental threats to skin health. This forward-thinking approach characterized his entire career.</p>
+            </div>
+        </div>
+
+        <!-- Founding SkinCeuticals -->
+        <div class="content-section">
+            <h2>Founding SkinCeuticals: From Lab to Market</h2>
+            <p>Dr. Pinnell founded SkinCeuticals in 1994 to bring his research discoveries to consumers and skincare professionals. He recognized that groundbreaking research was only valuable if it could be translated into products that people could actually use. SkinCeuticals was created to bridge the gap between academic research and practical skincare solutions.</p>
+            <p>The company's founding principles reflected Dr. Pinnell's scientific values: a commitment to evidence-based formulation, rigorous testing, and transparent communication about product benefits. These principles have guided SkinCeuticals from its inception and continue to define the brand today.</p>
+            <p>Dr. Pinnell served as the company's chief scientific advisor, ensuring that every product met his exacting standards for scientific validity and clinical efficacy. He personally oversaw the development process and insisted on clinical testing to validate product claims.</p>
+            <p>Under his guidance, SkinCeuticals developed a comprehensive range of products based on the prevent-protect-correct philosophy. Each product was designed to address specific skin concerns using proven ingredients at optimal concentrations, creating a system of care that could be customized for individual needs.</p>
+            <p>The success of SkinCeuticals validated Dr. Pinnell's belief that consumers and professionals alike would embrace scientifically rigorous skincare. The brand quickly became a leader in the professional skincare market and established the paradigm of evidence-based cosmeceuticals.</p>
+        </div>
+
+        <!-- Professional Partnerships -->
+        <div class="image-text-section reverse">
+            <div>
+                <img src="assets/abs4.jpg" alt="Professional Partnerships">
+            </div>
+            <div>
+                <h2>Building Professional Partnerships</h2>
+                <p>From the beginning, Dr. Pinnell envisioned SkinCeuticals as a brand that would work in partnership with skincare professionals. He believed that the best results came from combining professional expertise with advanced at-home care, and he structured the company to support this collaborative approach.</p>
+                <p>He established relationships with dermatologists, plastic surgeons, and aestheticians who shared his commitment to evidence-based skincare. These professionals became advocates for SkinCeuticals products and helped refine protocols for integrating them with professional treatments.</p>
+                <p>Dr. Pinnell personally educated many of the company's early professional partners, sharing his research findings and his vision for integrated skincare. His credibility as a respected academic researcher helped establish SkinCeuticals' reputation in the professional community.</p>
+                <p>This professional focus remains central to SkinCeuticals' identity today. The brand continues to be distributed primarily through dermatologists, plastic surgeons, and medical spas, maintaining the professional positioning that Dr. Pinnell established.</p>
+            </div>
+        </div>
+
+        <!-- Awards and Recognition -->
+        <div class="content-section">
+            <h2>Awards and Recognition</h2>
+            <p>Throughout his distinguished career, Dr. Pinnell received numerous awards and honors recognizing his contributions to dermatology and skincare science. These accolades reflected the esteem in which he was held by his peers and the scientific community at large.</p>
+            <ul>
+                <li>The American Academy of Dermatology's Gold Medal Award for distinguished service to dermatology and outstanding contributions to the advancement of the specialty</li>
+                <li>The Society for Investigative Dermatology's Stephen Rothman Award for outstanding research contributions to dermatological science</li>
+                <li>The American Society for Dermatologic Surgery's Clark W. Finnerud Award for distinguished contributions to dermatologic surgery</li>
+                <li>Duke University's Distinguished Professor designation, recognizing his exceptional achievements in teaching, research, and service</li>
+                <li>Honorary memberships in dermatological societies around the world, reflecting the international impact of his research</li>
+                <li>The Journal of Investigative Dermatology's designation of his vitamin C paper as one of the most influential publications in dermatology history</li>
+                <li>Multiple patents for his discoveries in antioxidant formulation and delivery, including the foundational Duke Antioxidant Patent</li>
+            </ul>
+            <p>While Dr. Pinnell was honored by these awards, those who knew him say that his greatest satisfaction came from seeing his research help real people achieve healthier skin. He viewed his awards as recognition of the field rather than personal achievement.</p>
+        </div>
+
+        <!-- Legacy and Impact -->
+        <div class="image-text-section">
+            <div>
+                <img src="assets/abs5.jpg" alt="Legacy and Impact">
+            </div>
+            <div>
+                <h2>A Lasting Legacy</h2>
+                <p>Dr. Pinnell passed away in 2013, but his legacy continues to shape the skincare industry and benefit millions of people worldwide. His discoveries about antioxidant formulation remain the foundation of effective vitamin C skincare, and his approach to evidence-based product development has been widely adopted across the industry.</p>
+                <p>The researchers he trained continue to advance skincare science, building on the foundation he established. His former students and colleagues carry forward his commitment to rigorous research and evidence-based formulation, ensuring that his influence will be felt for generations to come.</p>
+                <p>SkinCeuticals remains dedicated to the principles Dr. Pinnell established: scientific excellence, clinical validation, and a genuine commitment to improving skin health. Every product we develop honors his legacy by meeting the high standards he set.</p>
+                <p>Perhaps most importantly, Dr. Pinnell's work demonstrated that skincare could be based on real science rather than marketing claims. He elevated the entire industry by showing that rigorous research leads to better products and better outcomes for consumers.</p>
+            </div>
+        </div>
+
+        <!-- Philosophy Continues -->
+        <div class="content-section">
+            <h2>Continuing the Mission</h2>
+            <p>Today, SkinCeuticals continues to operate according to the principles Dr. Pinnell established. Our commitment to evidence-based skincare, professional partnerships, and scientific integrity reflects his vision for what a skincare company should be.</p>
+            <p>Our research and development efforts build on the foundation he created, exploring new ingredients, technologies, and approaches to skin health. We invest significantly in clinical research, ensuring that every product claim is supported by scientific evidence.</p>
+            <p>We maintain his commitment to education, providing comprehensive training for professionals and accessible information for consumers. We believe, as he did, that informed decisions lead to better outcomes.</p>
+            <p>We also continue his tradition of collaboration with the scientific community. We publish our research, present at conferences, and work with academic institutions to advance the field. This openness reflects Dr. Pinnell's belief that sharing knowledge benefits everyone.</p>
+            <p>As we look to the future, we remain guided by Dr. Pinnell's example. His curiosity, integrity, and dedication to helping people achieve healthier skin continue to inspire everything we do at SkinCeuticals. His legacy is not just the products we make—it is the approach we take and the values we hold.</p>
+        </div>
+
+        <!-- Quotes and Philosophy -->
+        <div class="content-section" style="background-color: #000; color: #fff; padding: 60px; margin-top: 60px;">
+            <h2 style="text-align: center; color: #fff;">In His Own Words</h2>
+            <p style="text-align: center; max-width: 800px; margin: 30px auto; font-size: 20px; font-style: italic; line-height: 1.8;">"The skin is not just a passive barrier—it is a living organ that responds to its environment. Our job is to understand those responses and develop products that support and enhance the skin's natural functions."</p>
+            <p style="text-align: center; color: #64c4e2;">— Dr. Sheldon R. Pinnell</p>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="content-section" style="background-color: #f8f8f8; padding: 60px; margin-top: 60px;">
+            <h2 style="text-align: center;">Experience the Science</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 30px;">Discover the products born from Dr. Pinnell's groundbreaking research. From the legendary C E Ferulic to our complete range of evidence-based skincare, experience the difference that science makes.</p>
+            <div style="text-align: center;">
+                <a href="skincare.html" class="btn-primary">EXPLORE PRODUCTS</a>
+                <a href="science.html" class="btn-secondary" style="margin-left: 20px;">LEARN ABOUT OUR SCIENCE</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-container">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+               <img src="assets/logo.png" alt="Logo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Skincare Column -->
+            <div class="footer-column">
+                <h3>Skincare</h3>
+                <ul>
+                    <li><a href="skincare.html">Shop Skincare</a></li>
+                    <li><a href="concerns.html">Shop by Skin Concern</a></li>
+                    <li><a href="learn.html">Expert Advice Articles</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us Column -->
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="philosophy.html">Our Integrated Skincare Philosophy</a></li>
+                    <li><a href="founder.html">Our Founder</a></li>
+                    <li><a href="partners.html">Our Pro Partners</a></li>
+                    <li><a href="science.html">Our Science</a></li>
+                    <li><a href="sustainability.html">Our Sustainability Goals</a></li>
+                    <li><a href="values.html">Our Values</a></li>
+                    <li><a href="employment.html">Employment Opportunities</a></li>
+                    <li><a href="professionals.html">For Professionals</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Column -->
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="live-chat.html">Live Chat with an Aesthetician</a></li>
+                    <li><a href="livestream.html">Livestream Shopping Event</a></li>
+                    <li><a href="consultation.html">Book a Private Online Consultation</a></li>
+                    <li><a href="treatments.html">Explore Professional Treatments</a></li>
+                    <li><a href="spa.html">Find an Advanced Clinical Spa</a></li>
+                    <li><a href="professional.html">Find a Skincare Professional</a></li>
+                </ul>
+            </div>
+
+            <!-- Sign Up Section -->
+            <div class="signup-section">
+                <h3>Sign Up</h3>
+                <p class="required-text">Required fields are marked with an (*).</p>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Email*" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone" required>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="checkbox-text">
+                        By submitting this form, I expressly agree to SkinCeuticals, directly or by third parties acting on its behalf, sending me promotional & marketing messages. <a href="privacy.html">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button class="signup-button">Sign Up</button>
+
+                <div class="contact-options">
+                    <a href="live-chat.html" class="contact-item">
+                       <img src="assets/chatinnit.png" alt="Live Chat" class="contact-icon-img">
+                        <span>LIVE CHAT</span>
+                    </a>
+                    <a href="tel:1-800-771-9499" class="contact-item">
+                       <img src="assets/call.webp" alt="Phone" class="contact-icon-img">
+                        <span>1-800-771-9499</span>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SkinCeuticals/" title="Facebook" target="_blank">
+                       <img src="assets/fbini.jpg" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://x.com/SkinCeuticals" title="Twitter" target="_blank">
+                       <img src="assets/xinni.png" alt="Twitter" class="social-icon-img">
+                    </a>
+                    <a href="https://www.pinterest.com/skinceuticals/" title="Pinterest" target="_blank">
+                       <img src="assets/pinini.png" alt="Pinterest" class="social-icon-img">
+                    </a>
+                    <a href="https://www.instagram.com/skinceuticals/" title="Instagram" target="_blank">
+                       <img src="assets/insta inni.jpg" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.youtube.com/user/skinceuticals" title="YouTube" target="_blank">
+                       <img src="assets/ytini.png" alt="YouTube" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+
+            <!-- My Account Column -->
+            <div class="footer-column columns-bottom">
+                <h3>My Account</h3>
+                <ul>
+                    <li><a href="order-status.html">Order Status</a></li>
+                    <li><a href="auto-replenishment.html">Manage Auto-Replenishment</a></li>
+                    <li><a href="gift-cards.html">E-Gift Cards</a></li>
+                    <li><a href="rewards.html">Join SkinCeuticals Rewards</a></li>
+                </ul>
+            </div>
+
+            <!-- Help Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="retailers.html">Authorized Retailers</a></li>
+                    <li><a href="afterpay.html">Afterpay</a></li>
+                    <li><a href="health-notice.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources Column -->
+            <div class="footer-column columns-bottom">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="preferences.html">Online Preferences</a></li>
+                    <li><a href="choices.html">Ad Choices</a></li>
+                    <li><a href="ugc.html">User Generated Content Permission Terms</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="privacy-choices.html">Your Privacy Choices</a></li>
+                    <li><a href="notice-collection.html">Notice At Collection</a></li>
+                    <li><a href="health-data.html">Consumer Health Data Notice</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="assets/mobile-menu.js"></script>
+</body>
+</html>
